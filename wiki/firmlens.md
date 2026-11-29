@@ -8,7 +8,7 @@ url: "https://github.com/Srikanth-Rudrarapu/firm-lens"
 status: unknown
 last_checked: 2026-11-03
 created: 2026-11-03
-updated: 2026-11-16
+updated: 2026-11-29
 depth: stub
 source_list: awesome-embedded-security
 source_commit: 11620f7
@@ -17,8 +17,14 @@ related:
   - firmxray
   - embedded-hacking
   - emu
+  - pedal-to-the-bare-metal-rehosting-and-fuzzing-the-tesla-wall-connector-to-start-a-worm
   - frida
-  - wolfsentry
+related:
+  - firmxray
+  - embedded-hacking
+  - emu
+  - pedal-to-the-bare-metal-rehosting-and-fuzzing-the-tesla-wall-connector-to-start-a-worm
+  - frida
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-11-03
