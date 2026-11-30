@@ -40,4 +40,4 @@ Generated from page frontmatter by tools/ingest.py; do not edit by hand.
 - [Further Learning and Training](wiki/index-further-learning-and-training.md) — 10 entries
 - [Conference Talks](wiki/index-conference-talks.md) — 5 entries
 - [Security Assessment and Design Guidance](wiki/index-security-assessment-and-design-guidance.md) — 4 entries
-- [Standards and Regulation](wiki/index-standards-and-regulation.md) — 11 entries
+- [Standards and Regulation](wiki/index-standards-and-regulation.md) — 12 entries

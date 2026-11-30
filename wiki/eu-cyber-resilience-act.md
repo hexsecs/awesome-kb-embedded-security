@@ -8,18 +8,25 @@ url: "https://digital-strategy.ec.europa.eu/en/policies/cyber-resilience-act"
 status: unknown
 last_checked: 2026-11-01
 created: 2026-11-01
-updated: 2026-11-16
+updated: 2026-11-30
 depth: stub
 source_list: awesome-embedded-security
 source_commit: ca576ac
 list_summary: "Regulation 2024/2847, setting security requirements and vulnerability reporting obligations for products with digital elements sold in the EU."
 related:
+  - hardware-compliance-handbook
   - rt-thread-security
   - cyber-controller
-  - nist-ir-8259a
   - common-criteria
+  - nist-ir-8259a
   - unece-r155
-  - isa-iec-62443
+related:
+  - hardware-compliance-handbook
+  - rt-thread-security
+  - cyber-controller
+  - common-criteria
+  - nist-ir-8259a
+  - unece-r155
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-11-01

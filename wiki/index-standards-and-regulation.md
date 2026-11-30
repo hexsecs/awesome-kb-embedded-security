@@ -5,6 +5,7 @@
 - [EU Cyber Resilience Act](eu-cyber-resilience-act.md) — Regulation 2024/2847, setting security requirements and vulnerability reporting obligations for products with digital elements sold in the EU.
 - [FIPS 140-3](fips-140-3.md) — US federal requirements for cryptographic modules across four security levels, including the embedded single-chip and multi-chip categories.
 - [GSMA IoT Security Guidelines](gsma-iot-security-guidelines.md) — Industry guidance covering endpoint, network, and service security across the IoT device lifecycle, endorsed by major mobile operators.
+- [Hardware Compliance Handbook](hardware-compliance-handbook.md) — Fact-checked guides to the EU regulations governing hardware and IoT cybersecurity — the Cyber Resilience Act, Radio Equipment Directive, NIS2, and…
 - [ISA/IEC 62443](isa-iec-62443.md) — Industrial automation and control systems security series; part 4-2 defines the component-level requirements that apply to embedded devices.
 - [Matter](matter.md) — Smart home connectivity standard whose specification mandates device attestation, secure boot, and signed over-the-air updates.
 - [NIST IR 8259A](nist-ir-8259a.md) — Baseline technical capabilities expected of IoT devices, referenced by US federal procurement under the IoT Cybersecurity Improvement Act.

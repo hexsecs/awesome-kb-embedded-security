@@ -8,7 +8,7 @@ url: "https://renode.io/"
 status: unknown
 last_checked: 2026-11-01
 created: 2026-11-01
-updated: 2026-11-16
+updated: 2026-11-30
 depth: stub
 source_list: awesome-embedded-security
 source_commit: ca576ac
@@ -19,7 +19,12 @@ related:
   - halucinator
   - afl-2
   - argxtract
-  - sel4
+related:
+  - emu
+  - firmware-security-testing
+  - halucinator
+  - afl-2
+  - argxtract
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-11-01

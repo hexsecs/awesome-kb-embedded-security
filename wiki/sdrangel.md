@@ -8,7 +8,7 @@ url: "https://www.sdrangel.org/"
 status: unknown
 last_checked: 2026-11-01
 created: 2026-11-01
-updated: 2026-11-16
+updated: 2026-11-30
 depth: stub
 source_list: awesome-embedded-security
 source_commit: ca576ac
@@ -17,8 +17,15 @@ related:
   - flipper-zero
   - sdr
   - yard-stick-one
-  - gqrx
   - saleae
+  - gqrx
+  - rtl-433
+related:
+  - flipper-zero
+  - sdr
+  - yard-stick-one
+  - saleae
+  - gqrx
   - rtl-433
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
