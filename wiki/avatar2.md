@@ -8,16 +8,23 @@ url: "https://github.com/avatartwo/avatar2"
 status: unknown
 last_checked: 2026-11-01
 created: 2026-11-01
-updated: 2026-11-16
+updated: 2026-12-01
 depth: stub
 source_list: awesome-embedded-security
 source_commit: ca576ac
 list_summary: "Dynamic analysis orchestration framework for binary firmware that coordinates execution across emulators (QEMU, Unicorn) and real hardware targets."
 related:
   - firmadyne
-  - emu
   - angr-management
   - triton
+  - emu
+  - tpm2-algtest
+  - panda
+related:
+  - firmadyne
+  - angr-management
+  - triton
+  - emu
   - tpm2-algtest
   - panda
 sources:

@@ -8,7 +8,7 @@ url: "https://github.com/dirtyjtag/DirtyJTAG"
 status: unknown
 last_checked: 2026-11-01
 created: 2026-11-01
-updated: 2026-11-16
+updated: 2026-12-01
 depth: stub
 source_list: awesome-embedded-security
 source_commit: ca576ac
@@ -17,9 +17,16 @@ related:
   - urjtag
   - flashrom
   - probe-rs
-  - jtagulator
   - bluetag
   - jtagenum
+  - open-ocd
+related:
+  - urjtag
+  - flashrom
+  - probe-rs
+  - bluetag
+  - jtagenum
+  - open-ocd
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-11-01

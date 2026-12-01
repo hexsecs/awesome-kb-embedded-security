@@ -8,7 +8,7 @@ url: "https://github.com/wolfSSL/wolfssl"
 status: unknown
 last_checked: 2026-11-17
 created: 2026-11-17
-updated: 2026-11-17
+updated: 2026-12-01
 depth: stub
 source_list: awesome-embedded-security
 source_commit: a1948ae
@@ -19,7 +19,14 @@ related:
   - wolfsentry
   - libcoap
   - freertos-security
-  - coap-security
+  - whisperpair
+related:
+  - wolfssh
+  - tls-for-mqtt
+  - wolfsentry
+  - libcoap
+  - freertos-security
+  - whisperpair
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-11-17

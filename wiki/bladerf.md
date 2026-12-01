@@ -8,7 +8,7 @@ url: "https://www.nuand.com/bladerf-2-0-micro/"
 status: unknown
 last_checked: 2026-11-01
 created: 2026-11-01
-updated: 2026-11-28
+updated: 2026-12-01
 depth: stub
 source_list: awesome-embedded-security
 source_commit: ca576ac
@@ -16,17 +16,24 @@ list_summary: "Full-duplex 2x2 MIMO SDR tuning 47 MHz to 6 GHz, with an on-board
 related:
   - limesdr
   - hackrf-one
+  - ice9-bluetooth-sniffer
   - sdr
   - gnu-radio
   - future-sdr
-  - maia-sdr
 related:
   - limesdr
   - hackrf-one
+  - ice9-bluetooth-sniffer
   - sdr
   - gnu-radio
   - future-sdr
-  - maia-sdr
+related:
+  - limesdr
+  - hackrf-one
+  - ice9-bluetooth-sniffer
+  - sdr
+  - gnu-radio
+  - future-sdr
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-11-01

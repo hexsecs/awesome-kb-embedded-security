@@ -8,7 +8,7 @@ url: "https://github.com/sammwyy/BLEeding"
 status: unknown
 last_checked: 2026-11-01
 created: 2026-11-01
-updated: 2026-11-16
+updated: 2026-12-01
 depth: stub
 source_list: awesome-embedded-security
 source_commit: ca576ac
@@ -18,7 +18,14 @@ related:
   - bluetoolkit
   - btlejuice
   - firmxray
-  - nrf-sniffer-for-bluetooth-le
+  - ice9-bluetooth-sniffer
+  - whad-framework
+related:
+  - ble-security-attack-defence
+  - bluetoolkit
+  - btlejuice
+  - firmxray
+  - ice9-bluetooth-sniffer
   - whad-framework
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
