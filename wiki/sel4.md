@@ -8,7 +8,7 @@ url: "https://sel4.systems/"
 status: unknown
 last_checked: 2026-11-01
 created: 2026-11-01
-updated: 2026-11-30
+updated: 2026-12-02
 depth: stub
 source_list: awesome-embedded-security
 source_commit: ca576ac
@@ -19,12 +19,21 @@ related:
   - auditor
   - zephyr-project-security
   - hardware-compliance-handbook
+  - tinypki
 related:
   - meta-raspberrypi-secure
   - ace-riscv
   - auditor
   - zephyr-project-security
   - hardware-compliance-handbook
+  - tinypki
+related:
+  - meta-raspberrypi-secure
+  - ace-riscv
+  - auditor
+  - zephyr-project-security
+  - hardware-compliance-handbook
+  - tinypki
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-11-01
