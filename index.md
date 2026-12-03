@@ -9,7 +9,7 @@ Generated from page frontmatter by tools/ingest.py; do not edit by hand.
 - [Disassemblers/Decompilers](wiki/index-disassemblers-decompilers.md) — 21 entries
 - [Debugging Tools](wiki/index-debugging-tools.md) — 9 entries
 - [USB Emulation and Fuzzing](wiki/index-usb-emulation-and-fuzzing.md) — 4 entries
-- [Secure Boot and Firmware Trust](wiki/index-secure-boot-and-firmware-trust.md) — 9 entries
+- [Secure Boot and Firmware Trust](wiki/index-secure-boot-and-firmware-trust.md) — 10 entries
 - [Firmware Supply Chain and SBOM](wiki/index-firmware-supply-chain-and-sbom.md) — 6 entries
 - [Fuzzing Tools](wiki/index-fuzzing-tools.md) — 8 entries
 - [Security Auditing Frameworks](wiki/index-security-auditing-frameworks.md) — 12 entries
@@ -35,7 +35,7 @@ Generated from page frontmatter by tools/ingest.py; do not edit by hand.
 - [NFC and RFID](wiki/index-nfc-and-rfid.md) — 6 entries
 - [RF Tools (Non-SDR)](wiki/index-rf-tools-non-sdr.md) — 12 entries
 - [Software Defined Radios](wiki/index-software-defined-radios.md) — 8 entries
-- [Software Defined Radio Software](wiki/index-software-defined-radio-software.md) — 9 entries
+- [Software Defined Radio Software](wiki/index-software-defined-radio-software.md) — 10 entries
 - [Wi-Fi Tools](wiki/index-wi-fi-tools.md) — 5 entries
 - [Further Learning and Training](wiki/index-further-learning-and-training.md) — 10 entries
 - [Conference Talks](wiki/index-conference-talks.md) — 5 entries

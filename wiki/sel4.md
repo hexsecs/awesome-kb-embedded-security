@@ -8,31 +8,38 @@ url: "https://sel4.systems/"
 status: unknown
 last_checked: 2026-11-01
 created: 2026-11-01
-updated: 2026-12-02
+updated: 2026-12-03
 depth: stub
 source_list: awesome-embedded-security
 source_commit: ca576ac
 list_summary: "Formally verified microkernel with machine-checked proofs of functional correctness, integrity, and confidentiality, providing the strongest security guarantees of any production OS kernel."
 related:
+  - meta-imx-secure
   - meta-raspberrypi-secure
   - ace-riscv
   - auditor
   - zephyr-project-security
-  - hardware-compliance-handbook
   - tinypki
 related:
+  - meta-imx-secure
   - meta-raspberrypi-secure
   - ace-riscv
   - auditor
   - zephyr-project-security
-  - hardware-compliance-handbook
   - tinypki
 related:
+  - meta-imx-secure
   - meta-raspberrypi-secure
   - ace-riscv
   - auditor
   - zephyr-project-security
-  - hardware-compliance-handbook
+  - tinypki
+related:
+  - meta-imx-secure
+  - meta-raspberrypi-secure
+  - ace-riscv
+  - auditor
+  - zephyr-project-security
   - tinypki
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"

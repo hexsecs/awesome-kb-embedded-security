@@ -8,7 +8,7 @@ url: "https://trustedfirmware-a.readthedocs.io/en/latest/"
 status: unknown
 last_checked: 2026-11-01
 created: 2026-11-01
-updated: 2026-11-16
+updated: 2026-12-03
 depth: stub
 source_list: awesome-embedded-security
 source_commit: ca576ac
@@ -16,10 +16,17 @@ list_summary: "Reference secure-world firmware for Arm A-profile processors, pro
 related:
   - op-tee
   - trusted-firmware-m
+  - meta-imx-secure
   - meta-raspberrypi-secure
   - ace-riscv
   - avb-android-verified-boot
-  - punchboot
+related:
+  - op-tee
+  - trusted-firmware-m
+  - meta-imx-secure
+  - meta-raspberrypi-secure
+  - ace-riscv
+  - avb-android-verified-boot
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-11-01

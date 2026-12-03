@@ -8,7 +8,7 @@ url: "https://csa-iot.org/all-solutions/matter/"
 status: unknown
 last_checked: 2026-11-01
 created: 2026-11-01
-updated: 2026-11-16
+updated: 2026-12-03
 depth: stub
 source_list: awesome-embedded-security
 source_commit: ca576ac
@@ -16,9 +16,16 @@ list_summary: "Smart home connectivity standard whose specification mandates dev
 related:
   - punchboot
   - auditor
-  - mcuboot
-  - meta-raspberrypi-secure
   - unece-r156
+  - mcuboot
+  - meta-imx-secure
+  - iotaudit
+related:
+  - punchboot
+  - auditor
+  - unece-r156
+  - mcuboot
+  - meta-imx-secure
   - iotaudit
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"

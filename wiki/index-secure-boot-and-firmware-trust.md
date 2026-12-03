@@ -3,6 +3,7 @@
 - [Auditor](auditor.md) — Hardware-based attestation app for Android that verifies a device's verified boot state and OS integrity from a second device.
 - [AVB (Android Verified Boot)](avb-android-verified-boot.md) — Reference implementation and design guidance for chained trust and verified partitions in embedded Android systems.
 - [MCUboot](mcuboot.md) — Secure bootloader for 32-bit microcontrollers supporting signed images, rollback protection, and measured boot flows.
+- [meta-imx-secure](meta-imx-secure.md) — Yocto layer providing a security-hardened baseline for NXP i.MX images, with a signed boot chain, verified and encrypted storage, runtime integrity checks…
 - [meta-raspberrypi-secure](meta-raspberrypi-secure.md) — Yocto layer providing a security-hardened baseline for Raspberry Pi images, with a signed boot chain, verified and encrypted storage, runtime integrity…
 - [Punchboot](punchboot.md) — Secure bootloader for NXP i.MX systems that verifies signed images in the boot chain, with A/B updates and automatic rollback.
 - [rpi-sb-provisioner](rpi-sb-provisioner.md) — Automated provisioning station that programs secure boot and storage encryption on Raspberry Pi devices over USB.

@@ -8,7 +8,7 @@ url: "https://docs.u-boot.org/en/latest/usage/fit/verified-boot.html"
 status: unknown
 last_checked: 2026-11-01
 created: 2026-11-01
-updated: 2026-11-16
+updated: 2026-12-03
 depth: stub
 source_list: awesome-embedded-security
 source_commit: ca576ac
@@ -16,6 +16,14 @@ list_summary: "FIT-signature based verified boot support for embedded Linux boot
 related:
   - avb-android-verified-boot
   - auditor
+  - meta-imx-secure
+  - meta-raspberrypi-secure
+  - zephyr-project-security
+  - wolfboot
+related:
+  - avb-android-verified-boot
+  - auditor
+  - meta-imx-secure
   - meta-raspberrypi-secure
   - zephyr-project-security
   - wolfboot

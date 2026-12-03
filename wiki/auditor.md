@@ -8,17 +8,24 @@ url: "https://github.com/GrapheneOS/Auditor"
 status: unknown
 last_checked: 2026-11-01
 created: 2026-11-01
-updated: 2026-11-16
+updated: 2026-12-03
 depth: stub
 source_list: awesome-embedded-security
 source_commit: ca576ac
 list_summary: "Hardware-based attestation app for Android that verifies a device's verified boot state and OS integrity from a second device."
 related:
   - u-boot-verified-boot
-  - meta-raspberrypi-secure
   - avb-android-verified-boot
+  - meta-imx-secure
+  - meta-raspberrypi-secure
   - matter
-  - punchboot
+  - sel4
+related:
+  - u-boot-verified-boot
+  - avb-android-verified-boot
+  - meta-imx-secure
+  - meta-raspberrypi-secure
+  - matter
   - sel4
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"

@@ -8,7 +8,7 @@ url: "https://github.com/Mobile-IoT-Security-Lab/IoTPwnBench"
 status: unknown
 last_checked: 2026-11-25
 created: 2026-11-25
-updated: 2026-11-28
+updated: 2026-12-03
 depth: stub
 source_list: awesome-embedded-security
 source_commit: c9512c5
@@ -17,16 +17,23 @@ related:
   - dvid
   - root-node
   - fwhunt
+  - meta-imx-secure
   - meta-raspberrypi-secure
   - gattacker
-  - swtpm
 related:
   - dvid
   - root-node
   - fwhunt
+  - meta-imx-secure
   - meta-raspberrypi-secure
   - gattacker
-  - swtpm
+related:
+  - dvid
+  - root-node
+  - fwhunt
+  - meta-imx-secure
+  - meta-raspberrypi-secure
+  - gattacker
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-11-25

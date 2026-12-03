@@ -8,7 +8,7 @@ url: "https://android.googlesource.com/platform/external/avb/+/master/README.md"
 status: unknown
 last_checked: 2026-11-01
 created: 2026-11-01
-updated: 2026-11-16
+updated: 2026-12-03
 depth: stub
 source_list: awesome-embedded-security
 source_commit: ca576ac
@@ -17,8 +17,15 @@ related:
   - u-boot-verified-boot
   - trusted-firmware-a
   - auditor
+  - meta-imx-secure
   - meta-raspberrypi-secure
-  - tpm-2-0-reference-implementation
+  - tpm2-tss
+related:
+  - u-boot-verified-boot
+  - trusted-firmware-a
+  - auditor
+  - meta-imx-secure
+  - meta-raspberrypi-secure
   - tpm2-tss
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"

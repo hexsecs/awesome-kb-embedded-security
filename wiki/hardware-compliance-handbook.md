@@ -8,7 +8,7 @@ url: "https://github.com/Platanor/hardware-compliance-handbook"
 status: unknown
 last_checked: 2026-11-30
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-03
 depth: stub
 source_list: awesome-embedded-security
 source_commit: 64401c7
@@ -19,7 +19,12 @@ related:
   - firmware-analysis-and-comparison-tool-fact
   - unece-r155
   - sdrangel
-  - sel4
+related:
+  - eu-cyber-resilience-act
+  - nist-ir-8259a
+  - firmware-analysis-and-comparison-tool-fact
+  - unece-r155
+  - sdrangel
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-11-30

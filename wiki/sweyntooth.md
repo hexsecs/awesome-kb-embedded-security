@@ -8,7 +8,7 @@ url: "https://github.com/Matheus-Garbelini/sweyntooth_bluetooth_low_energy_attac
 status: unknown
 last_checked: 2026-11-01
 created: 2026-11-01
-updated: 2026-11-16
+updated: 2026-12-03
 depth: stub
 source_list: awesome-embedded-security
 source_commit: ca576ac
@@ -18,7 +18,14 @@ related:
   - braktooth
   - bluetoolkit
   - ble-security-attack-defence
-  - halucinator
+  - meta-imx-secure
+  - fips-140-3
+related:
+  - firmxray
+  - braktooth
+  - bluetoolkit
+  - ble-security-attack-defence
+  - meta-imx-secure
   - fips-140-3
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"

@@ -8,7 +8,7 @@ url: "https://sigrok.org/"
 status: unknown
 last_checked: 2026-11-01
 created: 2026-11-01
-updated: 2026-11-16
+updated: 2026-12-03
 depth: stub
 source_list: awesome-embedded-security
 source_commit: ca576ac
@@ -18,7 +18,13 @@ related:
   - jtagulator
   - pyocd
   - qiling
-  - sdr
+  - rf-swift
+related:
+  - dsview
+  - jtagulator
+  - pyocd
+  - qiling
+  - rf-swift
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-11-01

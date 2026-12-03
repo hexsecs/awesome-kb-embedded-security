@@ -8,7 +8,7 @@ url: "https://github.com/chipsec/chipsec"
 status: unknown
 last_checked: 2026-11-01
 created: 2026-11-01
-updated: 2026-11-16
+updated: 2026-12-03
 depth: stub
 source_list: awesome-embedded-security
 source_commit: ca576ac
@@ -16,8 +16,13 @@ list_summary: "Platform security assessment framework with firmware and chipset 
 related:
   - flare-floss
   - ghostesp
-  - fwhunt
   - mithril
+  - fwhunt
+related:
+  - flare-floss
+  - ghostesp
+  - mithril
+  - fwhunt
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-11-01
