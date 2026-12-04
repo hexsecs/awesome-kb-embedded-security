@@ -4,5 +4,6 @@
 - [Grype](grype.md) — Vulnerability scanner that consumes SBOMs to identify known CVEs in firmware dependencies.
 - [in-toto](in-toto.md) — Framework for supply chain integrity that records signed provenance steps and enforces layout verification.
 - [mithril](mithril.md) — Offline static scanner for firmware contents that recovers embedded secrets, SBOMs, CVEs, licenses, and weak or leaked keys from single files or unpacked…
+- [pqscan](pqscan.md) — Scans compiled firmware and binaries for cryptographic algorithms without source code, reading machine code across MIPS, ARM, AArch64, PowerPC, and RISC-V…
 - [Sigstore Cosign](sigstore-cosign.md) — Tooling for keyless signing and verification of firmware/container artifacts in CI/CD pipelines.
 - [Syft](syft.md) — SBOM generator for filesystems and artifacts, useful for firmware package/component inventories.
