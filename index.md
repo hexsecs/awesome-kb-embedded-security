@@ -12,7 +12,7 @@ Generated from page frontmatter by tools/ingest.py; do not edit by hand.
 - [Secure Boot and Firmware Trust](wiki/index-secure-boot-and-firmware-trust.md) — 10 entries
 - [Firmware Supply Chain and SBOM](wiki/index-firmware-supply-chain-and-sbom.md) — 7 entries
 - [Fuzzing Tools](wiki/index-fuzzing-tools.md) — 8 entries
-- [Security Auditing Frameworks](wiki/index-security-auditing-frameworks.md) — 12 entries
+- [Security Auditing Frameworks](wiki/index-security-auditing-frameworks.md) — 13 entries
 - [Firmware Taint Analysis](wiki/index-firmware-taint-analysis.md) — 4 entries
 - [RTOS Security](wiki/index-rtos-security.md) — 6 entries
 - [TEE/Trusted Execution Environments](wiki/index-tee-trusted-execution-environments.md) — 10 entries
@@ -36,8 +36,8 @@ Generated from page frontmatter by tools/ingest.py; do not edit by hand.
 - [RF Tools (Non-SDR)](wiki/index-rf-tools-non-sdr.md) — 12 entries
 - [Software Defined Radios](wiki/index-software-defined-radios.md) — 8 entries
 - [Software Defined Radio Software](wiki/index-software-defined-radio-software.md) — 10 entries
-- [Wi-Fi Tools](wiki/index-wi-fi-tools.md) — 5 entries
+- [Wi-Fi Tools](wiki/index-wi-fi-tools.md) — 6 entries
 - [Further Learning and Training](wiki/index-further-learning-and-training.md) — 10 entries
-- [Conference Talks](wiki/index-conference-talks.md) — 5 entries
+- [Conference Talks](wiki/index-conference-talks.md) — 6 entries
 - [Security Assessment and Design Guidance](wiki/index-security-assessment-and-design-guidance.md) — 4 entries
 - [Standards and Regulation](wiki/index-standards-and-regulation.md) — 12 entries

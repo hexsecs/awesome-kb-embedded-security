@@ -8,7 +8,7 @@ url: "https://github.com/purseclab/Patcherex2"
 status: unknown
 last_checked: 2026-11-01
 created: 2026-11-01
-updated: 2026-11-21
+updated: 2026-12-05
 depth: stub
 source_list: awesome-embedded-security
 source_commit: ca576ac
@@ -16,24 +16,31 @@ list_summary: "Static binary patching framework for x86, ARM, MIPS, and PowerPC,
 related:
   - gef
   - retdec
+  - pqscan
   - dvrf
-  - unicorn-engine
   - checksec
-  - internalblue
+  - unicorn-engine
 related:
   - gef
   - retdec
+  - pqscan
   - dvrf
-  - unicorn-engine
   - checksec
-  - internalblue
+  - unicorn-engine
 related:
   - gef
   - retdec
+  - pqscan
   - dvrf
-  - unicorn-engine
   - checksec
-  - internalblue
+  - unicorn-engine
+related:
+  - gef
+  - retdec
+  - pqscan
+  - dvrf
+  - checksec
+  - unicorn-engine
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-11-01

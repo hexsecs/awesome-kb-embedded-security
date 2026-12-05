@@ -8,7 +8,7 @@ url: "https://www.nuand.com/bladerf-2-0-micro/"
 status: unknown
 last_checked: 2026-11-01
 created: 2026-11-01
-updated: 2026-12-02
+updated: 2026-12-05
 depth: stub
 source_list: awesome-embedded-security
 source_commit: ca576ac
@@ -17,29 +17,36 @@ related:
   - limesdr
   - hackrf-one
   - ice9-bluetooth-sniffer
-  - gnu-radio
   - sdr
+  - gnu-radio
   - future-sdr
 related:
   - limesdr
   - hackrf-one
   - ice9-bluetooth-sniffer
-  - gnu-radio
   - sdr
+  - gnu-radio
   - future-sdr
 related:
   - limesdr
   - hackrf-one
   - ice9-bluetooth-sniffer
-  - gnu-radio
   - sdr
+  - gnu-radio
   - future-sdr
 related:
   - limesdr
   - hackrf-one
   - ice9-bluetooth-sniffer
-  - gnu-radio
   - sdr
+  - gnu-radio
+  - future-sdr
+related:
+  - limesdr
+  - hackrf-one
+  - ice9-bluetooth-sniffer
+  - sdr
+  - gnu-radio
   - future-sdr
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"

@@ -8,7 +8,7 @@ url: "https://github.com/cmu-sei/cert-uefi-parser"
 status: unknown
 last_checked: 2026-11-05
 created: 2026-11-05
-updated: 2026-11-16
+updated: 2026-12-05
 depth: stub
 source_list: awesome-embedded-security
 source_commit: f4f2547
@@ -19,7 +19,12 @@ related:
   - firmadyne
   - binwalk
   - lief
-  - vulhunt
+related:
+  - uefitool
+  - fwhunt
+  - firmadyne
+  - binwalk
+  - lief
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-11-05

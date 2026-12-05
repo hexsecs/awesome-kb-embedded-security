@@ -8,7 +8,7 @@ url: "https://github.com/fgsect/EM-Fault-It-Yourself"
 status: unknown
 last_checked: 2026-11-01
 created: 2026-11-01
-updated: 2026-12-03
+updated: 2026-12-05
 depth: stub
 source_list: awesome-embedded-security
 source_commit: ca576ac
@@ -16,14 +16,20 @@ list_summary: "Motorized XYZ-stage EMFI platform targeting desktop and server So
 related:
   - faulty-cat
   - chipshouter
-  - amd-sev
   - rf-swift
+  - amd-sev
   - picoemp
 related:
   - faulty-cat
   - chipshouter
-  - amd-sev
   - rf-swift
+  - amd-sev
+  - picoemp
+related:
+  - faulty-cat
+  - chipshouter
+  - rf-swift
+  - amd-sev
   - picoemp
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"

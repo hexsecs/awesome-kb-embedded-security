@@ -8,7 +8,7 @@ url: "https://github.com/evanslify/onepct"
 status: unknown
 last_checked: 2026-11-01
 created: 2026-11-01
-updated: 2026-11-29
+updated: 2026-12-05
 depth: stub
 source_list: awesome-embedded-security
 source_commit: ca576ac
@@ -19,21 +19,28 @@ related:
   - firmware-analysis-toolkit
   - breaking-the-root-of-trust-practical-side-channel-key-extraction-from-a-tpm
   - breakmeifyoucan-exploiting-keyspace-reduction-and-relay-attacks-in-3des-and-aes-protected-nfc-technologies
-  - firmae
+  - confusing-cnns-on-npus-with-llms-using-fi-or-how-much-ai-can-we-fit
 related:
   - pedal-to-the-bare-metal-rehosting-and-fuzzing-the-tesla-wall-connector-to-start-a-worm
   - oobscan
   - firmware-analysis-toolkit
   - breaking-the-root-of-trust-practical-side-channel-key-extraction-from-a-tpm
   - breakmeifyoucan-exploiting-keyspace-reduction-and-relay-attacks-in-3des-and-aes-protected-nfc-technologies
-  - firmae
+  - confusing-cnns-on-npus-with-llms-using-fi-or-how-much-ai-can-we-fit
 related:
   - pedal-to-the-bare-metal-rehosting-and-fuzzing-the-tesla-wall-connector-to-start-a-worm
   - oobscan
   - firmware-analysis-toolkit
   - breaking-the-root-of-trust-practical-side-channel-key-extraction-from-a-tpm
   - breakmeifyoucan-exploiting-keyspace-reduction-and-relay-attacks-in-3des-and-aes-protected-nfc-technologies
-  - firmae
+  - confusing-cnns-on-npus-with-llms-using-fi-or-how-much-ai-can-we-fit
+related:
+  - pedal-to-the-bare-metal-rehosting-and-fuzzing-the-tesla-wall-connector-to-start-a-worm
+  - oobscan
+  - firmware-analysis-toolkit
+  - breaking-the-root-of-trust-practical-side-channel-key-extraction-from-a-tpm
+  - breakmeifyoucan-exploiting-keyspace-reduction-and-relay-attacks-in-3des-and-aes-protected-nfc-technologies
+  - confusing-cnns-on-npus-with-llms-using-fi-or-how-much-ai-can-we-fit
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-11-01

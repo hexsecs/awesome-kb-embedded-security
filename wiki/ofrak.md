@@ -8,7 +8,7 @@ url: "https://github.com/redballoonsecurity/ofrak"
 status: unknown
 last_checked: 2026-11-01
 created: 2026-11-01
-updated: 2026-11-16
+updated: 2026-12-05
 depth: stub
 source_list: awesome-embedded-security
 source_commit: ca576ac
@@ -17,8 +17,14 @@ related:
   - lief
   - cwe-checker
   - cve-binary-tool
-  - flare-floss
   - angr
+  - binary-ninja
+related:
+  - lief
+  - cwe-checker
+  - cve-binary-tool
+  - angr
+  - binary-ninja
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-11-01

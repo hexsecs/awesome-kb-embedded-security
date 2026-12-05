@@ -8,7 +8,7 @@ url: "https://github.com/runZeroInc/oobscan"
 status: unknown
 last_checked: 2026-11-13
 created: 2026-11-13
-updated: 2026-11-29
+updated: 2026-12-05
 depth: stub
 source_list: awesome-embedded-security
 source_commit: f9c95bf
@@ -18,12 +18,21 @@ related:
   - pedal-to-the-bare-metal-rehosting-and-fuzzing-the-tesla-wall-connector-to-start-a-worm
   - sdrplay-rsp
   - iotaudit
+  - treasure-map
   - bjorn
 related:
   - onepct
   - pedal-to-the-bare-metal-rehosting-and-fuzzing-the-tesla-wall-connector-to-start-a-worm
   - sdrplay-rsp
   - iotaudit
+  - treasure-map
+  - bjorn
+related:
+  - onepct
+  - pedal-to-the-bare-metal-rehosting-and-fuzzing-the-tesla-wall-connector-to-start-a-worm
+  - sdrplay-rsp
+  - iotaudit
+  - treasure-map
   - bjorn
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
