@@ -16,20 +16,26 @@ list_summary: "Motorized XYZ-stage EMFI platform targeting desktop and server So
 related:
   - faulty-cat
   - chipshouter
-  - rf-swift
   - amd-sev
+  - rf-swift
   - picoemp
 related:
   - faulty-cat
   - chipshouter
-  - rf-swift
   - amd-sev
+  - rf-swift
   - picoemp
 related:
   - faulty-cat
   - chipshouter
-  - rf-swift
   - amd-sev
+  - rf-swift
+  - picoemp
+related:
+  - faulty-cat
+  - chipshouter
+  - amd-sev
+  - rf-swift
   - picoemp
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"

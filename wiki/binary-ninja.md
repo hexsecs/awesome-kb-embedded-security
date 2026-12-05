@@ -16,23 +16,30 @@ list_summary: "Interactive disassembler, decompiler, and binary analysis platfor
 related:
   - dewolf
   - rizin
+  - ifda
   - ida-pro
   - firmsolo
-  - barf
   - bindiff
 related:
   - dewolf
   - rizin
+  - ifda
   - ida-pro
   - firmsolo
-  - barf
   - bindiff
 related:
   - dewolf
   - rizin
+  - ifda
   - ida-pro
   - firmsolo
-  - barf
+  - bindiff
+related:
+  - dewolf
+  - rizin
+  - ifda
+  - ida-pro
+  - firmsolo
   - bindiff
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"

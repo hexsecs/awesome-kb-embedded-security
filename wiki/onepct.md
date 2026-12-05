@@ -16,30 +16,37 @@ list_summary: "Tooling for LLM-assisted vulnerability discovery in IoT and embed
 related:
   - pedal-to-the-bare-metal-rehosting-and-fuzzing-the-tesla-wall-connector-to-start-a-worm
   - oobscan
+  - ifda
   - firmware-analysis-toolkit
   - breaking-the-root-of-trust-practical-side-channel-key-extraction-from-a-tpm
-  - breakmeifyoucan-exploiting-keyspace-reduction-and-relay-attacks-in-3des-and-aes-protected-nfc-technologies
   - confusing-cnns-on-npus-with-llms-using-fi-or-how-much-ai-can-we-fit
 related:
   - pedal-to-the-bare-metal-rehosting-and-fuzzing-the-tesla-wall-connector-to-start-a-worm
   - oobscan
+  - ifda
   - firmware-analysis-toolkit
   - breaking-the-root-of-trust-practical-side-channel-key-extraction-from-a-tpm
-  - breakmeifyoucan-exploiting-keyspace-reduction-and-relay-attacks-in-3des-and-aes-protected-nfc-technologies
   - confusing-cnns-on-npus-with-llms-using-fi-or-how-much-ai-can-we-fit
 related:
   - pedal-to-the-bare-metal-rehosting-and-fuzzing-the-tesla-wall-connector-to-start-a-worm
   - oobscan
+  - ifda
   - firmware-analysis-toolkit
   - breaking-the-root-of-trust-practical-side-channel-key-extraction-from-a-tpm
-  - breakmeifyoucan-exploiting-keyspace-reduction-and-relay-attacks-in-3des-and-aes-protected-nfc-technologies
   - confusing-cnns-on-npus-with-llms-using-fi-or-how-much-ai-can-we-fit
 related:
   - pedal-to-the-bare-metal-rehosting-and-fuzzing-the-tesla-wall-connector-to-start-a-worm
   - oobscan
+  - ifda
   - firmware-analysis-toolkit
   - breaking-the-root-of-trust-practical-side-channel-key-extraction-from-a-tpm
-  - breakmeifyoucan-exploiting-keyspace-reduction-and-relay-attacks-in-3des-and-aes-protected-nfc-technologies
+  - confusing-cnns-on-npus-with-llms-using-fi-or-how-much-ai-can-we-fit
+related:
+  - pedal-to-the-bare-metal-rehosting-and-fuzzing-the-tesla-wall-connector-to-start-a-worm
+  - oobscan
+  - ifda
+  - firmware-analysis-toolkit
+  - breaking-the-root-of-trust-practical-side-channel-key-extraction-from-a-tpm
   - confusing-cnns-on-npus-with-llms-using-fi-or-how-much-ai-can-we-fit
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"

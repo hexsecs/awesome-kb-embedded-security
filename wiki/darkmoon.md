@@ -8,7 +8,7 @@ url: "https://github.com/ASCIT31/Dark-Moon"
 status: unknown
 last_checked: 2026-11-01
 created: 2026-11-01
-updated: 2026-11-16
+updated: 2026-12-05
 depth: stub
 source_list: awesome-embedded-security
 source_commit: ca576ac
@@ -18,7 +18,14 @@ related:
   - metasploit
   - firmware-security-testing
   - owasp-iot-security-testing-guide
-  - chipshouter
+  - ifda
+  - fwanalyzer-firmware-analyzer
+related:
+  - firmware-analysis-and-comparison-tool-fact
+  - metasploit
+  - firmware-security-testing
+  - owasp-iot-security-testing-guide
+  - ifda
   - fwanalyzer-firmware-analyzer
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"

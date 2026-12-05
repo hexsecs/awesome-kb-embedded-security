@@ -19,14 +19,21 @@ related:
   - bluetag
   - embedded-hacking
   - logicanalyzer
-  - em-fault-it-yourself
+  - dewolf
 related:
   - faulty-cat
   - chipshouter
   - bluetag
   - embedded-hacking
   - logicanalyzer
-  - em-fault-it-yourself
+  - dewolf
+related:
+  - faulty-cat
+  - chipshouter
+  - bluetag
+  - embedded-hacking
+  - logicanalyzer
+  - dewolf
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-11-01
