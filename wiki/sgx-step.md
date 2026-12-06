@@ -8,12 +8,20 @@ url: "https://github.com/jovanbulck/sgx-step"
 status: unknown
 last_checked: 2026-11-01
 created: 2026-11-01
-updated: 2026-11-16
+updated: 2026-12-06
 depth: stub
 source_list: awesome-embedded-security
 source_commit: ca576ac
 list_summary: "Framework for precise single-stepping of SGX enclaves to enable controlled-channel and side-channel attacks."
 related:
+  - security-analysis-of-bluetooth-channel-sounding-protocol-and-implementations
+  - chipwhisperer
+  - jlsca
+  - scale
+  - breaking-the-root-of-trust-practical-side-channel-key-extraction-from-a-tpm
+  - intel-sgx-sdk
+related:
+  - security-analysis-of-bluetooth-channel-sounding-protocol-and-implementations
   - chipwhisperer
   - jlsca
   - scale

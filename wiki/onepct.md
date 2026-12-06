@@ -8,7 +8,7 @@ url: "https://github.com/evanslify/onepct"
 status: unknown
 last_checked: 2026-11-01
 created: 2026-11-01
-updated: 2026-12-05
+updated: 2026-12-06
 depth: stub
 source_list: awesome-embedded-security
 source_commit: ca576ac
@@ -18,36 +18,43 @@ related:
   - oobscan
   - ifda
   - firmware-analysis-toolkit
-  - breaking-the-root-of-trust-practical-side-channel-key-extraction-from-a-tpm
-  - confusing-cnns-on-npus-with-llms-using-fi-or-how-much-ai-can-we-fit
+  - your-mediatek-wifi-chip-s-secrets-bypassing-firmware-encryption
+  - firmae
 related:
   - pedal-to-the-bare-metal-rehosting-and-fuzzing-the-tesla-wall-connector-to-start-a-worm
   - oobscan
   - ifda
   - firmware-analysis-toolkit
-  - breaking-the-root-of-trust-practical-side-channel-key-extraction-from-a-tpm
-  - confusing-cnns-on-npus-with-llms-using-fi-or-how-much-ai-can-we-fit
+  - your-mediatek-wifi-chip-s-secrets-bypassing-firmware-encryption
+  - firmae
 related:
   - pedal-to-the-bare-metal-rehosting-and-fuzzing-the-tesla-wall-connector-to-start-a-worm
   - oobscan
   - ifda
   - firmware-analysis-toolkit
-  - breaking-the-root-of-trust-practical-side-channel-key-extraction-from-a-tpm
-  - confusing-cnns-on-npus-with-llms-using-fi-or-how-much-ai-can-we-fit
+  - your-mediatek-wifi-chip-s-secrets-bypassing-firmware-encryption
+  - firmae
 related:
   - pedal-to-the-bare-metal-rehosting-and-fuzzing-the-tesla-wall-connector-to-start-a-worm
   - oobscan
   - ifda
   - firmware-analysis-toolkit
-  - breaking-the-root-of-trust-practical-side-channel-key-extraction-from-a-tpm
-  - confusing-cnns-on-npus-with-llms-using-fi-or-how-much-ai-can-we-fit
+  - your-mediatek-wifi-chip-s-secrets-bypassing-firmware-encryption
+  - firmae
 related:
   - pedal-to-the-bare-metal-rehosting-and-fuzzing-the-tesla-wall-connector-to-start-a-worm
   - oobscan
   - ifda
   - firmware-analysis-toolkit
-  - breaking-the-root-of-trust-practical-side-channel-key-extraction-from-a-tpm
-  - confusing-cnns-on-npus-with-llms-using-fi-or-how-much-ai-can-we-fit
+  - your-mediatek-wifi-chip-s-secrets-bypassing-firmware-encryption
+  - firmae
+related:
+  - pedal-to-the-bare-metal-rehosting-and-fuzzing-the-tesla-wall-connector-to-start-a-worm
+  - oobscan
+  - ifda
+  - firmware-analysis-toolkit
+  - your-mediatek-wifi-chip-s-secrets-bypassing-firmware-encryption
+  - firmae
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-11-01

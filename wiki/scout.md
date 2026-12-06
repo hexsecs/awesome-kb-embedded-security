@@ -8,12 +8,20 @@ url: "https://github.com/R00T-Kim/SCOUT"
 status: unknown
 last_checked: 2026-11-01
 created: 2026-11-01
-updated: 2026-11-16
+updated: 2026-12-06
 depth: stub
 source_list: awesome-embedded-security
 source_commit: ca576ac
 list_summary: "Deterministic firmware analysis pipeline emitting SARIF 2.1, CycloneDX 1.6 + VEX SBOM, and hash-anchored evidence chains; auto-detects Ghidra and runs P-code SSA dataflow taint with 4-tier confidence caps. Pure stdlib (no pip dependencies)."
 related:
+  - mobilized-immobilizer-bypassing-motorcycle-security
+  - rea
+  - ghidra
+  - ghidriff
+  - syft
+  - nist-sp-800-193
+related:
+  - mobilized-immobilizer-bypassing-motorcycle-security
   - rea
   - ghidra
   - ghidriff

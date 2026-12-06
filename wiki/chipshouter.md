@@ -8,21 +8,30 @@ url: "https://github.com/newaetech/ChipSHOUTER"
 status: unknown
 last_checked: 2026-11-01
 created: 2026-11-01
-updated: 2026-12-05
+updated: 2026-12-06
 depth: stub
 source_list: awesome-embedded-security
 source_commit: ca576ac
 list_summary: "Benchtop electromagnetic fault injection platform from NewAE with a documented Python API and published schematic; the hardware itself is not open, unlike the PicoEMP derived from it."
 related:
-  - faulty-cat
   - picoemp
+  - faulty-cat
   - picoglitcher
+  - supercharging-the-picoemp-with-surplus-high-voltage-supplies
   - chipwhisperer
   - em-fault-it-yourself
 related:
-  - faulty-cat
   - picoemp
+  - faulty-cat
   - picoglitcher
+  - supercharging-the-picoemp-with-surplus-high-voltage-supplies
+  - chipwhisperer
+  - em-fault-it-yourself
+related:
+  - picoemp
+  - faulty-cat
+  - picoglitcher
+  - supercharging-the-picoemp-with-surplus-high-voltage-supplies
   - chipwhisperer
   - em-fault-it-yourself
 sources:

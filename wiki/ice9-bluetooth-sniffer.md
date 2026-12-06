@@ -8,18 +8,25 @@ url: "https://github.com/mikeryan/ice9-bluetooth-sniffer"
 status: unknown
 last_checked: 2026-12-01
 created: 2026-12-01
-updated: 2026-12-01
+updated: 2026-12-06
 depth: stub
 source_list: awesome-embedded-security
 source_commit: 601d282
 list_summary: "Wireshark-compatible all-channel BLE sniffer for bladeRF, with wideband Bluetooth sniffing for HackRF and USRP."
 related:
   - nrf-sniffer-for-bluetooth-le
+  - security-analysis-of-bluetooth-channel-sounding-protocol-and-implementations
   - bladerf
   - usrp
   - hackrf-one
-  - ble-security-attack-defence
-  - bleeding
+  - minino
+related:
+  - nrf-sniffer-for-bluetooth-le
+  - security-analysis-of-bluetooth-channel-sounding-protocol-and-implementations
+  - bladerf
+  - usrp
+  - hackrf-one
+  - minino
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-12-01
