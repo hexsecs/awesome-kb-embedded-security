@@ -8,7 +8,7 @@ url: "https://github.com/McMCCRU/SNANDer"
 status: unknown
 last_checked: 2026-11-01
 created: 2026-11-01
-updated: 2026-11-16
+updated: 2026-12-07
 depth: stub
 source_list: awesome-embedded-security
 source_commit: ca576ac
@@ -16,10 +16,17 @@ list_summary: "CLI programmer for SPI NOR/NAND flash and I2C EEPROMs using the u
 related:
   - nando
   - esp32-bit-pirate
+  - the-flash-chip-doesn-t-lie-firmware-supply-chain-attacks-and-a-ctf-you-can-take-home
   - saleae
   - flashrom
   - raw-gadget
-  - the-sleuth-kit
+related:
+  - nando
+  - esp32-bit-pirate
+  - the-flash-chip-doesn-t-lie-firmware-supply-chain-attacks-and-a-ctf-you-can-take-home
+  - saleae
+  - flashrom
+  - raw-gadget
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-11-01

@@ -8,15 +8,21 @@ url: "https://airspy.com/"
 status: unknown
 last_checked: 2026-11-01
 created: 2026-11-01
-updated: 2026-11-16
+updated: 2026-12-07
 depth: stub
 source_list: awesome-embedded-security
 source_commit: ca576ac
 list_summary: "Receive-only SDRs with high dynamic range and front-end filtering, covering HF through 1.8 GHz depending on model."
 related:
   - satc
-  - yard-stick-one
   - tock-os
+  - yard-stick-one
+  - sdrplay-rsp
+  - microcorruption
+related:
+  - satc
+  - tock-os
+  - yard-stick-one
   - sdrplay-rsp
   - microcorruption
 sources:

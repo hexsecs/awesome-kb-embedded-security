@@ -8,7 +8,7 @@ url: "https://youtu.be/WNpW52x-EWY"
 status: unknown
 last_checked: 2026-11-14
 created: 2026-11-14
-updated: 2026-12-06
+updated: 2026-12-07
 depth: stub
 source_list: awesome-embedded-security
 source_commit: a71bc48
@@ -19,35 +19,42 @@ related:
   - hacking-5g-from-radio-security-to-the-apis
   - security-analysis-of-bluetooth-channel-sounding-protocol-and-implementations
   - miasm
-  - barf
+  - hardware-in-the-loop-reverse-engineering-a-vr-headset-link
 related:
   - hacking-hearts-by-reverse-engineering-pacemaker-firmware
   - mobilized-immobilizer-bypassing-motorcycle-security
   - hacking-5g-from-radio-security-to-the-apis
   - security-analysis-of-bluetooth-channel-sounding-protocol-and-implementations
   - miasm
-  - barf
+  - hardware-in-the-loop-reverse-engineering-a-vr-headset-link
 related:
   - hacking-hearts-by-reverse-engineering-pacemaker-firmware
   - mobilized-immobilizer-bypassing-motorcycle-security
   - hacking-5g-from-radio-security-to-the-apis
   - security-analysis-of-bluetooth-channel-sounding-protocol-and-implementations
   - miasm
-  - barf
+  - hardware-in-the-loop-reverse-engineering-a-vr-headset-link
 related:
   - hacking-hearts-by-reverse-engineering-pacemaker-firmware
   - mobilized-immobilizer-bypassing-motorcycle-security
   - hacking-5g-from-radio-security-to-the-apis
   - security-analysis-of-bluetooth-channel-sounding-protocol-and-implementations
   - miasm
-  - barf
+  - hardware-in-the-loop-reverse-engineering-a-vr-headset-link
 related:
   - hacking-hearts-by-reverse-engineering-pacemaker-firmware
   - mobilized-immobilizer-bypassing-motorcycle-security
   - hacking-5g-from-radio-security-to-the-apis
   - security-analysis-of-bluetooth-channel-sounding-protocol-and-implementations
   - miasm
-  - barf
+  - hardware-in-the-loop-reverse-engineering-a-vr-headset-link
+related:
+  - hacking-hearts-by-reverse-engineering-pacemaker-firmware
+  - mobilized-immobilizer-bypassing-motorcycle-security
+  - hacking-5g-from-radio-security-to-the-apis
+  - security-analysis-of-bluetooth-channel-sounding-protocol-and-implementations
+  - miasm
+  - hardware-in-the-loop-reverse-engineering-a-vr-headset-link
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-11-14

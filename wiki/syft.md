@@ -8,7 +8,7 @@ url: "https://github.com/anchore/syft"
 status: unknown
 last_checked: 2026-11-01
 created: 2026-11-01
-updated: 2026-11-21
+updated: 2026-12-07
 depth: stub
 source_list: awesome-embedded-security
 source_commit: ca576ac
@@ -17,14 +17,20 @@ related:
   - sigstore-cosign
   - moria
   - scout
+  - the-flash-chip-doesn-t-lie-firmware-supply-chain-attacks-and-a-ctf-you-can-take-home
   - firmware-archaeology-toolset
-  - grype
 related:
   - sigstore-cosign
   - moria
   - scout
+  - the-flash-chip-doesn-t-lie-firmware-supply-chain-attacks-and-a-ctf-you-can-take-home
   - firmware-archaeology-toolset
-  - grype
+related:
+  - sigstore-cosign
+  - moria
+  - scout
+  - the-flash-chip-doesn-t-lie-firmware-supply-chain-attacks-and-a-ctf-you-can-take-home
+  - firmware-archaeology-toolset
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-11-01

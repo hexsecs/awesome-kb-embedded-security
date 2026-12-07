@@ -8,7 +8,7 @@ url: "https://github.com/Matheus-Garbelini/sweyntooth_bluetooth_low_energy_attac
 status: unknown
 last_checked: 2026-11-01
 created: 2026-11-01
-updated: 2026-12-03
+updated: 2026-12-07
 depth: stub
 source_list: awesome-embedded-security
 source_commit: ca576ac
@@ -17,15 +17,22 @@ related:
   - firmxray
   - braktooth
   - bluetoolkit
+  - hardware-in-the-loop-reverse-engineering-a-vr-headset-link
   - ble-security-attack-defence
-  - meta-imx-secure
   - fips-140-3
 related:
   - firmxray
   - braktooth
   - bluetoolkit
+  - hardware-in-the-loop-reverse-engineering-a-vr-headset-link
   - ble-security-attack-defence
-  - meta-imx-secure
+  - fips-140-3
+related:
+  - firmxray
+  - braktooth
+  - bluetoolkit
+  - hardware-in-the-loop-reverse-engineering-a-vr-headset-link
+  - ble-security-attack-defence
   - fips-140-3
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
