@@ -66,3 +66,7 @@ mifare 6, mips 6, qemu 6 (emulation-substrate watch continues, still
 below the ~8 bar), usa 6, bare-metal 7, afl 5, cli 5, fpga 5, gdb 5,
 mcu 5. No link pass in this job — links are maintained inside the
 daily ingest sync.
+
+## [2026-12-07] scan | Weekly concept scan: no new candidates filed
+
+`tools/concept_scan.py --min-pages 5 --top 25` over 314 entity pages / 0 existing concepts: 25 candidates, 0 filed, 25 declined. The five prior filings are still open (issues #2-#6: USB, board-level debug & bus interfaces, side-channel, TPM, SDR); covered by them: usb 14, jtag 13, uart 8, i2c 7, spi 7, side-channel 10, tpm 8, sdr 9. Declines, revisit triggers in issue #7 none met: arm 19, ble 14 (wireless-stack synthesis spanning BLE/Zigbee/Z-Wave still absent), cortex-m 8, esp32 8 / flipper zero 6 (combined commodity-hardware trigger not met — counts unchanged), x86 8, risc-v 8, mips 7, qemu 6 (emulation-substrate watch continues, still below the ~8 bar), bare-metal 7, mifare 6, afl 5, api 5. Venue/geographic tokens: hardwear usa talk 9, hardwear usa 9, usa 12. New below-bar entry: wi-fi 7 (wireless-protocol facet). No link pass in this job — links are maintained inside the daily ingest sync.
