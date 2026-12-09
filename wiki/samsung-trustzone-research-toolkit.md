@@ -8,7 +8,7 @@ url: "https://github.com/quarkslab/samsung-trustzone-research"
 status: unknown
 last_checked: 2026-11-01
 created: 2026-11-01
-updated: 2026-11-17
+updated: 2026-12-09
 depth: stub
 source_list: awesome-embedded-security
 source_commit: ca576ac
@@ -19,12 +19,7 @@ related:
   - ibm-software-tpm
   - ghidra
   - unicorn-engine
-related:
-  - teaclave-trustzone-sdk
-  - firmware-analysis-toolkit
-  - ibm-software-tpm
-  - ghidra
-  - unicorn-engine
+  - cotopaxi
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-11-01

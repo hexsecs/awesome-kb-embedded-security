@@ -8,38 +8,17 @@ url: "https://binary.ninja/"
 status: unknown
 last_checked: 2026-11-01
 created: 2026-11-01
-updated: 2026-12-05
+updated: 2026-12-09
 depth: stub
 source_list: awesome-embedded-security
 source_commit: ca576ac
 list_summary: "Interactive disassembler, decompiler, and binary analysis platform for reverse engineers, malware analysts, vulnerability researchers, and software developers that runs on Windows, macOS, and Linux."
 related:
   - dewolf
+  - basetrace
   - rizin
   - ifda
   - ida-pro
-  - firmsolo
-  - bindiff
-related:
-  - dewolf
-  - rizin
-  - ifda
-  - ida-pro
-  - firmsolo
-  - bindiff
-related:
-  - dewolf
-  - rizin
-  - ifda
-  - ida-pro
-  - firmsolo
-  - bindiff
-related:
-  - dewolf
-  - rizin
-  - ifda
-  - ida-pro
-  - firmsolo
   - bindiff
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"

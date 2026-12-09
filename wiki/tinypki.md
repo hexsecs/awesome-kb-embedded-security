@@ -8,7 +8,7 @@ url: "https://github.com/kakahuote1/TinyPKI"
 status: unknown
 last_checked: 2026-12-02
 created: 2026-12-02
-updated: 2026-12-02
+updated: 2026-12-09
 depth: stub
 source_list: awesome-embedded-security
 source_commit: 6b02237
@@ -18,6 +18,7 @@ related:
   - coap-security
   - sel4
   - zigator
+  - airspy
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-12-02
