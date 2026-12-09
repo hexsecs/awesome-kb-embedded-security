@@ -111,20 +111,28 @@ def write_page(path: Path, fm_lines: list[str], body: str,
     i = 0
     block = ["related:"] + [f"  - {slug}" for slug in related]
     placed = False
+    # A page that already has a related block must not also get the
+    # insert-after-list_summary copy: list_summary precedes related in
+    # the frontmatter, so without this the insert fires first and the
+    # replace fires second, duplicating the block on every run.
+    has_related = any(line.startswith("related:") for line in fm_lines)
     while i < len(fm_lines):
         line = fm_lines[i]
         if line.startswith("related:"):
-            out.extend(block)
-            placed = True
+            if not placed:
+                out.extend(block)
+                placed = True
+            # Skip the old block's continuation lines in either case,
+            # so a page that already accumulated duplicate blocks is
+            # collapsed back to a single block when rewritten.
             i += 1
-            # skip the old block's continuation lines
             while i < len(fm_lines) and fm_lines[i].startswith((" ", "-")):
                 i += 1
             continue
         if line.startswith("updated:"):
             line = f"updated: {run_date}"
         out.append(line)
-        if not placed and line.startswith("list_summary:"):
+        if not placed and not has_related and line.startswith("list_summary:"):
             out.extend(block)
             placed = True
         i += 1
