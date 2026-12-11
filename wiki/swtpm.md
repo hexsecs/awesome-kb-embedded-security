@@ -8,7 +8,7 @@ url: "https://github.com/stefanberger/swtpm"
 status: unknown
 last_checked: 2026-11-12
 created: 2026-11-12
-updated: 2026-11-25
+updated: 2026-12-11
 depth: stub
 source_list: awesome-embedded-security
 source_commit: 8a69e21
@@ -16,16 +16,9 @@ list_summary: "Libtpms-based software TPM emulator giving each QEMU/libvirt gues
 related:
   - wolftpm
   - ibm-software-tpm
-  - miasm
+  - virtual-smart-card-architecture
   - tpm-2-0-reference-implementation
-  - iotpwnbench
-  - keylime
-related:
-  - wolftpm
-  - ibm-software-tpm
   - miasm
-  - tpm-2-0-reference-implementation
-  - iotpwnbench
   - keylime
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"

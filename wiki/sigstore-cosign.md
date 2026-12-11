@@ -8,22 +8,17 @@ url: "https://github.com/sigstore/cosign"
 status: unknown
 last_checked: 2026-11-01
 created: 2026-11-01
-updated: 2026-11-21
+updated: 2026-12-11
 depth: stub
 source_list: awesome-embedded-security
 source_commit: ca576ac
 list_summary: "Tooling for keyless signing and verification of firmware/container artifacts in CI/CD pipelines."
 related:
   - syft
-  - rauc
   - firmware-archaeology-toolset
   - onepct
-  - in-toto
-related:
-  - syft
+  - pwning-electric-motorcycles
   - rauc
-  - firmware-archaeology-toolset
-  - onepct
   - in-toto
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"

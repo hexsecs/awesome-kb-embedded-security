@@ -8,7 +8,7 @@ url: "https://github.com/quarkslab/samsung-trustzone-research"
 status: unknown
 last_checked: 2026-11-01
 created: 2026-11-01
-updated: 2026-12-09
+updated: 2026-12-11
 depth: stub
 source_list: awesome-embedded-security
 source_commit: ca576ac
@@ -16,8 +16,8 @@ list_summary: "Quarkslab's RE toolkit for Samsung Kinibi TrustZone: Ghidra loade
 related:
   - teaclave-trustzone-sdk
   - firmware-analysis-toolkit
-  - ibm-software-tpm
   - ghidra
+  - ibm-software-tpm
   - unicorn-engine
   - cotopaxi
 sources:

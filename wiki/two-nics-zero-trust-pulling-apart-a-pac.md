@@ -8,7 +8,7 @@ url: "https://youtu.be/A-V8jzZEZ_8"
 status: unknown
 last_checked: 2026-12-07
 created: 2026-12-07
-updated: 2026-12-07
+updated: 2026-12-11
 depth: stub
 source_list: awesome-embedded-security
 source_commit: 3d8f60b
@@ -19,6 +19,7 @@ related:
   - firmware-archaeology-toolset
   - breaking-the-root-of-trust-practical-side-channel-key-extraction-from-a-tpm
   - cyber-controller
+  - pwning-electric-motorcycles
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-12-07

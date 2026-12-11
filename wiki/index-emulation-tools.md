@@ -10,4 +10,5 @@
 - [PANDA](panda.md) — Platform for Architecture-Neutral Dynamic Analysis with record/replay functionality and LLVM IR translation for whole-system analysis.
 - [Qiling](qiling.md) — An advanced binary emulation framework supporting cross-platform OS-level emulation for Windows, Linux, Android, BSD, UEFI, and multiple architectures.
 - [Renode](renode.md) — Open-source hardware simulation framework from Antmicro for functional testing and security analysis of embedded firmware without physical hardware.
+- [Styx Emulator](styx-emulator.md) — Composable Rust emulation framework for building custom emulators for non-standard targets such as DSPs, coprocessors, and unusual SoCs, with LibAFL…
 - [Unicorn Engine](unicorn-engine.md) — A lightweight multi-architecture CPU emulator framework providing pure CPU emulation for ARM, MIPS, x86, RISC-V, and more.

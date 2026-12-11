@@ -8,7 +8,7 @@ url: "https://github.com/embedded-sec/halucinator"
 status: unknown
 last_checked: 2026-11-01
 created: 2026-11-01
-updated: 2026-12-05
+updated: 2026-12-11
 depth: stub
 source_list: awesome-embedded-security
 source_commit: ca576ac
@@ -17,15 +17,8 @@ related:
   - argxtract
   - emu
   - dice
-  - hal
   - afl-2
-  - osmocombb
-related:
-  - argxtract
-  - emu
-  - dice
   - hal
-  - afl-2
   - osmocombb
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
