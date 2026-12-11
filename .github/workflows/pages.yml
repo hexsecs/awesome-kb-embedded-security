@@ -35,12 +35,15 @@ concurrency:
   group: pages
   cancel-in-progress: false
 
+# Build and deploy are separate jobs, as in GitHub's own Pages starter
+# workflows. With both in one job, deploy-pages sometimes asked for the
+# artifact before the upload was visible ("Found 0 artifact(s)"), and the
+# run failed with a built site that never went out (seen Nov 25, Nov 28
+# and Dec 10 across the KB repos). Waiting for the build job to finish first closes
+# that gap, and a deploy that still fails can be re-run on its own.
 jobs:
-  build-and-deploy:
+  build:
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - name: Check out this KB
         uses: actions/checkout@v4
@@ -77,6 +80,13 @@ jobs:
         with:
           path: _site
 
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
