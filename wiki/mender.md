@@ -8,25 +8,18 @@ url: "https://mender.io/"
 status: unknown
 last_checked: 2026-11-01
 created: 2026-11-01
-updated: 2026-12-05
+updated: 2026-12-12
 depth: stub
 source_list: awesome-embedded-security
 source_commit: ca576ac
 list_summary: "Over-the-air software updater for Linux IoT devices with atomic updates and rollback."
 related:
+  - ota-firmware-updates-for-embedded-devices
   - fwupd
   - matter
-  - punchboot
   - unece-r156
   - mezz
-  - swupdate
-related:
-  - fwupd
-  - matter
-  - punchboot
-  - unece-r156
-  - mezz
-  - swupdate
+  - pulsar
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-11-01

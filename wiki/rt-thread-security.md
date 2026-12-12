@@ -8,23 +8,17 @@ url: "https://github.com/RT-Thread/rt-thread/security"
 status: unknown
 last_checked: 2026-11-01
 created: 2026-11-01
-updated: 2026-11-28
+updated: 2026-12-12
 depth: stub
 source_list: awesome-embedded-security
 source_commit: ca576ac
 list_summary: "Security resources and vulnerability reporting for RT-Thread IoT OS."
 related:
   - minino
+  - catsniffer
   - zigator
   - eu-cyber-resilience-act
   - psa-certified
-  - firmae
-related:
-  - minino
-  - zigator
-  - eu-cyber-resilience-act
-  - psa-certified
-  - firmae
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-11-01

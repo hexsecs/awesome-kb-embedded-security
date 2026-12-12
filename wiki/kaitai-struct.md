@@ -8,7 +8,7 @@ url: "https://kaitai.io/"
 status: unknown
 last_checked: 2026-11-01
 created: 2026-11-01
-updated: 2026-12-09
+updated: 2026-12-12
 depth: stub
 source_list: awesome-embedded-security
 source_commit: ca576ac
@@ -16,9 +16,9 @@ list_summary: "Declarative language used to describe various binary data structu
 related:
   - moria
   - future-sdr
+  - pulsar
   - angr-management
   - basetrace
-  - karonte
   - the-sleuth-kit
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"

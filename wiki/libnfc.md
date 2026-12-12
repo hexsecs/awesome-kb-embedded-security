@@ -8,7 +8,7 @@ url: "https://github.com/nfc-tools/libnfc"
 status: unknown
 last_checked: 2026-11-01
 created: 2026-11-01
-updated: 2026-12-05
+updated: 2026-12-12
 depth: stub
 source_list: awesome-embedded-security
 source_commit: ca576ac
@@ -16,24 +16,10 @@ list_summary: "Platform-independent NFC library covering ISO14443-A/B, FeliCa, a
 related:
   - nfc-apdu-spy
   - breakmeifyoucan-exploiting-keyspace-reduction-and-relay-attacks-in-3des-and-aes-protected-nfc-technologies
+  - bombercat
   - promptzero
   - gnu-radio
   - mfcuk
-  - mfoc-hardnested
-related:
-  - nfc-apdu-spy
-  - breakmeifyoucan-exploiting-keyspace-reduction-and-relay-attacks-in-3des-and-aes-protected-nfc-technologies
-  - promptzero
-  - gnu-radio
-  - mfcuk
-  - mfoc-hardnested
-related:
-  - nfc-apdu-spy
-  - breakmeifyoucan-exploiting-keyspace-reduction-and-relay-attacks-in-3des-and-aes-protected-nfc-technologies
-  - promptzero
-  - gnu-radio
-  - mfcuk
-  - mfoc-hardnested
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-11-01

@@ -8,7 +8,7 @@ url: "https://docs.flipper.net/"
 status: unknown
 last_checked: 2026-11-01
 created: 2026-11-01
-updated: 2026-11-23
+updated: 2026-12-12
 depth: stub
 source_list: awesome-embedded-security
 source_commit: ca576ac
@@ -19,14 +19,7 @@ related:
   - promptzero
   - can-commander
   - nfc-apdu-spy
-  - sdrangel
-related:
-  - awesome-flipper-zero
-  - cyber-controller
-  - promptzero
-  - can-commander
-  - nfc-apdu-spy
-  - sdrangel
+  - hacking-5g-from-radio-security-to-the-apis
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-11-01

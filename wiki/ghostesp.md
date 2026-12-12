@@ -8,7 +8,7 @@ url: "https://github.com/GhostESP-Revival/GhostESP"
 status: unknown
 last_checked: 2026-11-01
 created: 2026-11-01
-updated: 2026-12-01
+updated: 2026-12-12
 depth: stub
 source_list: awesome-embedded-security
 source_commit: ca576ac
@@ -18,14 +18,7 @@ related:
   - packetry
   - rea
   - openvizsla
-  - ice9-bluetooth-sniffer
-  - chipsec
-related:
-  - cyber-controller
-  - packetry
-  - rea
-  - openvizsla
-  - ice9-bluetooth-sniffer
+  - esp32wifiphisher
   - chipsec
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"

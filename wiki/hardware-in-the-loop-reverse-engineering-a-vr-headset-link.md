@@ -8,7 +8,7 @@ url: "https://youtu.be/O41eGitRlek"
 status: unknown
 last_checked: 2026-12-07
 created: 2026-12-07
-updated: 2026-12-11
+updated: 2026-12-12
 depth: stub
 source_list: awesome-embedded-security
 source_commit: 3d8f60b
@@ -17,8 +17,8 @@ related:
   - hacking-hearts-by-reverse-engineering-pacemaker-firmware
   - reverse-engineering-a-ledger-nano-x-hardware-implant
   - two-nics-zero-trust-pulling-apart-a-pac
-  - can-commander
   - mobilized-immobilizer-bypassing-motorcycle-security
+  - can-commander
   - sweyntooth
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"

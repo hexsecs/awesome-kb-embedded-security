@@ -8,7 +8,7 @@ url: "https://github.com/google/OpenSK"
 status: unknown
 last_checked: 2026-11-01
 created: 2026-11-01
-updated: 2026-12-11
+updated: 2026-12-12
 depth: stub
 source_list: awesome-embedded-security
 source_commit: ca576ac
@@ -16,9 +16,9 @@ list_summary: "Open-source FIDO2 security key firmware in Rust for embedded targ
 related:
   - probe-rs
   - styx-emulator
+  - pico-hsm
   - tpm2-algtest
   - tpm2-tss
-  - avatar2
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-11-01

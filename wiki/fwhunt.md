@@ -8,7 +8,7 @@ url: "https://github.com/binarly-io/fwhunt-scan"
 status: unknown
 last_checked: 2026-11-01
 created: 2026-11-01
-updated: 2026-11-25
+updated: 2026-12-12
 depth: stub
 source_list: awesome-embedded-security
 source_commit: ca576ac
@@ -16,16 +16,9 @@ list_summary: "Scanner from Binarly that checks UEFI modules and whole firmware 
 related:
   - cve-binary-tool
   - uefitool
+  - tsffs
   - grype
   - fwanalyzer-firmware-analyzer
-  - cert-uefi-parser
-  - iotpwnbench
-related:
-  - cve-binary-tool
-  - uefitool
-  - grype
-  - fwanalyzer-firmware-analyzer
-  - cert-uefi-parser
   - iotpwnbench
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"

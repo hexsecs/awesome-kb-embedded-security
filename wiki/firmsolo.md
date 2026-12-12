@@ -8,7 +8,7 @@ url: "https://github.com/BUseclab/FirmSolo"
 status: unknown
 last_checked: 2026-11-01
 created: 2026-11-01
-updated: 2026-12-07
+updated: 2026-12-12
 depth: stub
 source_list: awesome-embedded-security
 source_commit: ca576ac
@@ -18,14 +18,7 @@ related:
   - raw-gadget
   - safirefuzz
   - vmlinux-to-elf
-  - firmadyne
-  - firmenstein
-related:
-  - kernel-hardening-checker
-  - raw-gadget
-  - safirefuzz
-  - vmlinux-to-elf
-  - firmadyne
+  - binary-ninja
   - firmenstein
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"

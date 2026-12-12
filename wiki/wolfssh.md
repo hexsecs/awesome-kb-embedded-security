@@ -8,7 +8,7 @@ url: "https://github.com/wolfSSL/wolfssh"
 status: unknown
 last_checked: 2026-11-01
 created: 2026-11-01
-updated: 2026-11-17
+updated: 2026-12-12
 depth: stub
 source_list: awesome-embedded-security
 source_commit: ca576ac
@@ -16,15 +16,9 @@ list_summary: "Small, fast, portable SSH library with SCP and SFTP support, buil
 related:
   - wolfssl
   - wolfsentry
-  - probe-rs
   - wolfboot
   - wolftpm
-related:
-  - wolfssl
-  - wolfsentry
   - probe-rs
-  - wolfboot
-  - wolftpm
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-11-01

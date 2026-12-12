@@ -8,24 +8,17 @@ url: "https://github.com/ElectronicCats/Minino"
 status: unknown
 last_checked: 2026-11-28
 created: 2026-11-28
-updated: 2026-12-01
+updated: 2026-12-12
 depth: stub
 source_list: awesome-embedded-security
 source_commit: 669f94c
 list_summary: "Open-hardware ESP32-C6 board for sniffing, communicating with, and attacking BLE, Zigbee, Thread, and Wi-Fi IoT devices."
 related:
+  - catsniffer
   - rt-thread-security
+  - bombercat
   - zigator
   - ble-security-attack-defence
-  - ice9-bluetooth-sniffer
-  - whad-framework
-  - bruce
-related:
-  - rt-thread-security
-  - zigator
-  - ble-security-attack-defence
-  - ice9-bluetooth-sniffer
-  - whad-framework
   - bruce
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"

@@ -8,17 +8,17 @@ url: "https://github.com/frankmorgner/vsmartcard"
 status: unknown
 last_checked: 2026-12-11
 created: 2026-12-11
-updated: 2026-12-11
+updated: 2026-12-12
 depth: stub
 source_list: awesome-embedded-security
 source_commit: fb0f6a9
 list_summary: "Umbrella project for emulating smart cards and readers, including a PC/SC relay, USB CCID emulator, remote reader, and Android smart-card emulator for APDU-level research."
 related:
+  - bombercat
   - swtpm
   - usb-rea
   - facedancer
   - raw-gadget
-  - unicorn-engine
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-12-11

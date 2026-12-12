@@ -8,7 +8,7 @@ url: "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A42021X0388"
 status: unknown
 last_checked: 2026-11-01
 created: 2026-11-01
-updated: 2026-11-23
+updated: 2026-12-12
 depth: stub
 source_list: awesome-embedded-security
 source_commit: ca576ac
@@ -18,13 +18,7 @@ related:
   - matter
   - mender
   - uptane
-  - swupdate
-related:
-  - unece-r155
-  - matter
-  - mender
-  - uptane
-  - swupdate
+  - ota-firmware-updates-for-embedded-devices
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-11-01

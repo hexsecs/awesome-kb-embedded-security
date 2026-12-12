@@ -1,5 +1,6 @@
 # NFC and RFID
 
+- [BomberCat](bombercat.md) — Open-hardware RP2040 board with an NXP PN7150 NFC controller and an ESP32 co-processor that reads, emulates, and relays NFC cards (including NFCGate relays…
 - [libnfc](libnfc.md) — Platform-independent NFC library covering ISO14443-A/B, FeliCa, and MIFARE, and the foundation most other NFC tooling builds on.
 - [MFCUK](mfcuk.md) — Implementation of the Dark Side attack, recovering a first MIFARE Classic key when none is known.
 - [MFOC](mfoc.md) — Nested attack that recovers the remaining MIFARE Classic sector keys once one key is known; pairs with MFCUK.

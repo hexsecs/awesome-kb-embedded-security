@@ -8,7 +8,7 @@ url: "https://github.com/Matheus-Garbelini/braktooth_esp32_bluetooth_classic_att
 status: unknown
 last_checked: 2026-11-01
 created: 2026-11-01
-updated: 2026-11-16
+updated: 2026-12-12
 depth: stub
 source_list: awesome-embedded-security
 source_commit: ca576ac
@@ -19,7 +19,6 @@ related:
   - firmxray
   - sweyntooth
   - internalblue
-  - esp32-marauder
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-11-01

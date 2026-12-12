@@ -8,7 +8,7 @@ url: "https://github.com/ABGEO/mezz"
 status: unknown
 last_checked: 2026-12-05
 created: 2026-12-05
-updated: 2026-12-05
+updated: 2026-12-12
 depth: stub
 source_list: awesome-embedded-security
 source_commit: 0d69497
@@ -16,9 +16,9 @@ list_summary: "Self-contained Wi-Fi sandbox that turns a Linux host into an isol
 related:
   - openwifi
   - mender
+  - pulsar
   - openvizsla
   - umap2
-  - cynthion
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-12-05

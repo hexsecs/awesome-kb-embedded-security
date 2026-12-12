@@ -8,7 +8,7 @@ url: "https://docs.u-boot.org/en/latest/usage/fit/verified-boot.html"
 status: unknown
 last_checked: 2026-11-01
 created: 2026-11-01
-updated: 2026-12-03
+updated: 2026-12-12
 depth: stub
 source_list: awesome-embedded-security
 source_commit: ca576ac
@@ -19,14 +19,6 @@ related:
   - meta-imx-secure
   - meta-raspberrypi-secure
   - zephyr-project-security
-  - wolfboot
-related:
-  - avb-android-verified-boot
-  - auditor
-  - meta-imx-secure
-  - meta-raspberrypi-secure
-  - zephyr-project-security
-  - wolfboot
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-11-01

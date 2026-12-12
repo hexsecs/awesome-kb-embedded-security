@@ -8,7 +8,7 @@ url: "https://github.com/fkie-cad/dewolf"
 status: unknown
 last_checked: 2026-11-01
 created: 2026-11-01
-updated: 2026-12-09
+updated: 2026-12-12
 depth: stub
 source_list: awesome-embedded-security
 source_commit: ca576ac
@@ -17,8 +17,8 @@ related:
   - binary-ninja
   - basetrace
   - checksec
-  - picoemp
   - rea
+  - picoemp
   - reko
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"

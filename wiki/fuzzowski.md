@@ -8,7 +8,7 @@ url: "https://github.com/nccgroup/fuzzowski"
 status: unknown
 last_checked: 2026-11-01
 created: 2026-11-01
-updated: 2026-11-16
+updated: 2026-12-12
 depth: stub
 source_list: awesome-embedded-security
 source_commit: ca576ac
@@ -17,8 +17,8 @@ related:
   - boofuzz
   - u-fuzz
   - z-fuzzer
-  - open5gs
   - vfuzz
+  - open5gs
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-11-01

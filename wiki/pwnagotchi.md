@@ -8,7 +8,7 @@ url: "https://pwnagotchi.ai/"
 status: unknown
 last_checked: 2026-11-01
 created: 2026-11-01
-updated: 2026-11-28
+updated: 2026-12-12
 depth: stub
 source_list: awesome-embedded-security
 source_commit: ca576ac
@@ -17,12 +17,7 @@ related:
   - cyber-controller
   - piraterf
   - esp32-marauder
-  - bettercap-ble
-  - cutter
-related:
-  - cyber-controller
-  - piraterf
-  - esp32-marauder
+  - esp32wifiphisher
   - bettercap-ble
   - cutter
 sources:

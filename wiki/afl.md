@@ -8,7 +8,7 @@ url: "https://github.com/AFLplusplus/AFLplusplus"
 status: unknown
 last_checked: 2026-11-01
 created: 2026-11-01
-updated: 2026-12-11
+updated: 2026-12-12
 depth: stub
 source_list: awesome-embedded-security
 source_commit: ca576ac
@@ -19,7 +19,7 @@ related:
   - emu
   - afl-2
   - greenhouse
-  - styx-emulator
+  - tsffs
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-11-01

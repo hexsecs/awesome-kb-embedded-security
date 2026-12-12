@@ -8,17 +8,17 @@ url: "https://youtu.be/-bNgspi0jgI"
 status: unknown
 last_checked: 2026-12-11
 created: 2026-12-11
-updated: 2026-12-11
+updated: 2026-12-12
 depth: stub
 source_list: awesome-embedded-security
 source_commit: fb0f6a9
 list_summary: "BSides Seattle 2026 talk by Persephone Karnstein and Mitchell Marasch: extracting hardcoded firmware-signing salts and app credentials to flash malicious firmware over Bluetooth and CAN, taking full control of an electric motorcycle's main bike board."
 related:
   - the-flash-chip-doesn-t-lie-firmware-supply-chain-attacks-and-a-ctf-you-can-take-home
+  - behemoth-hunting-uefi-firmware-vulnerabilities-fast
   - hacking-hearts-by-reverse-engineering-pacemaker-firmware
   - pedal-to-the-bare-metal-rehosting-and-fuzzing-the-tesla-wall-connector-to-start-a-worm
   - two-nics-zero-trust-pulling-apart-a-pac
-  - your-mediatek-wifi-chip-s-secrets-bypassing-firmware-encryption
   - sigstore-cosign
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"

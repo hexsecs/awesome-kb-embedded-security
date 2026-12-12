@@ -8,7 +8,7 @@ url: "https://github.com/Menrix/NFC_Apdu_Spy"
 status: unknown
 last_checked: 2026-11-11
 created: 2026-11-11
-updated: 2026-12-05
+updated: 2026-12-12
 depth: stub
 source_list: awesome-embedded-security
 source_commit: f5d3358
@@ -16,24 +16,7 @@ list_summary: "Flipper Zero app that emulates an ISO14443-4A tag and logs the AP
 related:
   - can-commander
   - libnfc
-  - flipper-zero
-  - promptzero
-  - awesome-flipper-zero
-related:
-  - can-commander
-  - libnfc
-  - flipper-zero
-  - promptzero
-  - awesome-flipper-zero
-related:
-  - can-commander
-  - libnfc
-  - flipper-zero
-  - promptzero
-  - awesome-flipper-zero
-related:
-  - can-commander
-  - libnfc
+  - bombercat
   - flipper-zero
   - promptzero
   - awesome-flipper-zero

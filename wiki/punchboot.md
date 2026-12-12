@@ -8,7 +8,7 @@ url: "https://github.com/jonasblixt/punchboot"
 status: unknown
 last_checked: 2026-11-04
 created: 2026-11-04
-updated: 2026-12-03
+updated: 2026-12-12
 depth: stub
 source_list: awesome-embedded-security
 source_commit: 87ab521
@@ -17,16 +17,9 @@ related:
   - mcuboot
   - meta-imx-secure
   - meta-raspberrypi-secure
+  - ota-firmware-updates-for-embedded-devices
   - matter
   - wolfboot
-  - mender
-related:
-  - mcuboot
-  - meta-imx-secure
-  - meta-raspberrypi-secure
-  - matter
-  - wolfboot
-  - mender
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-11-04

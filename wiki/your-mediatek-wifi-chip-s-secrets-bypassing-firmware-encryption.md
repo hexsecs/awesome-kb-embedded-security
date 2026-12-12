@@ -8,7 +8,7 @@ url: "https://youtu.be/qPOyRYvFbeE"
 status: unknown
 last_checked: 2026-12-06
 created: 2026-12-06
-updated: 2026-12-07
+updated: 2026-12-12
 depth: stub
 source_list: awesome-embedded-security
 source_commit: 5cc1dc6
@@ -19,14 +19,7 @@ related:
   - hacking-5g-from-radio-security-to-the-apis
   - breaking-the-root-of-trust-practical-side-channel-key-extraction-from-a-tpm
   - breakmeifyoucan-exploiting-keyspace-reduction-and-relay-attacks-in-3des-and-aes-protected-nfc-technologies
-  - fips-140-3
-related:
-  - mobilized-immobilizer-bypassing-motorcycle-security
-  - the-flash-chip-doesn-t-lie-firmware-supply-chain-attacks-and-a-ctf-you-can-take-home
-  - hacking-5g-from-radio-security-to-the-apis
-  - breaking-the-root-of-trust-practical-side-channel-key-extraction-from-a-tpm
-  - breakmeifyoucan-exploiting-keyspace-reduction-and-relay-attacks-in-3des-and-aes-protected-nfc-technologies
-  - fips-140-3
+  - behemoth-hunting-uefi-firmware-vulnerabilities-fast
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-12-06

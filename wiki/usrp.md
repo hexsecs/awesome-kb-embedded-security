@@ -8,7 +8,7 @@ url: "https://www.ettus.com/"
 status: unknown
 last_checked: 2026-11-01
 created: 2026-11-01
-updated: 2026-12-01
+updated: 2026-12-12
 depth: stub
 source_list: awesome-embedded-security
 source_commit: ca576ac
@@ -16,16 +16,9 @@ list_summary: "Ettus Research SDR family and the UHD driver stack; the platform 
 related:
   - sdr
   - ice9-bluetooth-sniffer
+  - openwifi
   - dvid
   - gnu-radio
-  - openwifi
-  - adalm-pluto-plutosdr
-related:
-  - sdr
-  - ice9-bluetooth-sniffer
-  - dvid
-  - gnu-radio
-  - openwifi
   - adalm-pluto-plutosdr
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"

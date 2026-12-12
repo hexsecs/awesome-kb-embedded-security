@@ -8,7 +8,7 @@ url: "https://github.com/ucsb-seclab/karonte"
 status: unknown
 last_checked: 2026-11-01
 created: 2026-11-01
-updated: 2026-12-09
+updated: 2026-12-12
 depth: stub
 source_list: awesome-embedded-security
 source_commit: ca576ac
@@ -19,7 +19,6 @@ related:
   - operation-mango
   - emtaint
   - treasure-map
-  - kaitai-struct
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-11-01

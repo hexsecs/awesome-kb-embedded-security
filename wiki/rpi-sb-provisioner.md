@@ -8,7 +8,7 @@ url: "https://github.com/raspberrypi/rpi-sb-provisioner"
 status: unknown
 last_checked: 2026-11-14
 created: 2026-11-14
-updated: 2026-12-03
+updated: 2026-12-12
 depth: stub
 source_list: awesome-embedded-security
 source_commit: a71bc48
@@ -16,15 +16,9 @@ list_summary: "Automated provisioning station that programs secure boot and stor
 related:
   - meta-raspberrypi-secure
   - meta-imx-secure
+  - ota-firmware-updates-for-embedded-devices
   - mcuboot
   - punchboot
-  - trusted-firmware-a
-related:
-  - meta-raspberrypi-secure
-  - meta-imx-secure
-  - mcuboot
-  - punchboot
-  - trusted-firmware-a
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-11-14

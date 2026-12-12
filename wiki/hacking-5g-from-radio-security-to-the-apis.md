@@ -8,7 +8,7 @@ url: "https://youtu.be/OXwfEFma7Zw"
 status: unknown
 last_checked: 2026-12-06
 created: 2026-12-06
-updated: 2026-12-06
+updated: 2026-12-12
 depth: stub
 source_list: awesome-embedded-security
 source_commit: 5cc1dc6
@@ -16,6 +16,7 @@ list_summary: "Hardwear.io USA 2026 talk by Sébastien Dudek: real-world 5G secu
 related:
   - your-mediatek-wifi-chip-s-secrets-bypassing-firmware-encryption
   - reverse-engineering-a-ledger-nano-x-hardware-implant
+  - flipper-zero
   - breaking-the-root-of-trust-practical-side-channel-key-extraction-from-a-tpm
   - breakmeifyoucan-exploiting-keyspace-reduction-and-relay-attacks-in-3des-and-aes-protected-nfc-technologies
   - confusing-cnns-on-npus-with-llms-using-fi-or-how-much-ai-can-we-fit

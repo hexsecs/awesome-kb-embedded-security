@@ -8,7 +8,7 @@ url: "https://github.com/whad-team/whad-client"
 status: unknown
 last_checked: 2026-11-01
 created: 2026-11-01
-updated: 2026-12-06
+updated: 2026-12-12
 depth: stub
 source_list: awesome-embedded-security
 source_commit: ca576ac
@@ -18,35 +18,7 @@ related:
   - ble-security-attack-defence
   - rtl-sdr
   - bleeding
-  - minino
-  - tigard
-related:
-  - btlejuice
-  - ble-security-attack-defence
-  - rtl-sdr
-  - bleeding
-  - minino
-  - tigard
-related:
-  - btlejuice
-  - ble-security-attack-defence
-  - rtl-sdr
-  - bleeding
-  - minino
-  - tigard
-related:
-  - btlejuice
-  - ble-security-attack-defence
-  - rtl-sdr
-  - bleeding
-  - minino
-  - tigard
-related:
-  - btlejuice
-  - ble-security-attack-defence
-  - rtl-sdr
-  - bleeding
-  - minino
+  - u-fuzz
   - tigard
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"

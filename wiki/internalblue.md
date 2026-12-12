@@ -8,7 +8,7 @@ url: "https://github.com/seemoo-lab/internalblue"
 status: unknown
 last_checked: 2026-11-01
 created: 2026-11-01
-updated: 2026-12-09
+updated: 2026-12-12
 depth: stub
 source_list: awesome-embedded-security
 source_commit: ca576ac
@@ -18,7 +18,7 @@ related:
   - braktooth
   - patcherex2
   - can-commander
-  - sweyntooth
+  - pulsar
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-11-01
