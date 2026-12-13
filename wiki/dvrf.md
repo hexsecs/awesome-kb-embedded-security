@@ -8,7 +8,7 @@ url: "https://github.com/praetorian-inc/DVRF"
 status: unknown
 last_checked: 2026-11-01
 created: 2026-11-01
-updated: 2026-12-05
+updated: 2026-12-13
 depth: stub
 source_list: awesome-embedded-security
 source_commit: ca576ac
@@ -16,15 +16,8 @@ list_summary: "Damn Vulnerable Router Firmware: modified Linksys firmware contai
 related:
   - dvid
   - microcorruption
-  - sasquatch
   - patcherex2
-  - root-node
-  - cve-binary-tool
-related:
-  - dvid
-  - microcorruption
   - sasquatch
-  - patcherex2
   - root-node
   - cve-binary-tool
 sources:

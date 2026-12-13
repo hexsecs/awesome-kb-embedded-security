@@ -8,7 +8,7 @@ url: "https://github.com/a13xp0p0v/kernel-hardening-checker"
 status: unknown
 last_checked: 2026-11-01
 created: 2026-11-01
-updated: 2026-11-16
+updated: 2026-12-13
 depth: stub
 source_list: awesome-embedded-security
 source_commit: ca576ac
@@ -18,8 +18,8 @@ related:
   - triton
   - unicorn-engine
   - vmlinux-to-elf
-  - revizor
   - cwe-checker
+  - revizor
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-11-01

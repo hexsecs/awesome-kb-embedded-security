@@ -8,7 +8,7 @@ url: "https://github.com/intel/confidential-computing.sgx"
 status: unknown
 last_checked: 2026-11-01
 created: 2026-11-01
-updated: 2026-12-12
+updated: 2026-12-13
 depth: stub
 source_list: awesome-embedded-security
 source_commit: ca576ac
@@ -16,9 +16,9 @@ list_summary: "Open-source Linux SDK and Platform Software for Intel Software Gu
 related:
   - teaclave-trustzone-sdk
   - sgx-step
+  - kafl
   - tsffs
   - qiling
-  - mitre-ectf
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-11-01

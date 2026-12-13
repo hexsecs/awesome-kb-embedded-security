@@ -8,7 +8,7 @@ url: "https://github.com/xairy/raw-gadget"
 status: unknown
 last_checked: 2026-11-01
 created: 2026-11-01
-updated: 2026-12-05
+updated: 2026-12-13
 depth: stub
 source_list: awesome-embedded-security
 source_commit: ca576ac
@@ -19,14 +19,7 @@ related:
   - cynthion
   - vmlinux-to-elf
   - snander
-  - umap2
-related:
-  - facedancer
-  - firmsolo
-  - cynthion
-  - vmlinux-to-elf
-  - snander
-  - umap2
+  - virtual-smart-card-architecture
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-11-01

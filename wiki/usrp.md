@@ -8,7 +8,7 @@ url: "https://www.ettus.com/"
 status: unknown
 last_checked: 2026-11-01
 created: 2026-11-01
-updated: 2026-12-12
+updated: 2026-12-13
 depth: stub
 source_list: awesome-embedded-security
 source_commit: ca576ac
@@ -17,8 +17,8 @@ related:
   - sdr
   - ice9-bluetooth-sniffer
   - openwifi
+  - firmwire
   - dvid
-  - gnu-radio
   - adalm-pluto-plutosdr
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"

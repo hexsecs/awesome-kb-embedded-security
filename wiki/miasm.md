@@ -8,7 +8,7 @@ url: "https://github.com/cea-sec/miasm"
 status: unknown
 last_checked: 2026-11-01
 created: 2026-11-01
-updated: 2026-11-16
+updated: 2026-12-13
 depth: stub
 source_list: awesome-embedded-security
 source_commit: ca576ac
@@ -16,9 +16,9 @@ list_summary: "Reverse engineering framework with its own intermediate language,
 related:
   - reverse-engineering-a-ledger-nano-x-hardware-implant
   - emu
-  - swtpm
   - angr-management
   - ida-pro
+  - triton
   - vivisect
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"

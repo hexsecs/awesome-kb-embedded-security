@@ -8,7 +8,7 @@ url: "https://github.com/VYefimenko/pqscan"
 status: unknown
 last_checked: 2026-12-04
 created: 2026-12-04
-updated: 2026-12-07
+updated: 2026-12-13
 depth: stub
 source_list: awesome-embedded-security
 source_commit: 74a5d81
@@ -19,14 +19,7 @@ related:
   - patcherex2
   - triton
   - gef
-  - fips-140-3
-related:
-  - retdec
-  - cve-binary-tool
-  - patcherex2
-  - triton
-  - gef
-  - fips-140-3
+  - unicorn-engine
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-12-04

@@ -8,7 +8,7 @@ url: "https://youtu.be/HpLNbTx07ZM"
 status: unknown
 last_checked: 2026-12-06
 created: 2026-12-06
-updated: 2026-12-12
+updated: 2026-12-13
 depth: stub
 source_list: awesome-embedded-security
 source_commit: 5cc1dc6
@@ -17,8 +17,8 @@ related:
   - confusing-cnns-on-npus-with-llms-using-fi-or-how-much-ai-can-we-fit
   - picoemp
   - faulty-cat
+  - laser-fault-injection-on-the-tropic01-open-source-secure-element
   - chipshouter
-  - breaking-the-root-of-trust-practical-side-channel-key-extraction-from-a-tpm
   - picoglitcher
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
