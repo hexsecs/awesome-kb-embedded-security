@@ -8,7 +8,7 @@ url: "https://github.com/bbogush/nand_programmer"
 status: unknown
 last_checked: 2026-11-01
 created: 2026-11-01
-updated: 2026-12-07
+updated: 2026-12-14
 depth: stub
 source_list: awesome-embedded-security
 source_commit: ca576ac
@@ -19,21 +19,6 @@ related:
   - apollo
   - fips-140-3
   - the-sleuth-kit
-  - flashrom
-related:
-  - snander
-  - the-flash-chip-doesn-t-lie-firmware-supply-chain-attacks-and-a-ctf-you-can-take-home
-  - apollo
-  - fips-140-3
-  - the-sleuth-kit
-  - flashrom
-related:
-  - snander
-  - the-flash-chip-doesn-t-lie-firmware-supply-chain-attacks-and-a-ctf-you-can-take-home
-  - apollo
-  - fips-140-3
-  - the-sleuth-kit
-  - flashrom
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-11-01

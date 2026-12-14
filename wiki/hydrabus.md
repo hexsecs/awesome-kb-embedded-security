@@ -8,7 +8,7 @@ url: "https://hydrabus.com/"
 status: unknown
 last_checked: 2026-11-01
 created: 2026-11-01
-updated: 2026-12-06
+updated: 2026-12-14
 depth: stub
 source_list: awesome-embedded-security
 source_commit: ca576ac
@@ -17,16 +17,9 @@ related:
   - esp32-bit-pirate
   - glasgow-interface-explorer
   - dvid
+  - hwntools
   - jtagulator
   - saleae
-  - tigard
-related:
-  - esp32-bit-pirate
-  - glasgow-interface-explorer
-  - dvid
-  - jtagulator
-  - saleae
-  - tigard
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-11-01

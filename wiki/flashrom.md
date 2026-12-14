@@ -8,7 +8,7 @@ url: "https://flashrom.org/"
 status: unknown
 last_checked: 2026-11-01
 created: 2026-11-01
-updated: 2026-12-07
+updated: 2026-12-14
 depth: stub
 source_list: awesome-embedded-security
 source_commit: ca576ac
@@ -18,13 +18,7 @@ related:
   - mifareclassictool
   - snander
   - the-flash-chip-doesn-t-lie-firmware-supply-chain-attacks-and-a-ctf-you-can-take-home
-  - nando
-related:
-  - dirtyjtag
-  - mifareclassictool
-  - snander
-  - the-flash-chip-doesn-t-lie-firmware-supply-chain-attacks-and-a-ctf-you-can-take-home
-  - nando
+  - hwntools
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-11-01
