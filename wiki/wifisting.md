@@ -8,7 +8,7 @@ url: "https://github.com/yslxotwod/wifisting"
 status: unknown
 last_checked: 2026-11-12
 created: 2026-11-12
-updated: 2026-11-16
+updated: 2026-12-16
 depth: stub
 source_list: awesome-embedded-security
 source_commit: 8a69e21
@@ -17,8 +17,8 @@ related:
   - bluetoolkit
   - firmware-analysis-toolkit
   - btlejuice
+  - esp32-div
   - anti-crime-ecosystem-research
-  - fips-140-3
   - gsma-iot-security-guidelines
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"

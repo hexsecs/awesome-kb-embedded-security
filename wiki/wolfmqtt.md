@@ -8,7 +8,7 @@ url: "https://www.wolfssl.com/products/wolfmqtt/"
 status: unknown
 last_checked: 2026-11-01
 created: 2026-11-01
-updated: 2026-11-17
+updated: 2026-12-16
 depth: stub
 source_list: awesome-embedded-security
 source_commit: ca576ac
@@ -16,15 +16,9 @@ list_summary: "MQTT client library with TLS support optimized for embedded syste
 related:
   - tls-for-mqtt
   - freertos-security
-  - wolfssl
   - cotopaxi
   - wireshark-mqtt
-related:
-  - tls-for-mqtt
-  - freertos-security
   - wolfssl
-  - cotopaxi
-  - wireshark-mqtt
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-11-01

@@ -8,7 +8,7 @@ url: "https://github.com/Samsung/cotopaxi"
 status: unknown
 last_checked: 2026-11-01
 created: 2026-11-01
-updated: 2026-12-09
+updated: 2026-12-16
 depth: stub
 source_list: awesome-embedded-security
 source_commit: ca576ac
@@ -17,8 +17,8 @@ related:
   - coap-security
   - libcoap
   - tls-for-mqtt
+  - esp32-div
   - wireshark-mqtt
-  - samsung-trustzone-research-toolkit
   - firmware-security-testing
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"

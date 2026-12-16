@@ -8,7 +8,7 @@ url: "https://github.com/securing/gattacker"
 status: unknown
 last_checked: 2026-11-01
 created: 2026-11-01
-updated: 2026-11-25
+updated: 2026-12-16
 depth: stub
 source_list: awesome-embedded-security
 source_commit: ca576ac
@@ -16,15 +16,9 @@ list_summary: "BLE MITM tool for intercepting and relaying GATT profiles to test
 related:
   - bluetoolkit
   - btlejuice
+  - iotpwnbench
   - bettercap-ble
   - ble-security-attack-defence
-  - iotpwnbench
-related:
-  - bluetoolkit
-  - btlejuice
-  - bettercap-ble
-  - ble-security-attack-defence
-  - iotpwnbench
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-11-01

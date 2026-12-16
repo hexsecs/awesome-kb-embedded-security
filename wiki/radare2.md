@@ -8,7 +8,7 @@ url: "https://www.radare.org/n/"
 status: unknown
 last_checked: 2026-11-01
 created: 2026-11-01
-updated: 2026-11-16
+updated: 2026-12-16
 depth: stub
 source_list: awesome-embedded-security
 source_commit: ca576ac
@@ -19,7 +19,7 @@ related:
   - reverse-engineering-a-ledger-nano-x-hardware-implant
   - barf
   - ghidra
-  - proxmark3
+  - bus-pirate
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-11-01

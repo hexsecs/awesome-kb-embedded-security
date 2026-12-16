@@ -8,7 +8,7 @@ url: "https://github.com/crocs-muni/tpm2-algtest"
 status: unknown
 last_checked: 2026-11-01
 created: 2026-11-01
-updated: 2026-12-13
+updated: 2026-12-16
 depth: stub
 source_list: awesome-embedded-security
 source_commit: ca576ac
@@ -16,9 +16,9 @@ list_summary: "Tests real TPM 2.0 chips for RNG output quality, key generation t
 related:
   - tpm2-tools
   - tpm2-tss
+  - tpm2-pkcs11
   - pico-hsm
   - tpm-2-0-reference-implementation
-  - avatar2
   - amd-ftpm-security-guidance
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"

@@ -8,7 +8,7 @@ url: "https://github.com/tpm2-software/tpm2-tools"
 status: unknown
 last_checked: 2026-12-13
 created: 2026-12-13
-updated: 2026-12-13
+updated: 2026-12-16
 depth: stub
 source_list: awesome-embedded-security
 source_commit: 026bffa
@@ -16,10 +16,10 @@ list_summary: "Command-line tools for TPM 2.0 devices built on the tpm2-tss stac
 related:
   - tpm2-tss
   - tpm2-algtest
+  - tpm2-pkcs11
   - ghidriff
   - keylime
   - rpi-sb-provisioner
-  - microcorruption
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-12-13

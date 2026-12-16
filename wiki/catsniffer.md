@@ -8,7 +8,7 @@ url: "https://github.com/ElectronicCats/CatSniffer"
 status: unknown
 last_checked: 2026-12-12
 created: 2026-12-12
-updated: 2026-12-12
+updated: 2026-12-16
 depth: stub
 source_list: awesome-embedded-security
 source_commit: d5b34ab
@@ -17,9 +17,8 @@ related:
   - minino
   - rt-thread-security
   - zigator
-  - ble-security-attack-defence
   - usb-rea
-  - rfcat
+  - ble-security-attack-defence
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-12-12

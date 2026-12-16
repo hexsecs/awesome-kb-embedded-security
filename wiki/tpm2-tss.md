@@ -8,7 +8,7 @@ url: "https://github.com/tpm2-software/tpm2-tss"
 status: unknown
 last_checked: 2026-11-01
 created: 2026-11-01
-updated: 2026-12-13
+updated: 2026-12-16
 depth: stub
 source_list: awesome-embedded-security
 source_commit: ca576ac
@@ -17,8 +17,8 @@ related:
   - tpm2-tools
   - tpm-2-0-reference-implementation
   - tpm2-algtest
+  - tpm2-pkcs11
   - caliptra
-  - avb-android-verified-boot
   - whisperpair
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"

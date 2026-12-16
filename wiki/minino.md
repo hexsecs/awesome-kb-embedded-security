@@ -8,7 +8,7 @@ url: "https://github.com/ElectronicCats/Minino"
 status: unknown
 last_checked: 2026-11-28
 created: 2026-11-28
-updated: 2026-12-12
+updated: 2026-12-16
 depth: stub
 source_list: awesome-embedded-security
 source_commit: 669f94c
@@ -18,8 +18,7 @@ related:
   - rt-thread-security
   - bombercat
   - zigator
-  - ble-security-attack-defence
-  - bruce
+  - esp32-div
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-11-28

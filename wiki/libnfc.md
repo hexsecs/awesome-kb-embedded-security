@@ -8,7 +8,7 @@ url: "https://github.com/nfc-tools/libnfc"
 status: unknown
 last_checked: 2026-11-01
 created: 2026-11-01
-updated: 2026-12-12
+updated: 2026-12-16
 depth: stub
 source_list: awesome-embedded-security
 source_commit: ca576ac
@@ -17,8 +17,8 @@ related:
   - nfc-apdu-spy
   - breakmeifyoucan-exploiting-keyspace-reduction-and-relay-attacks-in-3des-and-aes-protected-nfc-technologies
   - bombercat
-  - promptzero
   - gnu-radio
+  - promptzero
   - mfcuk
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"

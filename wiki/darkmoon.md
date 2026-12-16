@@ -8,7 +8,7 @@ url: "https://github.com/ASCIT31/Dark-Moon"
 status: unknown
 last_checked: 2026-11-01
 created: 2026-11-01
-updated: 2026-12-09
+updated: 2026-12-16
 depth: stub
 source_list: awesome-embedded-security
 source_commit: ca576ac
@@ -16,9 +16,9 @@ list_summary: "Open source (GPL-3.0) autonomous AI penetration testing platform 
 related:
   - metasploit
   - firmware-analysis-and-comparison-tool-fact
+  - ifda
   - owasp-iot-security-testing-guide
   - firmware-security-testing
-  - ifda
   - fwanalyzer-firmware-analyzer
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
