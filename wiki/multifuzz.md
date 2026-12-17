@@ -8,7 +8,7 @@ url: "https://github.com/MultiFuzz/MultiFuzz"
 status: unknown
 last_checked: 2026-12-13
 created: 2026-12-13
-updated: 2026-12-13
+updated: 2026-12-17
 depth: stub
 source_list: awesome-embedded-security
 source_commit: 026bffa
@@ -17,8 +17,8 @@ related:
   - dice
   - afl-2
   - kafl
-  - fuzzware
   - honggfuzz
+  - fuzzware
   - swtpm
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"

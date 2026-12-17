@@ -14,4 +14,5 @@
 - [tpm2-tools](tpm2-tools.md) — Command-line tools for TPM 2.0 devices built on the tpm2-tss stack, covering provisioning, key management, PCR quoting, and attestation workflows.
 - [tpm2-tss](tpm2-tss.md) — Reference implementation of the TCG TPM2 Software Stack (TSS2), providing the APIs for key management and attestation.
 - [TPMGenie](tpmgenie.md) — I2C bus interposer for discrete TPMs that intercepts and modifies TPM traffic for vulnerability research.
+- [Trussed](trussed.md) — Rust framework for building modern cryptographic firmware, an initiative of SoloKeys in collaboration with Nitrokey; actively developed, with APIs still…
 - [wolfTPM](wolftpm.md) — Portable TPM 2.0 library designed for embedded use, supporting SPI and I2C TPMs plus a firmware TPM option.

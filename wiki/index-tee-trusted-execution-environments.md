@@ -2,6 +2,7 @@
 
 - [ACE-RISCV](ace-riscv.md) — VM-based trusted execution environment for embedded RISC-V systems with a formally verified security monitor.
 - [AMD SEV](amd-sev.md) — Secure Encrypted Virtualization for encrypting VM memory with AMD-V hardware assistance.
+- [Bao](bao.md) — Lightweight static partitioning hypervisor for mixed-criticality embedded systems, statically assigning memory, I/O, and CPUs to guests for strong isolation…
 - [Intel SGX SDK](intel-sgx-sdk.md) — Open-source Linux SDK and Platform Software for Intel Software Guard Extensions, providing the build/install toolchain for developing and deploying…
 - [mTower](mtower.md) — Trusted execution environment for Cortex-M and RISC-V microcontrollers with GlobalPlatform APIs, designed for size-constrained IoT devices.
 - [OP-TEE](op-tee.md) — Open Source Trusted Execution Environment providing isolation for secure world execution on ARM TrustZone processors.

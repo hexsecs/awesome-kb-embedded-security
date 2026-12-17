@@ -8,7 +8,7 @@ url: "https://github.com/styx-emulator/styx-emulator"
 status: unknown
 last_checked: 2026-12-11
 created: 2026-12-11
-updated: 2026-12-11
+updated: 2026-12-17
 depth: stub
 source_list: awesome-embedded-security
 source_commit: fb0f6a9
@@ -17,6 +17,7 @@ related:
   - afl
   - avatar2
   - unicorn-engine
+  - trussed
   - bluetag
   - opensk
 sources:

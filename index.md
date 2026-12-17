@@ -15,8 +15,8 @@ Generated from page frontmatter by tools/ingest.py; do not edit by hand.
 - [Security Auditing Frameworks](wiki/index-security-auditing-frameworks.md) — 16 entries
 - [Firmware Taint Analysis](wiki/index-firmware-taint-analysis.md) — 4 entries
 - [RTOS Security](wiki/index-rtos-security.md) — 6 entries
-- [TEE/Trusted Execution Environments](wiki/index-tee-trusted-execution-environments.md) — 10 entries
-- [Root of Trust and TPM](wiki/index-root-of-trust-and-tpm.md) — 15 entries
+- [TEE/Trusted Execution Environments](wiki/index-tee-trusted-execution-environments.md) — 11 entries
+- [Root of Trust and TPM](wiki/index-root-of-trust-and-tpm.md) — 16 entries
 - [OTA Update Security](wiki/index-ota-update-security.md) — 7 entries
 - [IoT Protocol Security](wiki/index-iot-protocol-security.md) — 12 entries
 - [Bluetooth and BLE Security](wiki/index-bluetooth-and-ble-security.md) — 14 entries
@@ -29,7 +29,7 @@ Generated from page frontmatter by tools/ingest.py; do not edit by hand.
 - [Hardware Debug Interfaces](wiki/index-hardware-debug-interfaces.md) — 6 entries
 - [USB Protocol Analysis](wiki/index-usb-protocol-analysis.md) — 5 entries
 - [Chip-Off and Memory Forensics](wiki/index-chip-off-and-memory-forensics.md) — 5 entries
-- [Side-Channel Analysis](wiki/index-side-channel-analysis.md) — 11 entries
+- [Side-Channel Analysis](wiki/index-side-channel-analysis.md) — 12 entries
 - [Fault Injection](wiki/index-fault-injection.md) — 6 entries
 - [Logic Analyzers](wiki/index-logic-analyzers.md) — 4 entries
 - [NFC and RFID](wiki/index-nfc-and-rfid.md) — 8 entries
