@@ -8,7 +8,7 @@ url: "https://github.com/crocs-muni/tpm2-algtest"
 status: unknown
 last_checked: 2026-11-01
 created: 2026-11-01
-updated: 2026-12-16
+updated: 2026-12-18
 depth: stub
 source_list: awesome-embedded-security
 source_commit: ca576ac
@@ -18,7 +18,7 @@ related:
   - tpm2-tss
   - tpm2-pkcs11
   - pico-hsm
-  - tpm-2-0-reference-implementation
+  - jcalgtest
   - amd-ftpm-security-guidance
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"

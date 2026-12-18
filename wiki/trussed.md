@@ -8,7 +8,7 @@ url: "https://github.com/trussed-dev/trussed"
 status: unknown
 last_checked: 2026-12-17
 created: 2026-12-17
-updated: 2026-12-17
+updated: 2026-12-18
 depth: stub
 source_list: awesome-embedded-security
 source_commit: 0949345
@@ -17,8 +17,8 @@ related:
   - probe-rs
   - styx-emulator
   - teaclave-trustzone-sdk
+  - tropic01
   - opensk
-  - embedded-hacking
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-12-17

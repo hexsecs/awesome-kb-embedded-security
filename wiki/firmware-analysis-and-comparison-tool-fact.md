@@ -8,7 +8,7 @@ url: "https://fkie-cad.github.io/FACT_core/"
 status: unknown
 last_checked: 2026-11-01
 created: 2026-11-01
-updated: 2026-12-05
+updated: 2026-12-18
 depth: stub
 source_list: awesome-embedded-security
 source_commit: ca576ac
@@ -16,27 +16,9 @@ list_summary: "Automated Firmware Security analysis (Router, IoT, UEFI, Webcams,
 related:
   - ifda
   - darkmoon
+  - jcalgtest
   - firmae
   - hardware-compliance-handbook
-  - firmware-analysis-toolkit
-related:
-  - ifda
-  - darkmoon
-  - firmae
-  - hardware-compliance-handbook
-  - firmware-analysis-toolkit
-related:
-  - ifda
-  - darkmoon
-  - firmae
-  - hardware-compliance-handbook
-  - firmware-analysis-toolkit
-related:
-  - ifda
-  - darkmoon
-  - firmae
-  - hardware-compliance-handbook
-  - firmware-analysis-toolkit
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-11-01

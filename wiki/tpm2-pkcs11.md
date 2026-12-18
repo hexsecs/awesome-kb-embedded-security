@@ -8,7 +8,7 @@ url: "https://github.com/tpm2-software/tpm2-pkcs11"
 status: unknown
 last_checked: 2026-12-16
 created: 2026-12-16
-updated: 2026-12-16
+updated: 2026-12-18
 depth: stub
 source_list: awesome-embedded-security
 source_commit: e6ab606
@@ -19,6 +19,7 @@ related:
   - tpm2-tss
   - pico-hsm
   - freertos-security
+  - opensc
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-12-16

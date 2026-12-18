@@ -8,7 +8,7 @@ url: "https://github.com/opsilux/pqscan"
 status: unknown
 last_checked: 2026-12-04
 created: 2026-12-04
-updated: 2026-12-14
+updated: 2026-12-18
 depth: stub
 source_list: awesome-embedded-security
 source_commit: d046bdd
@@ -19,7 +19,7 @@ related:
   - patcherex2
   - triton
   - gef
-  - unicorn-engine
+  - tropic01
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-12-04

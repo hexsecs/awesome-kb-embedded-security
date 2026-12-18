@@ -8,7 +8,7 @@ url: "https://github.com/ikarus23/MifareClassicTool"
 status: unknown
 last_checked: 2026-11-08
 created: 2026-11-08
-updated: 2026-12-16
+updated: 2026-12-18
 depth: stub
 source_list: awesome-embedded-security
 source_commit: 72bb336
@@ -18,6 +18,7 @@ related:
   - mfcuk
   - mfoc
   - mfoc-hardnested
+  - liblogicalaccess
   - proxmark3
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"

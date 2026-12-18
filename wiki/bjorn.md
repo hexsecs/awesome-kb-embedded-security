@@ -8,7 +8,7 @@ url: "https://github.com/infinition/Bjorn"
 status: unknown
 last_checked: 2026-11-01
 created: 2026-11-01
-updated: 2026-11-29
+updated: 2026-12-18
 depth: stub
 source_list: awesome-embedded-security
 source_commit: ca576ac
@@ -19,14 +19,6 @@ related:
   - metasploit
   - onepct
   - oobscan
-  - anti-crime-ecosystem-research
-related:
-  - iotaudit
-  - greenhouse
-  - metasploit
-  - onepct
-  - oobscan
-  - anti-crime-ecosystem-research
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-11-01

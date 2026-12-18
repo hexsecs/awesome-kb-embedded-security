@@ -8,23 +8,17 @@ url: "https://github.com/emirmrkaljevic/iotaudit"
 status: unknown
 last_checked: 2026-11-11
 created: 2026-11-11
-updated: 2026-12-05
+updated: 2026-12-18
 depth: stub
 source_list: awesome-embedded-security
 source_commit: f5d3358
 list_summary: "Audits smart-home devices on a local network, grading plaintext traffic, open ports, and outbound connections in an HTML report."
 related:
-  - matter
   - bjorn
+  - matter
   - killerbee
   - oobscan
-  - cynthion
-related:
-  - matter
-  - bjorn
-  - killerbee
-  - oobscan
-  - cynthion
+  - epk2extract
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-11-11

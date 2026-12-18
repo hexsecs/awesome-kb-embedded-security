@@ -5,7 +5,7 @@ Generated from page frontmatter by tools/ingest.py; do not edit by hand.
 
 ## Categories
 
-- [Binary Parsing and Analysis Tools](wiki/index-binary-parsing-and-analysis-tools.md) — 19 entries
+- [Binary Parsing and Analysis Tools](wiki/index-binary-parsing-and-analysis-tools.md) — 20 entries
 - [Disassemblers/Decompilers](wiki/index-disassemblers-decompilers.md) — 21 entries
 - [Debugging Tools](wiki/index-debugging-tools.md) — 9 entries
 - [USB Emulation and Fuzzing](wiki/index-usb-emulation-and-fuzzing.md) — 4 entries
@@ -16,7 +16,7 @@ Generated from page frontmatter by tools/ingest.py; do not edit by hand.
 - [Firmware Taint Analysis](wiki/index-firmware-taint-analysis.md) — 4 entries
 - [RTOS Security](wiki/index-rtos-security.md) — 6 entries
 - [TEE/Trusted Execution Environments](wiki/index-tee-trusted-execution-environments.md) — 11 entries
-- [Root of Trust and TPM](wiki/index-root-of-trust-and-tpm.md) — 16 entries
+- [Root of Trust and TPM](wiki/index-root-of-trust-and-tpm.md) — 17 entries
 - [OTA Update Security](wiki/index-ota-update-security.md) — 7 entries
 - [IoT Protocol Security](wiki/index-iot-protocol-security.md) — 12 entries
 - [Bluetooth and BLE Security](wiki/index-bluetooth-and-ble-security.md) — 14 entries
@@ -32,7 +32,7 @@ Generated from page frontmatter by tools/ingest.py; do not edit by hand.
 - [Side-Channel Analysis](wiki/index-side-channel-analysis.md) — 12 entries
 - [Fault Injection](wiki/index-fault-injection.md) — 6 entries
 - [Logic Analyzers](wiki/index-logic-analyzers.md) — 4 entries
-- [NFC and RFID](wiki/index-nfc-and-rfid.md) — 8 entries
+- [NFC and RFID](wiki/index-nfc-and-rfid.md) — 11 entries
 - [RF Tools (Non-SDR)](wiki/index-rf-tools-non-sdr.md) — 14 entries
 - [Software Defined Radios](wiki/index-software-defined-radios.md) — 8 entries
 - [Software Defined Radio Software](wiki/index-software-defined-radio-software.md) — 10 entries

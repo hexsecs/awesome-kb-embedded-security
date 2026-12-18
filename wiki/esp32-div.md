@@ -8,7 +8,7 @@ url: "https://github.com/cifertech/ESP32-DIV"
 status: unknown
 last_checked: 2026-12-16
 created: 2026-12-16
-updated: 2026-12-16
+updated: 2026-12-18
 depth: stub
 source_list: awesome-embedded-security
 source_commit: e6ab606
@@ -18,8 +18,8 @@ related:
   - rfcat
   - cotopaxi
   - bluetoolkit
-  - proxmark3
   - yard-stick-one
+  - proxmark3
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-12-16

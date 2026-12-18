@@ -8,13 +8,14 @@ url: "https://github.com/pirate/assembly-repl"
 status: unknown
 last_checked: 2026-11-01
 created: 2026-11-01
-updated: 2026-12-09
+updated: 2026-12-18
 depth: stub
 source_list: awesome-embedded-security
 source_commit: ca576ac
 list_summary: "Native assembly, LLVM IR, C, C++, and Objective-C REPLs for macOS and Linux."
 related:
   - frida
+  - liblogicalaccess
   - libfuzzer
   - panda
 sources:

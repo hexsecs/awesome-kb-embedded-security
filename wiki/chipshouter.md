@@ -8,7 +8,7 @@ url: "https://github.com/newaetech/ChipSHOUTER"
 status: unknown
 last_checked: 2026-11-01
 created: 2026-11-01
-updated: 2026-12-06
+updated: 2026-12-18
 depth: stub
 source_list: awesome-embedded-security
 source_commit: ca576ac
@@ -19,21 +19,7 @@ related:
   - picoglitcher
   - supercharging-the-picoemp-with-surplus-high-voltage-supplies
   - chipwhisperer
-  - em-fault-it-yourself
-related:
-  - picoemp
-  - faulty-cat
-  - picoglitcher
-  - supercharging-the-picoemp-with-surplus-high-voltage-supplies
-  - chipwhisperer
-  - em-fault-it-yourself
-related:
-  - picoemp
-  - faulty-cat
-  - picoglitcher
-  - supercharging-the-picoemp-with-surplus-high-voltage-supplies
-  - chipwhisperer
-  - em-fault-it-yourself
+  - jcalgtest
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-11-01

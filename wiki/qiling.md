@@ -8,23 +8,16 @@ url: "https://github.com/qilingframework/qiling"
 status: unknown
 last_checked: 2026-11-01
 created: 2026-11-01
-updated: 2026-12-03
+updated: 2026-12-18
 depth: stub
 source_list: awesome-embedded-security
 source_commit: ca576ac
 list_summary: "An advanced binary emulation framework supporting cross-platform OS-level emulation for Windows, Linux, Android, BSD, UEFI, and multiple architectures."
 related:
+  - liblogicalaccess
   - halucinator
   - retdec
   - firmenstein
-  - frida
-  - cwe-checker
-  - sigrok
-related:
-  - halucinator
-  - retdec
-  - firmenstein
-  - frida
   - cwe-checker
   - sigrok
 sources:
