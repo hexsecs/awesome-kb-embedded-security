@@ -65,7 +65,8 @@ SOURCE_ID = "awesome-embedded-security"
 SOURCE_URL = "https://github.com/hexsecs/awesome-embedded-security"
 KB_TITLE = "Embedded Security (Awesome KB)"
 KB_DESC = ("Knowledge base for embedded security, ingested from the curated "
-           "awesome list hexsecs/awesome-embedded-security.")
+           "awesome list hexsecs/awesome-embedded-security, which is "
+           "maintained and updated daily.")
 
 
 def mint_uid() -> str:
