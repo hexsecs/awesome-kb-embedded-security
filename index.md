@@ -1,6 +1,6 @@
 # Embedded Security (Awesome KB)
 
-Knowledge base for embedded security, ingested from the curated awesome list hexsecs/awesome-embedded-security, which is maintained and updated daily.
+Knowledge base for embedded security, ingested from the curated awesome list hexsecs/awesome-embedded-security.
 Generated from page frontmatter by tools/ingest.py; do not edit by hand.
 
 ## Categories
