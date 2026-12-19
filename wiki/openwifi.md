@@ -8,7 +8,7 @@ url: "https://github.com/open-sdr/openwifi"
 status: unknown
 last_checked: 2026-11-10
 created: 2026-11-10
-updated: 2026-12-05
+updated: 2026-12-19
 depth: stub
 source_list: awesome-embedded-security
 source_commit: c7bcf4d
@@ -16,15 +16,8 @@ list_summary: "Open-source IEEE 802.11 Wi-Fi baseband implementation for FPGA an
 related:
   - luna
   - osmocombb
-  - glasgow-interface-explorer
   - mezz
-  - sdr
-  - usrp
-related:
-  - luna
-  - osmocombb
   - glasgow-interface-explorer
-  - mezz
   - sdr
   - usrp
 sources:

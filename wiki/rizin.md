@@ -8,7 +8,7 @@ url: "https://rizin.re/"
 status: unknown
 last_checked: 2026-11-01
 created: 2026-11-01
-updated: 2026-11-16
+updated: 2026-12-19
 depth: stub
 source_list: awesome-embedded-security
 source_commit: ca576ac
@@ -18,7 +18,7 @@ related:
   - binary-ninja
   - reverse-engineering-a-ledger-nano-x-hardware-implant
   - barf
-  - angr-management
+  - ida-pro
   - cutter
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"

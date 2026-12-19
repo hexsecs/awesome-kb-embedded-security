@@ -8,7 +8,7 @@ url: "https://github.com/google/bindiff"
 status: unknown
 last_checked: 2026-11-01
 created: 2026-11-01
-updated: 2026-12-05
+updated: 2026-12-19
 depth: stub
 source_list: awesome-embedded-security
 source_commit: ca576ac
@@ -16,14 +16,9 @@ list_summary: "Google's binary diffing engine for comparing two versions of a bi
 related:
   - ghidriff
   - capstone
-  - scaaml
   - binary-ninja
-  - emtaint
-related:
-  - ghidriff
-  - capstone
   - scaaml
-  - binary-ninja
+  - wasefire
   - emtaint
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"

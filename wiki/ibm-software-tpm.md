@@ -8,7 +8,7 @@ url: "https://sourceforge.net/projects/ibmswtpm2/"
 status: unknown
 last_checked: 2026-11-01
 created: 2026-11-01
-updated: 2026-12-16
+updated: 2026-12-19
 depth: stub
 source_list: awesome-embedded-security
 source_commit: ca576ac
@@ -16,8 +16,8 @@ list_summary: "Software TPM 2.0 emulator for testing and development."
 related:
   - swtpm
   - tpm-2-0-reference-implementation
-  - breaking-the-root-of-trust-practical-side-channel-key-extraction-from-a-tpm
   - samsung-trustzone-research-toolkit
+  - breaking-the-root-of-trust-practical-side-channel-key-extraction-from-a-tpm
   - wolftpm
   - keylime
 sources:

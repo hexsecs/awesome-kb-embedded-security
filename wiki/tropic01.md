@@ -8,7 +8,7 @@ url: "https://github.com/tropicsquare/tropic01"
 status: unknown
 last_checked: 2026-12-18
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-19
 depth: stub
 source_list: awesome-embedded-security
 source_commit: e5f76c6
@@ -16,6 +16,7 @@ list_summary: "Auditable secure element from Tropic Square built on a RISC-V cor
 related:
   - laser-fault-injection-on-the-tropic01-open-source-secure-element
   - rtl-433
+  - tillitis-tkey
   - pqscan
   - trussed
   - opensc

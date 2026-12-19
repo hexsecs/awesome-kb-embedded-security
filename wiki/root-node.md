@@ -8,7 +8,7 @@ url: "https://github.com/LukedeMunk/root-node"
 status: unknown
 last_checked: 2026-11-07
 created: 2026-11-07
-updated: 2026-11-25
+updated: 2026-12-19
 depth: stub
 source_list: awesome-embedded-security
 source_commit: 57dfc7d
@@ -17,15 +17,8 @@ related:
   - iotgoat
   - dvid
   - dvrf
-  - psa-certified
   - iotpwnbench
-  - grandideastudio-com
-related:
-  - iotgoat
-  - dvid
-  - dvrf
   - psa-certified
-  - iotpwnbench
   - grandideastudio-com
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"

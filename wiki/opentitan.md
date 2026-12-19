@@ -8,7 +8,7 @@ url: "https://opentitan.org/"
 status: unknown
 last_checked: 2026-11-01
 created: 2026-11-01
-updated: 2026-12-09
+updated: 2026-12-19
 depth: stub
 source_list: awesome-embedded-security
 source_commit: ca576ac
@@ -17,8 +17,8 @@ related:
   - psa-certified
   - caliptra
   - breaking-the-root-of-trust-practical-side-channel-key-extraction-from-a-tpm
+  - bring-your-own-root-of-trust
   - firmlens
-  - future-sdr
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-11-01

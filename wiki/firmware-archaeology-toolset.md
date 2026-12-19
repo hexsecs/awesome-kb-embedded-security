@@ -8,32 +8,18 @@ url: "https://github.com/NozomiNetworks/firmware-archaeology-toolset"
 status: unknown
 last_checked: 2026-11-21
 created: 2026-11-21
-updated: 2026-12-07
+updated: 2026-12-19
 depth: stub
 source_list: awesome-embedded-security
 source_commit: a01b0d1
 list_summary: "Stateful CLI for finding, retrieving, and analyzing firmware artifacts across vendor sites, web archives, code forges, and registries; presented at DEF CON 2026 IoT Village."
 related:
+  - there-s-a-bug-in-my-boot-finding-vulnerabilities-in-u-boot
   - hacking-hearts-by-reverse-engineering-pacemaker-firmware
   - two-nics-zero-trust-pulling-apart-a-pac
   - treasure-map
   - esp32-bit-pirate
   - vulhunt
-  - moria
-related:
-  - hacking-hearts-by-reverse-engineering-pacemaker-firmware
-  - two-nics-zero-trust-pulling-apart-a-pac
-  - treasure-map
-  - esp32-bit-pirate
-  - vulhunt
-  - moria
-related:
-  - hacking-hearts-by-reverse-engineering-pacemaker-firmware
-  - two-nics-zero-trust-pulling-apart-a-pac
-  - treasure-map
-  - esp32-bit-pirate
-  - vulhunt
-  - moria
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-11-21

@@ -8,7 +8,7 @@ url: "https://github.com/wolfSSL/wolfTPM"
 status: unknown
 last_checked: 2026-11-02
 created: 2026-11-02
-updated: 2026-12-16
+updated: 2026-12-19
 depth: stub
 source_list: awesome-embedded-security
 source_commit: 28b9855
@@ -19,7 +19,7 @@ related:
   - glasgow-interface-explorer
   - esp32-bit-pirate
   - ibm-software-tpm
-  - tpm-2-0-reference-implementation
+  - wolfssh
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-11-02

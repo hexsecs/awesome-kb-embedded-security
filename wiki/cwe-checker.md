@@ -8,7 +8,7 @@ url: "https://github.com/fkie-cad/cwe_checker"
 status: unknown
 last_checked: 2026-11-01
 created: 2026-11-01
-updated: 2026-12-03
+updated: 2026-12-19
 depth: stub
 source_list: awesome-embedded-security
 source_commit: ca576ac
@@ -19,14 +19,7 @@ related:
   - ofrak
   - kernel-hardening-checker
   - sdr
-  - qiling
-related:
-  - lief
-  - checksec
-  - ofrak
-  - kernel-hardening-checker
-  - sdr
-  - qiling
+  - cve-binary-tool
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-11-01

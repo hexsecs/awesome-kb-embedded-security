@@ -8,53 +8,18 @@ url: "https://media.defcon.org/DEF%20CON%2034/DEF%20CON%2034%20villages%20and%20
 status: unknown
 last_checked: 2026-11-12
 created: 2026-11-12
-updated: 2026-12-07
+updated: 2026-12-19
 depth: stub
 source_list: awesome-embedded-security
 source_commit: 41a4183
 list_summary: "DEF CON 34 Biohacking Village talk by Marie Moe, Shayan Alinejad, and Kristian Karlsen: reverse engineering the Biotronik pacemaker ecosystem (implant, home monitoring unit, and external programmer), covering firmware extraction from life-critical hardware and the vulnerabilities found."
 related:
   - reverse-engineering-a-ledger-nano-x-hardware-implant
+  - there-s-a-bug-in-my-boot-finding-vulnerabilities-in-u-boot
   - two-nics-zero-trust-pulling-apart-a-pac
   - embedded-hacking
   - hardware-in-the-loop-reverse-engineering-a-vr-headset-link
-  - firmware-archaeology-toolset
-  - the-flash-chip-doesn-t-lie-firmware-supply-chain-attacks-and-a-ctf-you-can-take-home
-related:
-  - reverse-engineering-a-ledger-nano-x-hardware-implant
-  - two-nics-zero-trust-pulling-apart-a-pac
-  - embedded-hacking
-  - hardware-in-the-loop-reverse-engineering-a-vr-headset-link
-  - firmware-archaeology-toolset
-  - the-flash-chip-doesn-t-lie-firmware-supply-chain-attacks-and-a-ctf-you-can-take-home
-related:
-  - reverse-engineering-a-ledger-nano-x-hardware-implant
-  - two-nics-zero-trust-pulling-apart-a-pac
-  - embedded-hacking
-  - hardware-in-the-loop-reverse-engineering-a-vr-headset-link
-  - firmware-archaeology-toolset
-  - the-flash-chip-doesn-t-lie-firmware-supply-chain-attacks-and-a-ctf-you-can-take-home
-related:
-  - reverse-engineering-a-ledger-nano-x-hardware-implant
-  - two-nics-zero-trust-pulling-apart-a-pac
-  - embedded-hacking
-  - hardware-in-the-loop-reverse-engineering-a-vr-headset-link
-  - firmware-archaeology-toolset
-  - the-flash-chip-doesn-t-lie-firmware-supply-chain-attacks-and-a-ctf-you-can-take-home
-related:
-  - reverse-engineering-a-ledger-nano-x-hardware-implant
-  - two-nics-zero-trust-pulling-apart-a-pac
-  - embedded-hacking
-  - hardware-in-the-loop-reverse-engineering-a-vr-headset-link
-  - firmware-archaeology-toolset
-  - the-flash-chip-doesn-t-lie-firmware-supply-chain-attacks-and-a-ctf-you-can-take-home
-related:
-  - reverse-engineering-a-ledger-nano-x-hardware-implant
-  - two-nics-zero-trust-pulling-apart-a-pac
-  - embedded-hacking
-  - hardware-in-the-loop-reverse-engineering-a-vr-headset-link
-  - firmware-archaeology-toolset
-  - the-flash-chip-doesn-t-lie-firmware-supply-chain-attacks-and-a-ctf-you-can-take-home
+  - bring-your-own-root-of-trust
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-11-12

@@ -8,18 +8,18 @@ url: "https://youtu.be/A-V8jzZEZ_8"
 status: unknown
 last_checked: 2026-12-07
 created: 2026-12-07
-updated: 2026-12-11
+updated: 2026-12-19
 depth: stub
 source_list: awesome-embedded-security
 source_commit: 3d8f60b
 list_summary: "DEF CON 34 ICS Village talk by Adam Bromiley and Sam Thorn: firmware analysis and protocol dissection of a programmable automation controller sitting between critical OT trust zones, ending in full compromise at the firmware and application layers."
 related:
   - hacking-hearts-by-reverse-engineering-pacemaker-firmware
+  - bring-your-own-root-of-trust
+  - there-s-a-bug-in-my-boot-finding-vulnerabilities-in-u-boot
   - hardware-in-the-loop-reverse-engineering-a-vr-headset-link
-  - firmware-archaeology-toolset
   - breaking-the-root-of-trust-practical-side-channel-key-extraction-from-a-tpm
-  - cyber-controller
-  - pwning-electric-motorcycles
+  - firmware-archaeology-toolset
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-12-07

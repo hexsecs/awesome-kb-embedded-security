@@ -8,7 +8,7 @@ url: "https://github.com/embedded-sec/halucinator"
 status: unknown
 last_checked: 2026-11-01
 created: 2026-11-01
-updated: 2026-12-18
+updated: 2026-12-19
 depth: stub
 source_list: awesome-embedded-security
 source_commit: ca576ac
@@ -16,9 +16,9 @@ list_summary: "MCU firmware emulation framework that replaces Hardware Abstracti
 related:
   - argxtract
   - emu
-  - dice
   - hal
   - fuzzware
+  - dice
   - osmocombb
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
