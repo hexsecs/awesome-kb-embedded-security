@@ -16,8 +16,8 @@ list_summary: "Damn Vulnerable Router Firmware: modified Linksys firmware contai
 related:
   - dvid
   - microcorruption
-  - sasquatch
   - patcherex2
+  - sasquatch
   - root-node
   - cve-binary-tool
 sources:

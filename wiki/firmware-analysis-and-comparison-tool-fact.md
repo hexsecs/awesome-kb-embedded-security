@@ -8,7 +8,7 @@ url: "https://fkie-cad.github.io/FACT_core/"
 status: unknown
 last_checked: 2026-11-01
 created: 2026-11-01
-updated: 2026-12-18
+updated: 2026-12-19
 depth: stub
 source_list: awesome-embedded-security
 source_commit: ca576ac
@@ -16,7 +16,8 @@ list_summary: "Automated Firmware Security analysis (Router, IoT, UEFI, Webcams,
 related:
   - ifda
   - darkmoon
-  - jcalgtest
+  - bond-constraint-directed-fuzzing-for-automated-validation-of-taint-analysis-results-in-linux-based-iot-firmware
+  - pangolin-fuzzing-multilingual-iot-firmware-with-llm-driven-code-analysis
   - firmae
   - hardware-compliance-handbook
 sources:

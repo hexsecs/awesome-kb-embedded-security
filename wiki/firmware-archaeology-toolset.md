@@ -19,7 +19,7 @@ related:
   - two-nics-zero-trust-pulling-apart-a-pac
   - treasure-map
   - esp32-bit-pirate
-  - vulhunt
+  - bring-your-own-root-of-trust
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-11-21

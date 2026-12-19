@@ -8,7 +8,7 @@ url: "https://csrc.nist.gov/pubs/ir/8259/a/final"
 status: unknown
 last_checked: 2026-11-01
 created: 2026-11-01
-updated: 2026-11-30
+updated: 2026-12-19
 depth: stub
 source_list: awesome-embedded-security
 source_commit: ca576ac
@@ -17,23 +17,9 @@ related:
   - hardware-compliance-handbook
   - nist-sp-800-193
   - etsi-en-303-645
-  - gsma-iot-security-guidelines
+  - bond-constraint-directed-fuzzing-for-automated-validation-of-taint-analysis-results-in-linux-based-iot-firmware
   - fips-140-3
-  - eu-cyber-resilience-act
-related:
-  - hardware-compliance-handbook
-  - nist-sp-800-193
-  - etsi-en-303-645
   - gsma-iot-security-guidelines
-  - fips-140-3
-  - eu-cyber-resilience-act
-related:
-  - hardware-compliance-handbook
-  - nist-sp-800-193
-  - etsi-en-303-645
-  - gsma-iot-security-guidelines
-  - fips-140-3
-  - eu-cyber-resilience-act
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-11-01

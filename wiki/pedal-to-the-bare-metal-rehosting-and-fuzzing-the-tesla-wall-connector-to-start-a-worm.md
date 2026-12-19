@@ -8,7 +8,7 @@ url: "https://i.blackhat.com/BH-USA-26/Presentations/US-26-Scharnowski-Pedal_to_
 status: unknown
 last_checked: 2026-11-29
 created: 2026-11-29
-updated: 2026-12-06
+updated: 2026-12-19
 depth: stub
 source_list: awesome-embedded-security
 source_commit: 641cd3d
@@ -17,16 +17,9 @@ related:
   - onepct
   - emu
   - oobscan
-  - hacking-hearts-by-reverse-engineering-pacemaker-firmware
+  - bond-constraint-directed-fuzzing-for-automated-validation-of-taint-analysis-results-in-linux-based-iot-firmware
+  - pangolin-fuzzing-multilingual-iot-firmware-with-llm-driven-code-analysis
   - freertos-security
-  - firmlens
-related:
-  - onepct
-  - emu
-  - oobscan
-  - hacking-hearts-by-reverse-engineering-pacemaker-firmware
-  - freertos-security
-  - firmlens
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-11-29

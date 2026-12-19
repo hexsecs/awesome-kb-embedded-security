@@ -8,7 +8,7 @@ url: "https://source.android.com/docs/security/features/trusty"
 status: unknown
 last_checked: 2026-11-01
 created: 2026-11-01
-updated: 2026-11-17
+updated: 2026-12-19
 depth: stub
 source_list: awesome-embedded-security
 source_commit: ca576ac
@@ -19,14 +19,6 @@ related:
   - teaclave-trustzone-sdk
   - ace-riscv
   - mtower
-  - firmenstein
-related:
-  - op-tee
-  - trusted-firmware-m
-  - teaclave-trustzone-sdk
-  - ace-riscv
-  - mtower
-  - firmenstein
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-11-01

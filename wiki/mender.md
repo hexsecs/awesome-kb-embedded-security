@@ -18,8 +18,8 @@ related:
   - fwupd
   - matter
   - unece-r156
+  - punchboot
   - mezz
-  - pulsar
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-11-01

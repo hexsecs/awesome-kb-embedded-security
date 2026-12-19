@@ -8,17 +8,17 @@ url: "https://github.com/exein-io/pulsar"
 status: unknown
 last_checked: 2026-12-12
 created: 2026-12-12
-updated: 2026-12-12
+updated: 2026-12-19
 depth: stub
 source_list: awesome-embedded-security
 source_commit: d5b34ab
 list_summary: "Runtime security monitoring for Linux IoT and edge devices using eBPF probes and a modular rules engine to flag suspicious process, file, and network activity."
 related:
   - libfuzzer
+  - bond-constraint-directed-fuzzing-for-automated-validation-of-taint-analysis-results-in-linux-based-iot-firmware
   - mender
   - mezz
   - kaitai-struct
-  - boofuzz
   - internalblue
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"

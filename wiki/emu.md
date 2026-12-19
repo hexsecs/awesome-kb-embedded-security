@@ -18,8 +18,8 @@ related:
   - fuzzware
   - halucinator
   - u-fuzz
+  - afl
   - firmwire
-  - greenhouse
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-11-01

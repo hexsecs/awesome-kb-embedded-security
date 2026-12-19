@@ -16,6 +16,7 @@ list_summary: "Automatically identifies and emulates DMA input channels in MCU f
 related:
   - multifuzz
   - emu
+  - pangolin-fuzzing-multilingual-iot-firmware-with-llm-driven-code-analysis
   - caliptra
   - tillitis-tkey
   - halucinator

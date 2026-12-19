@@ -8,7 +8,7 @@ url: "https://github.com/sefcom/operation-mango-public"
 status: unknown
 last_checked: 2026-11-01
 created: 2026-11-01
-updated: 2026-12-18
+updated: 2026-12-19
 depth: stub
 source_list: awesome-embedded-security
 source_commit: ca576ac
@@ -17,8 +17,8 @@ related:
   - firmxray
   - emtaint
   - treasure-map
+  - bond-constraint-directed-fuzzing-for-automated-validation-of-taint-analysis-results-in-linux-based-iot-firmware
   - karonte
-  - patcherex2
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-11-01

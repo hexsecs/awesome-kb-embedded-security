@@ -8,7 +8,7 @@ url: "https://www.sdrpp.org/"
 status: unknown
 last_checked: 2026-11-08
 created: 2026-11-08
-updated: 2026-12-03
+updated: 2026-12-19
 depth: stub
 source_list: awesome-embedded-security
 source_commit: 72bb336
@@ -18,15 +18,8 @@ related:
   - gqrx
   - usrp
   - sdrangel
-  - rf-swift
   - bladerf
-related:
-  - maia-sdr
-  - gqrx
-  - usrp
-  - sdrangel
-  - rf-swift
-  - bladerf
+  - limesdr
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-11-08

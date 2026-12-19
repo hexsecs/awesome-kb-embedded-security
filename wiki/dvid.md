@@ -8,14 +8,14 @@ url: "https://github.com/Vulcainreo/DVID"
 status: unknown
 last_checked: 2026-11-01
 created: 2026-11-01
-updated: 2026-12-16
+updated: 2026-12-19
 depth: stub
 source_list: awesome-embedded-security
 source_commit: ca576ac
 list_summary: "Damn Vulnerable IoT Device: open hardware ATmega328p board (Gerbers published) purpose-built for practicing UART extraction, firmware dumping, and Bluetooth sniffing attacks on physical hardware."
 related:
-  - hardwareallthethings
   - hydrabus
+  - hardwareallthethings
   - dvrf
   - root-node
   - iotpwnbench

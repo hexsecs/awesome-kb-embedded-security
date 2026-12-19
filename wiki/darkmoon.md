@@ -16,9 +16,9 @@ list_summary: "Open source (GPL-3.0) autonomous AI penetration testing platform 
 related:
   - metasploit
   - firmware-analysis-and-comparison-tool-fact
+  - pangolin-fuzzing-multilingual-iot-firmware-with-llm-driven-code-analysis
   - owasp-iot-security-testing-guide
   - ifda
-  - firmware-security-testing
   - fwanalyzer-firmware-analyzer
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"

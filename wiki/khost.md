@@ -18,7 +18,8 @@ related:
   - greenhouse
   - emu
   - firmenstein
-  - pedal-to-the-bare-metal-rehosting-and-fuzzing-the-tesla-wall-connector-to-start-a-worm
+  - bond-constraint-directed-fuzzing-for-automated-validation-of-taint-analysis-results-in-linux-based-iot-firmware
+  - pangolin-fuzzing-multilingual-iot-firmware-with-llm-driven-code-analysis
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-12-19

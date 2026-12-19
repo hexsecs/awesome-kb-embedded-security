@@ -19,7 +19,6 @@ related:
   - binary-ninja
   - scaaml
   - wasefire
-  - emtaint
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-11-01

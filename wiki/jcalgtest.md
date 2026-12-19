@@ -8,17 +8,17 @@ url: "https://github.com/crocs-muni/JCAlgTest"
 status: unknown
 last_checked: 2026-12-18
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-19
 depth: stub
 source_list: awesome-embedded-security
 source_commit: e5f76c6
 list_summary: "Automated testing of Java Card API algorithm support and performance on real smart cards from CRoCS, with published results for more than 100 cards."
 related:
   - virtual-smart-card-architecture
+  - bond-constraint-directed-fuzzing-for-automated-validation-of-taint-analysis-results-in-linux-based-iot-firmware
   - tpm2-algtest
   - opensc
   - chipshouter
-  - firmware-analysis-and-comparison-tool-fact
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-12-18
