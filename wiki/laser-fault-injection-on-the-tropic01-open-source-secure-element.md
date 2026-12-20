@@ -8,7 +8,7 @@ url: "https://hardwear.io/talks/laser-fault-injection-on-the-tropic01-open-sourc
 status: unknown
 last_checked: 2026-12-13
 created: 2026-12-13
-updated: 2026-12-18
+updated: 2026-12-20
 depth: stub
 source_list: awesome-embedded-security
 source_commit: 026bffa
@@ -19,7 +19,7 @@ related:
   - rainbow
   - supercharging-the-picoemp-with-surplus-high-voltage-supplies
   - behemoth-hunting-uefi-firmware-vulnerabilities-fast
-  - em-fault-it-yourself
+  - make-it-blink-over-the-air-exploitation-of-the-philips-hue-bridge
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-12-13

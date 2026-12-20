@@ -8,14 +8,15 @@ url: "https://github.com/Matheus-Garbelini/braktooth_esp32_bluetooth_classic_att
 status: unknown
 last_checked: 2026-11-01
 created: 2026-11-01
-updated: 2026-12-12
+updated: 2026-12-20
 depth: stub
 source_list: awesome-embedded-security
 source_commit: ca576ac
 list_summary: "Directed exploit suite for Bluetooth Classic LMP layer vulnerabilities, targeting protocol layers inaccessible from standard host stacks; affected 1,400+ products from Intel, Qualcomm, and Broadcom. USENIX Security 2022."
 related:
-  - ble-security-attack-defence
   - bluetoolkit
+  - ble-security-attack-defence
+  - vulnerabilities-that-get-under-your-skin-targeting-connected-medical-infusion-pumps
   - firmxray
   - sweyntooth
   - internalblue

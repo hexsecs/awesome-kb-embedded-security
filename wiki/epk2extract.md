@@ -8,7 +8,7 @@ url: "https://github.com/openlgtv/epk2extract"
 status: unknown
 last_checked: 2026-12-18
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-20
 depth: stub
 source_list: awesome-embedded-security
 source_commit: e5f76c6
@@ -17,6 +17,7 @@ related:
   - unblob
   - iotaudit
   - dvid
+  - make-it-blink-over-the-air-exploitation-of-the-philips-hue-bridge
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-12-18

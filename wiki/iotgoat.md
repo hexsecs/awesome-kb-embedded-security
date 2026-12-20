@@ -8,7 +8,7 @@ url: "https://github.com/OWASP/IoTGoat"
 status: unknown
 last_checked: 2026-11-01
 created: 2026-11-01
-updated: 2026-11-16
+updated: 2026-12-20
 depth: stub
 source_list: awesome-embedded-security
 source_commit: ca576ac
@@ -17,8 +17,8 @@ related:
   - owasp-iot-security-verification-standard
   - root-node
   - owasp-iot-security-testing-guide
+  - vulnerabilities-that-get-under-your-skin-targeting-connected-medical-infusion-pumps
   - triton
-  - unicorn-engine
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-11-01

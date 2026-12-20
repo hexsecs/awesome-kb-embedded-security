@@ -8,7 +8,7 @@ url: "https://youtu.be/GpXBOLCPT9g"
 status: unknown
 last_checked: 2026-12-19
 created: 2026-12-19
-updated: 2026-12-19
+updated: 2026-12-20
 depth: stub
 source_list: awesome-embedded-security
 source_commit: 72ac782
@@ -19,7 +19,6 @@ related:
   - firmware-archaeology-toolset
   - bring-your-own-root-of-trust
   - u-boot-verified-boot
-  - behemoth-hunting-uefi-firmware-vulnerabilities-fast
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-12-19

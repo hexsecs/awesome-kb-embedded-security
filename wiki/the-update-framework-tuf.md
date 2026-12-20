@@ -8,7 +8,7 @@ url: "https://theupdateframework.io/"
 status: unknown
 last_checked: 2026-11-01
 created: 2026-11-01
-updated: 2026-12-09
+updated: 2026-12-20
 depth: stub
 source_list: awesome-embedded-security
 source_commit: ca576ac
@@ -18,7 +18,7 @@ related:
   - suit
   - swupdate
   - uptane
-  - matter
+  - make-it-blink-over-the-air-exploitation-of-the-philips-hue-bridge
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-11-01

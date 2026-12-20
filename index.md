@@ -35,9 +35,9 @@ Generated from page frontmatter by tools/ingest.py; do not edit by hand.
 - [NFC and RFID](wiki/index-nfc-and-rfid.md) — 11 entries
 - [RF Tools (Non-SDR)](wiki/index-rf-tools-non-sdr.md) — 14 entries
 - [Software Defined Radios](wiki/index-software-defined-radios.md) — 8 entries
-- [Software Defined Radio Software](wiki/index-software-defined-radio-software.md) — 10 entries
+- [Software Defined Radio Software](wiki/index-software-defined-radio-software.md) — 11 entries
 - [Wi-Fi Tools](wiki/index-wi-fi-tools.md) — 7 entries
 - [Further Learning and Training](wiki/index-further-learning-and-training.md) — 10 entries
-- [Conference Talks](wiki/index-conference-talks.md) — 21 entries
+- [Conference Talks](wiki/index-conference-talks.md) — 23 entries
 - [Security Assessment and Design Guidance](wiki/index-security-assessment-and-design-guidance.md) — 5 entries
 - [Standards and Regulation](wiki/index-standards-and-regulation.md) — 12 entries

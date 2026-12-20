@@ -8,7 +8,7 @@ url: "https://mender.io/"
 status: unknown
 last_checked: 2026-11-01
 created: 2026-11-01
-updated: 2026-12-19
+updated: 2026-12-20
 depth: stub
 source_list: awesome-embedded-security
 source_commit: ca576ac
@@ -17,8 +17,8 @@ related:
   - ota-firmware-updates-for-embedded-devices
   - fwupd
   - matter
-  - unece-r156
   - punchboot
+  - unece-r156
   - mezz
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"

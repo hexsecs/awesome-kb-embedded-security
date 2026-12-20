@@ -8,17 +8,17 @@ url: "https://hardwear.io/talks/behemoth-hunting-uefi-firmware-vulnerabilities-a
 status: unknown
 last_checked: 2026-12-12
 created: 2026-12-12
-updated: 2026-12-19
+updated: 2026-12-20
 depth: stub
 source_list: awesome-embedded-security
 source_commit: d5b34ab
 list_summary: "Hardwear.io Netherlands 2026 talk by Alejandro Vázquez Vázquez: a Ghidra-based framework that applies EDK2 type information to stripped UEFI binaries and hunts dangerous patterns across DXE drivers, demonstrated against commercial firmware."
 related:
+  - vulnerabilities-that-get-under-your-skin-targeting-connected-medical-infusion-pumps
   - laser-fault-injection-on-the-tropic01-open-source-secure-element
+  - make-it-blink-over-the-air-exploitation-of-the-philips-hue-bridge
   - cert-uefi-parser
   - your-mediatek-wifi-chip-s-secrets-bypassing-firmware-encryption
-  - there-s-a-bug-in-my-boot-finding-vulnerabilities-in-u-boot
-  - firmxray
   - ghidra
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
