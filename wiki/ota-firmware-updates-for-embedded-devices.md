@@ -8,7 +8,7 @@ url: "https://indeema.com/blog/ota-firmware-updates"
 status: unknown
 last_checked: 2026-12-12
 created: 2026-12-12
-updated: 2026-12-12
+updated: 2026-12-21
 depth: stub
 source_list: awesome-embedded-security
 source_commit: d5b34ab
@@ -16,10 +16,10 @@ list_summary: "Practical design guide to OTA updates on constrained devices: upd
 related:
   - firmware-security-testing
   - punchboot
-  - wolfboot
   - mender
+  - wolfboot
   - mcuboot
-  - owasp-iot-security-testing-guide
+  - when-flash-reveals-its-secrets-advanced-glitching-leveraging-hidden-cpu-emmc-behavior
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-12-12

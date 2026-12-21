@@ -8,7 +8,7 @@ url: "https://github.com/nmatt0/mithril"
 status: unknown
 last_checked: 2026-11-03
 created: 2026-11-03
-updated: 2026-12-05
+updated: 2026-12-21
 depth: stub
 source_list: awesome-embedded-security
 source_commit: 11620f7
@@ -18,15 +18,8 @@ related:
   - mfoc-hardnested
   - moria
   - treasure-map
+  - rbasefind
   - karonte
-  - mfoc
-related:
-  - grype
-  - mfoc-hardnested
-  - moria
-  - treasure-map
-  - karonte
-  - mfoc
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-11-03

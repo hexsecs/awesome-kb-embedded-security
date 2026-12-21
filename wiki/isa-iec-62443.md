@@ -8,7 +8,7 @@ url: "https://www.isa.org/standards-and-publications/isa-standards/isa-iec-62443
 status: unknown
 last_checked: 2026-11-01
 created: 2026-11-01
-updated: 2026-12-13
+updated: 2026-12-21
 depth: stub
 source_list: awesome-embedded-security
 source_commit: ca576ac
@@ -18,7 +18,7 @@ related:
   - raw-gadget
   - eu-cyber-resilience-act
   - fips-140-3
-  - daredevil
+  - microcorruption
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-11-01

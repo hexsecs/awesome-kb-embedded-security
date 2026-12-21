@@ -8,18 +8,18 @@ url: "https://i.blackhat.com/BH-USA-26/Presentations/US-26-Scharnowski-Pedal_to_
 status: unknown
 last_checked: 2026-11-29
 created: 2026-11-29
-updated: 2026-12-19
+updated: 2026-12-21
 depth: stub
 source_list: awesome-embedded-security
 source_commit: 641cd3d
 list_summary: "Black Hat USA 2026 talk by Tobias Scharnowski and Kristian Covic: rehosting and fuzzing the bare-metal FreeRTOS firmware of the Tesla Universal Wall Connector, finding a signature-verification integer bug that enables a wormable exploit chain across EV chargers."
 related:
   - onepct
+  - when-flash-reveals-its-secrets-advanced-glitching-leveraging-hidden-cpu-emmc-behavior
   - emu
   - oobscan
   - bond-constraint-directed-fuzzing-for-automated-validation-of-taint-analysis-results-in-linux-based-iot-firmware
   - pangolin-fuzzing-multilingual-iot-firmware-with-llm-driven-code-analysis
-  - freertos-security
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-11-29

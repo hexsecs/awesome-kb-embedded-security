@@ -8,7 +8,7 @@ url: "https://github.com/newaetech/chipshouter-picoemp"
 status: unknown
 last_checked: 2026-11-01
 created: 2026-11-01
-updated: 2026-12-13
+updated: 2026-12-21
 depth: stub
 source_list: awesome-embedded-security
 source_commit: ca576ac
@@ -17,9 +17,8 @@ related:
   - supercharging-the-picoemp-with-surplus-high-voltage-supplies
   - faulty-cat
   - chipshouter
+  - when-flash-reveals-its-secrets-advanced-glitching-leveraging-hidden-cpu-emmc-behavior
   - bluetag
-  - embedded-hacking
-  - dewolf
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-11-01

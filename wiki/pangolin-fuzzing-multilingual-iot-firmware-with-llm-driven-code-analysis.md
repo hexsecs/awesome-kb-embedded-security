@@ -8,7 +8,7 @@ url: "https://www.usenix.org/conference/usenixsecurity26/presentation/jia-zhipen
 status: unknown
 last_checked: 2026-12-19
 created: 2026-12-19
-updated: 2026-12-19
+updated: 2026-12-21
 depth: stub
 source_list: awesome-embedded-security
 source_commit: 737a3af
@@ -19,7 +19,7 @@ related:
   - pedal-to-the-bare-metal-rehosting-and-fuzzing-the-tesla-wall-connector-to-start-a-worm
   - dice
   - khost
-  - onepct
+  - darkmoon
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-12-19

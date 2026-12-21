@@ -8,7 +8,7 @@ url: "https://github.com/OWASP/IoT-Security-Verification-Standard-ISVS"
 status: unknown
 last_checked: 2026-11-01
 created: 2026-11-01
-updated: 2026-12-19
+updated: 2026-12-21
 depth: stub
 source_list: awesome-embedded-security
 source_commit: ca576ac
@@ -16,9 +16,9 @@ list_summary: "Open standard of security requirements for IoT ecosystems, spanni
 related:
   - iotgoat
   - owasp-iot-security-testing-guide
+  - nist-ir-8259-rev-1
   - greenhouse
   - iotpwnbench
-  - bond-constraint-directed-fuzzing-for-automated-validation-of-taint-analysis-results-in-linux-based-iot-firmware
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-11-01

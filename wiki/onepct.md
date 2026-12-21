@@ -8,7 +8,7 @@ url: "https://github.com/evanslify/onepct"
 status: unknown
 last_checked: 2026-11-01
 created: 2026-11-01
-updated: 2026-12-19
+updated: 2026-12-21
 depth: stub
 source_list: awesome-embedded-security
 source_commit: ca576ac
@@ -17,8 +17,8 @@ related:
   - pedal-to-the-bare-metal-rehosting-and-fuzzing-the-tesla-wall-connector-to-start-a-worm
   - oobscan
   - ifda
+  - when-flash-reveals-its-secrets-advanced-glitching-leveraging-hidden-cpu-emmc-behavior
   - firmware-analysis-toolkit
-  - pangolin-fuzzing-multilingual-iot-firmware-with-llm-driven-code-analysis
   - bjorn
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"

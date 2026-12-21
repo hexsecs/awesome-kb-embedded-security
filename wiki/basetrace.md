@@ -8,7 +8,7 @@ url: "https://github.com/seemoo-lab/BaseTrace"
 status: unknown
 last_checked: 2026-12-09
 created: 2026-12-09
-updated: 2026-12-19
+updated: 2026-12-21
 depth: stub
 source_list: awesome-embedded-security
 source_commit: 6b488c2
@@ -17,8 +17,8 @@ related:
   - binary-ninja
   - internalblue
   - nrf-sniffer-for-bluetooth-le
+  - breaking-hdcp-2-x-part-1-keys-in-the-firmware
   - dewolf
-  - ida-pro
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-12-09

@@ -8,7 +8,7 @@ url: "https://github.com/crocs-muni/JCAlgTest"
 status: unknown
 last_checked: 2026-12-18
 created: 2026-12-18
-updated: 2026-12-19
+updated: 2026-12-21
 depth: stub
 source_list: awesome-embedded-security
 source_commit: e5f76c6
@@ -19,6 +19,7 @@ related:
   - tpm2-algtest
   - opensc
   - chipshouter
+  - firmware-analysis-and-comparison-tool-fact
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-12-18

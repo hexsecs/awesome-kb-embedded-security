@@ -8,7 +8,7 @@ url: "https://binary.ninja/"
 status: unknown
 last_checked: 2026-11-01
 created: 2026-11-01
-updated: 2026-12-12
+updated: 2026-12-21
 depth: stub
 source_list: awesome-embedded-security
 source_commit: ca576ac
@@ -16,9 +16,9 @@ list_summary: "Interactive disassembler, decompiler, and binary analysis platfor
 related:
   - dewolf
   - basetrace
+  - breaking-hdcp-2-x-part-1-keys-in-the-firmware
   - rizin
   - ifda
-  - ida-pro
   - firmsolo
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"

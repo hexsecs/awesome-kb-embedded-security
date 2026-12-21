@@ -8,6 +8,7 @@
 - [Hardware Compliance Handbook](hardware-compliance-handbook.md) — Fact-checked guides to the EU regulations governing hardware and IoT cybersecurity — the Cyber Resilience Act, Radio Equipment Directive, NIS2, and…
 - [ISA/IEC 62443](isa-iec-62443.md) — Industrial automation and control systems security series; part 4-2 defines the component-level requirements that apply to embedded devices.
 - [Matter](matter.md) — Smart home connectivity standard whose specification mandates device attestation, secure boot, and signed over-the-air updates.
+- [NIST IR 8259 Rev. 1](nist-ir-8259-rev-1.md) — Foundational Cybersecurity Activities for IoT Product Manufacturers (April 2026): recommended pre- and post-market activities spanning the full IoT product…
 - [NIST IR 8259A](nist-ir-8259a.md) — Baseline technical capabilities expected of IoT devices, referenced by US federal procurement under the IoT Cybersecurity Improvement Act.
 - [NIST SP 800-193](nist-sp-800-193.md) — Platform Firmware Resiliency Guidelines covering firmware protection, corruption detection, and recovery to a known good state.
 - [UNECE R155](unece-r155.md) — UN vehicle regulation requiring a certified cybersecurity management system for type approval, mandatory for new EU vehicle types since July 2022.

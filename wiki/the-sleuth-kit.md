@@ -8,7 +8,7 @@ url: "https://www.sleuthkit.org/sleuthkit/"
 status: unknown
 last_checked: 2026-11-01
 created: 2026-11-01
-updated: 2026-12-14
+updated: 2026-12-21
 depth: stub
 source_list: awesome-embedded-security
 source_commit: ca576ac
@@ -17,8 +17,8 @@ related:
   - firmware-analysis-toolkit
   - nando
   - snander
+  - breaking-hdcp-2-x-part-1-keys-in-the-firmware
   - hwntools
-  - kaitai-struct
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-11-01

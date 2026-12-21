@@ -8,17 +8,17 @@ url: "https://github.com/fkie-cad/dewolf"
 status: unknown
 last_checked: 2026-11-01
 created: 2026-11-01
-updated: 2026-12-12
+updated: 2026-12-21
 depth: stub
 source_list: awesome-embedded-security
 source_commit: ca576ac
 list_summary: "Decompiler from Fraunhofer FKIE focused on readable output, built as a Binary Ninja plugin over its medium-level IL."
 related:
   - binary-ninja
-  - basetrace
   - checksec
+  - basetrace
+  - breaking-hdcp-2-x-part-1-keys-in-the-firmware
   - rea
-  - picoemp
   - reko
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
