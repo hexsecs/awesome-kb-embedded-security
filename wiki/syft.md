@@ -8,29 +8,17 @@ url: "https://github.com/anchore/syft"
 status: unknown
 last_checked: 2026-11-01
 created: 2026-11-01
-updated: 2026-12-07
+updated: 2026-12-22
 depth: stub
 source_list: awesome-embedded-security
 source_commit: ca576ac
 list_summary: "SBOM generator for filesystems and artifacts, useful for firmware package/component inventories."
 related:
   - sigstore-cosign
-  - moria
   - scout
   - the-flash-chip-doesn-t-lie-firmware-supply-chain-attacks-and-a-ctf-you-can-take-home
-  - firmware-archaeology-toolset
-related:
-  - sigstore-cosign
   - moria
-  - scout
-  - the-flash-chip-doesn-t-lie-firmware-supply-chain-attacks-and-a-ctf-you-can-take-home
-  - firmware-archaeology-toolset
-related:
-  - sigstore-cosign
-  - moria
-  - scout
-  - the-flash-chip-doesn-t-lie-firmware-supply-chain-attacks-and-a-ctf-you-can-take-home
-  - firmware-archaeology-toolset
+  - rollover
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-11-01

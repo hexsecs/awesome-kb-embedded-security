@@ -8,7 +8,7 @@ url: "https://github.com/nmatt0/moria"
 status: unknown
 last_checked: 2026-11-03
 created: 2026-11-03
-updated: 2026-12-21
+updated: 2026-12-22
 depth: stub
 source_list: awesome-embedded-security
 source_commit: 11620f7
@@ -16,9 +16,9 @@ list_summary: "Identifies files and structures embedded in firmware and IoT imag
 related:
   - mithril
   - kaitai-struct
+  - rollover
   - fwanalyzer-firmware-analyzer
   - breaking-hdcp-2-x-part-1-keys-in-the-firmware
-  - firmware-archaeology-toolset
   - syft
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"

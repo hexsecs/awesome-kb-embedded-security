@@ -14,6 +14,7 @@
 - [OFRAK](ofrak.md) — Binary analysis and modification platform that combines the ability to unpack, analyze, modify, and repack binaries.
 - [Patcherex2](patcherex2.md) — Static binary patching framework for x86, ARM, MIPS, and PowerPC, supporting instruction insertion and function replacement in extracted firmware.
 - [rbasefind](rbasefind.md) — Brute-force scanner that recovers the load base address of a flat 32-bit firmware image by intersecting string offsets with pointer-like words; a frozen but…
+- [Rollover](rollover.md) — Static scanner that finds 2036/2038 32-bit time rollover failures in firmware images, root filesystems, and ELF binaries without source code.
 - [sasquatch](sasquatch.md) — Patched unsquashfs that handles the vendor-modified SquashFS variants common in consumer router firmware; used internally by Binwalk and unblob.
 - [SCOUT](scout.md) — Deterministic firmware analysis pipeline emitting SARIF 2.1, CycloneDX 1.6 + VEX SBOM, and hash-anchored evidence chains; auto-detects Ghidra and runs…
 - [ubi_reader](ubi-reader.md) — Extracts UBI and UBIFS images, the raw-NAND filesystem format that generic carvers handle poorly.

@@ -8,12 +8,13 @@ url: "https://github.com/sgayou/rbasefind"
 status: unknown
 last_checked: 2026-12-21
 created: 2026-12-21
-updated: 2026-12-21
+updated: 2026-12-22
 depth: stub
 source_list: awesome-embedded-security
 source_commit: 4509635
 list_summary: "Brute-force scanner that recovers the load base address of a flat 32-bit firmware image by intersecting string offsets with pointer-like words; a frozen but still-standard first step before disassembling raw dumps."
 related:
+  - rollover
   - jtagenum
   - vmlinux-to-elf
   - mithril
