@@ -8,7 +8,7 @@ url: "https://datatracker.ietf.org/doc/html/rfc7252"
 status: unknown
 last_checked: 2026-11-01
 created: 2026-11-01
-updated: 2026-12-02
+updated: 2026-12-22
 depth: stub
 source_list: awesome-embedded-security
 source_commit: ca576ac
@@ -18,19 +18,7 @@ related:
   - libcoap
   - packetry
   - tinypki
-  - wolfssl
-related:
-  - cotopaxi
-  - libcoap
-  - packetry
-  - tinypki
-  - wolfssl
-related:
-  - cotopaxi
-  - libcoap
-  - packetry
-  - tinypki
-  - wolfssl
+  - pqmesh
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-11-01

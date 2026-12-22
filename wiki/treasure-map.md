@@ -18,8 +18,8 @@ related:
   - operation-mango
   - patcherex2
   - firmware-archaeology-toolset
-  - anti-crime-ecosystem-research
   - karonte
+  - anti-crime-ecosystem-research
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-12-05
