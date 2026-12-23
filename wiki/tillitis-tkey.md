@@ -8,7 +8,7 @@ url: "https://github.com/tillitis/tillitis-key1"
 status: unknown
 last_checked: 2026-12-19
 created: 2026-12-19
-updated: 2026-12-19
+updated: 2026-12-23
 depth: stub
 source_list: awesome-embedded-security
 source_commit: 72ac782
@@ -19,6 +19,7 @@ related:
   - tpm2-pkcs11
   - tropic01
   - dice
+  - trust-nothing-rtos-security-without-run-time-software-tcb
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-12-19

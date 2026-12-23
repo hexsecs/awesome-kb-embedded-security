@@ -8,7 +8,7 @@ url: "https://www.usenix.org/conference/usenixsecurity26/presentation/jia-zhipen
 status: unknown
 last_checked: 2026-12-19
 created: 2026-12-19
-updated: 2026-12-21
+updated: 2026-12-23
 depth: stub
 source_list: awesome-embedded-security
 source_commit: 737a3af
@@ -17,8 +17,8 @@ related:
   - bond-constraint-directed-fuzzing-for-automated-validation-of-taint-analysis-results-in-linux-based-iot-firmware
   - firmenstein
   - pedal-to-the-bare-metal-rehosting-and-fuzzing-the-tesla-wall-connector-to-start-a-worm
+  - trust-nothing-rtos-security-without-run-time-software-tcb
   - dice
-  - khost
   - darkmoon
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"

@@ -8,7 +8,7 @@ url: "https://github.com/tpm2-software/tpm2-pkcs11"
 status: unknown
 last_checked: 2026-12-16
 created: 2026-12-16
-updated: 2026-12-19
+updated: 2026-12-23
 depth: stub
 source_list: awesome-embedded-security
 source_commit: e6ab606
@@ -16,8 +16,8 @@ list_summary: "PKCS#11 interface that exposes a TPM 2.0 device as a cryptographi
 related:
   - tpm2-tools
   - tpm2-algtest
-  - tillitis-tkey
   - tpm2-tss
+  - tillitis-tkey
   - pico-hsm
   - freertos-security
 sources:

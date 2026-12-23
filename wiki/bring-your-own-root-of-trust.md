@@ -8,7 +8,7 @@ url: "https://youtu.be/CCvtrR-xPbk"
 status: unknown
 last_checked: 2026-12-19
 created: 2026-12-19
-updated: 2026-12-19
+updated: 2026-12-23
 depth: stub
 source_list: awesome-embedded-security
 source_commit: 72ac782
@@ -18,7 +18,7 @@ related:
   - two-nics-zero-trust-pulling-apart-a-pac
   - hacking-hearts-by-reverse-engineering-pacemaker-firmware
   - there-s-a-bug-in-my-boot-finding-vulnerabilities-in-u-boot
-  - firmware-archaeology-toolset
+  - trust-nothing-rtos-security-without-run-time-software-tcb
   - opentitan
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"

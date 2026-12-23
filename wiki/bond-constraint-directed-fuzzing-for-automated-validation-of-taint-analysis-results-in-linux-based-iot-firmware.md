@@ -8,7 +8,7 @@ url: "https://www.usenix.org/conference/usenixsecurity26/presentation/peng-jiaqi
 status: unknown
 last_checked: 2026-12-19
 created: 2026-12-19
-updated: 2026-12-22
+updated: 2026-12-23
 depth: stub
 source_list: awesome-embedded-security
 source_commit: 737a3af
@@ -17,9 +17,9 @@ related:
   - pangolin-fuzzing-multilingual-iot-firmware-with-llm-driven-code-analysis
   - jcalgtest
   - pedal-to-the-bare-metal-rehosting-and-fuzzing-the-tesla-wall-connector-to-start-a-worm
-  - khost
+  - trust-nothing-rtos-security-without-run-time-software-tcb
   - operation-mango
-  - firmenstein
+  - emtaint
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-12-19

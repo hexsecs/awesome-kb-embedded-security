@@ -8,7 +8,7 @@ url: "https://github.com/NozomiNetworks/firmware-archaeology-toolset"
 status: unknown
 last_checked: 2026-11-21
 created: 2026-11-21
-updated: 2026-12-19
+updated: 2026-12-23
 depth: stub
 source_list: awesome-embedded-security
 source_commit: a01b0d1
@@ -19,7 +19,7 @@ related:
   - two-nics-zero-trust-pulling-apart-a-pac
   - treasure-map
   - esp32-bit-pirate
-  - bring-your-own-root-of-trust
+  - vulhunt
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-11-21
