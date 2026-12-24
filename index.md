@@ -6,7 +6,7 @@ Generated from page frontmatter by tools/ingest.py; do not edit by hand.
 ## Categories
 
 - [Binary Parsing and Analysis Tools](wiki/index-binary-parsing-and-analysis-tools.md) — 22 entries
-- [Disassemblers/Decompilers](wiki/index-disassemblers-decompilers.md) — 21 entries
+- [Disassemblers/Decompilers](wiki/index-disassemblers-decompilers.md) — 22 entries
 - [Debugging Tools](wiki/index-debugging-tools.md) — 9 entries
 - [USB Emulation and Fuzzing](wiki/index-usb-emulation-and-fuzzing.md) — 4 entries
 - [Secure Boot and Firmware Trust](wiki/index-secure-boot-and-firmware-trust.md) — 11 entries
@@ -29,7 +29,7 @@ Generated from page frontmatter by tools/ingest.py; do not edit by hand.
 - [Hardware Debug Interfaces](wiki/index-hardware-debug-interfaces.md) — 6 entries
 - [USB Protocol Analysis](wiki/index-usb-protocol-analysis.md) — 5 entries
 - [Chip-Off and Memory Forensics](wiki/index-chip-off-and-memory-forensics.md) — 5 entries
-- [Side-Channel Analysis](wiki/index-side-channel-analysis.md) — 12 entries
+- [Side-Channel Analysis](wiki/index-side-channel-analysis.md) — 13 entries
 - [Fault Injection](wiki/index-fault-injection.md) — 6 entries
 - [Logic Analyzers](wiki/index-logic-analyzers.md) — 4 entries
 - [NFC and RFID](wiki/index-nfc-and-rfid.md) — 11 entries
@@ -37,7 +37,7 @@ Generated from page frontmatter by tools/ingest.py; do not edit by hand.
 - [Software Defined Radios](wiki/index-software-defined-radios.md) — 8 entries
 - [Software Defined Radio Software](wiki/index-software-defined-radio-software.md) — 11 entries
 - [Wi-Fi Tools](wiki/index-wi-fi-tools.md) — 7 entries
-- [Further Learning and Training](wiki/index-further-learning-and-training.md) — 10 entries
+- [Further Learning and Training](wiki/index-further-learning-and-training.md) — 11 entries
 - [Conference Talks](wiki/index-conference-talks.md) — 26 entries
 - [Security Assessment and Design Guidance](wiki/index-security-assessment-and-design-guidance.md) — 5 entries
 - [Standards and Regulation](wiki/index-standards-and-regulation.md) — 13 entries

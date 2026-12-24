@@ -8,7 +8,7 @@ url: "https://github.com/RiS3-Lab/DICE-DMA-Emulation"
 status: unknown
 last_checked: 2026-11-01
 created: 2026-11-01
-updated: 2026-12-19
+updated: 2026-12-24
 depth: stub
 source_list: awesome-embedded-security
 source_commit: ca576ac
@@ -19,7 +19,7 @@ related:
   - pangolin-fuzzing-multilingual-iot-firmware-with-llm-driven-code-analysis
   - caliptra
   - tillitis-tkey
-  - halucinator
+  - common-criteria
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-11-01

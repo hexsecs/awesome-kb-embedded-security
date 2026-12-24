@@ -8,7 +8,7 @@ url: "https://github.com/OSUSecLab/FirmXRay"
 status: unknown
 last_checked: 2026-11-01
 created: 2026-11-01
-updated: 2026-12-22
+updated: 2026-12-24
 depth: stub
 source_list: awesome-embedded-security
 source_commit: ca576ac
@@ -16,10 +16,10 @@ list_summary: "Ghidra-based static analysis that finds Bluetooth link-layer vuln
 related:
   - sweyntooth
   - nrf-sniffer-for-bluetooth-le
-  - operation-mango
   - firmlens
+  - operation-mango
   - braktooth
-  - rollover
+  - argxtract
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-11-01

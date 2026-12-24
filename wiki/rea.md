@@ -8,7 +8,7 @@ url: "https://github.com/morluto/rea"
 status: unknown
 last_checked: 2026-11-01
 created: 2026-11-01
-updated: 2026-12-03
+updated: 2026-12-24
 depth: stub
 source_list: awesome-embedded-security
 source_commit: ca576ac
@@ -16,17 +16,10 @@ list_summary: "Local CLI and MCP frontend for agent-assisted native executable a
 related:
   - ida-pro
   - usb-rea
+  - hereticus
   - ghidra
   - scout
   - ghostesp
-  - rf-swift
-related:
-  - ida-pro
-  - usb-rea
-  - ghidra
-  - scout
-  - ghostesp
-  - rf-swift
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-11-01

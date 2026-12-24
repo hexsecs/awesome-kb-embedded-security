@@ -8,7 +8,7 @@ url: "https://github.com/IntelLabs/kAFL"
 status: unknown
 last_checked: 2026-12-13
 created: 2026-12-13
-updated: 2026-12-13
+updated: 2026-12-24
 depth: stub
 source_list: awesome-embedded-security
 source_commit: 026bffa
@@ -19,7 +19,7 @@ related:
   - tsffs
   - afl-2
   - afl
-  - intel-sgx-sdk
+  - icicle
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-12-13

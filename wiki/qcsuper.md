@@ -8,7 +8,7 @@ url: "https://github.com/P1sec/QCSuper"
 status: unknown
 last_checked: 2026-11-01
 created: 2026-11-01
-updated: 2026-11-19
+updated: 2026-12-24
 depth: stub
 source_list: awesome-embedded-security
 source_commit: ca576ac
@@ -18,12 +18,7 @@ related:
   - vfuzz
   - u-fuzz
   - usb-rea
-  - wireshark-mqtt
-related:
-  - diagng
-  - vfuzz
-  - u-fuzz
-  - usb-rea
+  - esp32-s3-hdmi-tempest
   - wireshark-mqtt
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"

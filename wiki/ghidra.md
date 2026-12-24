@@ -8,7 +8,7 @@ url: "https://ghidra-sre.org/"
 status: unknown
 last_checked: 2026-11-01
 created: 2026-11-01
-updated: 2026-12-12
+updated: 2026-12-24
 depth: stub
 source_list: awesome-embedded-security
 source_commit: ca576ac
@@ -16,9 +16,9 @@ list_summary: "A software reverse engineering (SRE) suite of tools developed by 
 related:
   - reverse-engineering-a-ledger-nano-x-hardware-implant
   - ghidriff
+  - hereticus
   - rea
   - behemoth-hunting-uefi-firmware-vulnerabilities-fast
-  - firmxray
   - samsung-trustzone-research-toolkit
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"

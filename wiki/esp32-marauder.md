@@ -8,7 +8,7 @@ url: "https://github.com/justcallmekoko/ESP32Marauder"
 status: unknown
 last_checked: 2026-11-01
 created: 2026-11-01
-updated: 2026-12-16
+updated: 2026-12-24
 depth: stub
 source_list: awesome-embedded-security
 source_commit: ca576ac
@@ -19,7 +19,7 @@ related:
   - promptzero
   - esp32-bit-pirate
   - esp32-div
-  - bruce
+  - esp32-s3-hdmi-tempest
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-11-01

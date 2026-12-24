@@ -8,7 +8,7 @@ url: "https://libcoap.net/"
 status: unknown
 last_checked: 2026-11-01
 created: 2026-11-01
-updated: 2026-12-22
+updated: 2026-12-24
 depth: stub
 source_list: awesome-embedded-security
 source_commit: ca576ac
@@ -18,7 +18,7 @@ related:
   - cotopaxi
   - wolfssl
   - pqmesh
-  - tls-for-mqtt
+  - hardware-hacking-starter-pack
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-11-01

@@ -8,7 +8,7 @@ url: "https://github.com/JoeyZzZzZz/treasure-map"
 status: unknown
 last_checked: 2026-12-05
 created: 2026-12-05
-updated: 2026-12-22
+updated: 2026-12-24
 depth: stub
 source_list: awesome-embedded-security
 source_commit: 0d69497
@@ -18,8 +18,8 @@ related:
   - operation-mango
   - patcherex2
   - firmware-archaeology-toolset
-  - karonte
   - anti-crime-ecosystem-research
+  - karonte
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-12-05

@@ -8,7 +8,7 @@ url: "https://github.com/jainprateek0603/Rollover"
 status: unknown
 last_checked: 2026-12-22
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-24
 depth: stub
 source_list: awesome-embedded-security
 source_commit: 6f54ff4
@@ -18,7 +18,7 @@ related:
   - pqscan
   - rbasefind
   - moria
-  - firmxray
+  - cwe-checker
   - operation-mango
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"

@@ -8,7 +8,7 @@ url: "https://github.com/KaraZajac/KAT"
 status: unknown
 last_checked: 2026-12-20
 created: 2026-12-20
-updated: 2026-12-20
+updated: 2026-12-24
 depth: stub
 source_list: awesome-embedded-security
 source_commit: 3179ce4
@@ -16,9 +16,9 @@ list_summary: "Terminal keyfob analysis toolkit in Rust that captures, decodes, 
 related:
   - firmware-analysis-toolkit
   - opensk
+  - hereticus
   - probe-rs
   - tpm2-algtest
-  - wifisting
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-12-20

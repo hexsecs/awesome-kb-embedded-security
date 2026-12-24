@@ -8,7 +8,7 @@ url: "https://github.com/google/wasefire"
 status: unknown
 last_checked: 2026-12-19
 created: 2026-12-19
-updated: 2026-12-19
+updated: 2026-12-24
 depth: stub
 source_list: awesome-embedded-security
 source_commit: 72ac782
@@ -19,7 +19,6 @@ related:
   - meta-imx-secure
   - meta-raspberrypi-secure
   - tock-os
-  - bindiff
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-12-19
