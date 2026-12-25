@@ -8,7 +8,7 @@ url: "https://docs.zephyrproject.org/latest/security/index.html"
 status: unknown
 last_checked: 2026-11-01
 created: 2026-11-01
-updated: 2026-12-23
+updated: 2026-12-25
 depth: stub
 source_list: awesome-embedded-security
 source_commit: ca576ac
@@ -17,8 +17,8 @@ related:
   - trust-nothing-rtos-security-without-run-time-software-tcb
   - u-boot-verified-boot
   - freertos-security
+  - 0xffffe
   - firmware-security-testing
-  - auditor
   - sel4
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"

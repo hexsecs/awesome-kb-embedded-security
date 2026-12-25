@@ -8,7 +8,7 @@ url: "https://github.com/runZeroInc/oobscan"
 status: unknown
 last_checked: 2026-11-13
 created: 2026-11-13
-updated: 2026-12-21
+updated: 2026-12-25
 depth: stub
 source_list: awesome-embedded-security
 source_commit: f9c95bf
@@ -17,9 +17,9 @@ related:
   - onepct
   - pedal-to-the-bare-metal-rehosting-and-fuzzing-the-tesla-wall-connector-to-start-a-worm
   - sdrplay-rsp
+  - glucose-in-the-air-breaking-cgms-over-bluetooth
   - when-flash-reveals-its-secrets-advanced-glitching-leveraging-hidden-cpu-emmc-behavior
   - iotaudit
-  - bjorn
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-11-13

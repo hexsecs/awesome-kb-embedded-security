@@ -8,7 +8,7 @@ url: "https://github.com/nfc-tools/mfcuk"
 status: unknown
 last_checked: 2026-11-01
 created: 2026-11-01
-updated: 2026-12-12
+updated: 2026-12-25
 depth: stub
 source_list: awesome-embedded-security
 source_commit: ca576ac
@@ -16,9 +16,9 @@ list_summary: "Implementation of the Dark Side attack, recovering a first MIFARE
 related:
   - mfoc
   - mfoc-hardnested
+  - rfsnitch
   - mifareclassictool
   - libnfc
-  - breakmeifyoucan-exploiting-keyspace-reduction-and-relay-attacks-in-3des-and-aes-protected-nfc-technologies
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-11-01

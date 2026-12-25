@@ -8,7 +8,7 @@ url: "https://github.com/e-m-b-a/emba"
 status: unknown
 last_checked: 2026-11-01
 created: 2026-11-01
-updated: 2026-11-16
+updated: 2026-12-25
 depth: stub
 source_list: awesome-embedded-security
 source_commit: ca576ac
@@ -16,6 +16,7 @@ list_summary: "Efficient malware analysis framework for embedded firmware with s
 related:
   - embark
   - checksec
+  - firmwaredroid
   - binary-ninja
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"

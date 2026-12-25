@@ -8,7 +8,7 @@ url: "https://github.com/simple-crypto/SCALib"
 status: unknown
 last_checked: 2026-12-12
 created: 2026-12-12
-updated: 2026-12-17
+updated: 2026-12-25
 depth: stub
 source_list: awesome-embedded-security
 source_commit: d5b34ab
@@ -18,7 +18,7 @@ related:
   - jlsca
   - prolead
   - rainbow
-  - scaaml
+  - rfsnitch
   - nist-sp-800-193
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"

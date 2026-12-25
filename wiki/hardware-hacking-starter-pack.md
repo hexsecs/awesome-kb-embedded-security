@@ -8,7 +8,7 @@ url: "https://github.com/seedon198/Hardware-Hacking-Starter-Pack"
 status: unknown
 last_checked: 2026-12-24
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-25
 depth: stub
 source_list: awesome-embedded-security
 source_commit: ac5ea51
@@ -18,7 +18,7 @@ related:
   - hacking-hearts-by-reverse-engineering-pacemaker-firmware
   - reverse-engineering-a-ledger-nano-x-hardware-implant
   - glasgow-interface-explorer
-  - scaaml
+  - 0xffffe
   - grandideastudio-com
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"

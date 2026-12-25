@@ -8,17 +8,17 @@ url: "https://github.com/Srikanth-Rudrarapu/firm-lens"
 status: unknown
 last_checked: 2026-11-03
 created: 2026-11-03
-updated: 2026-12-09
+updated: 2026-12-25
 depth: stub
 source_list: awesome-embedded-security
 source_commit: 11620f7
 list_summary: "Research-grade analysis framework for bare-metal ESP32 firmware combining static inspection of partition tables and bootloader metadata with hardware-in-the-loop testing."
 related:
   - firmxray
+  - 0xffffe
   - embedded-hacking
   - emu
   - pedal-to-the-bare-metal-rehosting-and-fuzzing-the-tesla-wall-connector-to-start-a-worm
-  - frida
   - opentitan
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"

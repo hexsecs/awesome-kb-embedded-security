@@ -8,18 +8,18 @@ url: "https://frida.re/"
 status: unknown
 last_checked: 2026-11-01
 created: 2026-11-01
-updated: 2026-12-19
+updated: 2026-12-25
 depth: stub
 source_list: awesome-embedded-security
 source_commit: ca576ac
 list_summary: "Dynamic instrumentation toolkit for injecting JavaScript or native code into running processes on embedded Linux, Android, iOS, and bare-metal targets."
 related:
+  - 0xffffe
   - wolfsentry
   - assembly-repl
   - probe-rs
-  - embedded-hacking
-  - emu
-  - firmlens
+  - firmware-analysis-toolkit
+  - cellguard
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-11-01

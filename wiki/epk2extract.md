@@ -8,12 +8,13 @@ url: "https://github.com/openlgtv/epk2extract"
 status: unknown
 last_checked: 2026-12-18
 created: 2026-12-18
-updated: 2026-12-20
+updated: 2026-12-25
 depth: stub
 source_list: awesome-embedded-security
 source_commit: e5f76c6
 list_summary: "Firmware extraction tool for LG, Hisense, Sharp, Philips/TPV, Thomson, and similar smart TVs and embedded devices."
 related:
+  - firmwaredroid
   - unblob
   - iotaudit
   - dvid

@@ -8,17 +8,17 @@ url: "https://www.youtube.com/watch?v=VBF5ID-3Ve4"
 status: unknown
 last_checked: 2026-12-21
 created: 2026-12-21
-updated: 2026-12-21
+updated: 2026-12-25
 depth: stub
 source_list: awesome-embedded-security
 source_commit: 4509635
 list_summary: "Black Hat Asia 2026 talk by Jie Fu and Shaohua Zhang: correlating CPU electromagnetic leakage with eMMC bus timing localizes the secure-boot signature check on serial-free SoCs, compressing the fault-injection window from seconds to milliseconds for a repeatable bypass."
 related:
+  - glucose-in-the-air-breaking-cgms-over-bluetooth
   - pedal-to-the-bare-metal-rehosting-and-fuzzing-the-tesla-wall-connector-to-start-a-worm
   - your-mediatek-wifi-chip-s-secrets-bypassing-firmware-encryption
   - onepct
   - ota-firmware-updates-for-embedded-devices
-  - the-flash-chip-doesn-t-lie-firmware-supply-chain-attacks-and-a-ctf-you-can-take-home
   - screaming-channels
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"

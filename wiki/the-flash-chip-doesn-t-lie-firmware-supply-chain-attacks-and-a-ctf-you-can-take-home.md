@@ -8,7 +8,7 @@ url: "https://youtu.be/NTzKB5Gvrh0"
 status: unknown
 last_checked: 2026-12-07
 created: 2026-12-07
-updated: 2026-12-21
+updated: 2026-12-25
 depth: stub
 source_list: awesome-embedded-security
 source_commit: 3d8f60b
@@ -19,7 +19,7 @@ related:
   - in-toto
   - snander
   - hacking-hearts-by-reverse-engineering-pacemaker-firmware
-  - when-flash-reveals-its-secrets-advanced-glitching-leveraging-hidden-cpu-emmc-behavior
+  - pwning-electric-motorcycles
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-12-07

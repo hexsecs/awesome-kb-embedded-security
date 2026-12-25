@@ -8,7 +8,7 @@ url: "https://github.com/onekey-sec/unblob"
 status: unknown
 last_checked: 2026-11-01
 created: 2026-11-01
-updated: 2026-12-18
+updated: 2026-12-25
 depth: stub
 source_list: awesome-embedded-security
 source_commit: ca576ac
@@ -18,8 +18,8 @@ related:
   - binwalk
   - ubi-reader
   - lief
-  - epk2extract
   - lascar
+  - epk2extract
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-11-01

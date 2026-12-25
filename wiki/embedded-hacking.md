@@ -8,7 +8,7 @@ url: "https://github.com/mytechnotalent/Embedded-Hacking"
 status: unknown
 last_checked: 2026-11-01
 created: 2026-11-01
-updated: 2026-12-24
+updated: 2026-12-25
 depth: stub
 source_list: awesome-embedded-security
 source_commit: ca576ac
@@ -17,9 +17,9 @@ related:
   - hardware-hacking-starter-pack
   - hacking-hearts-by-reverse-engineering-pacemaker-firmware
   - reverse-engineering-a-ledger-nano-x-hardware-implant
+  - 0xffffe
   - grandideastudio-com
-  - emu
-  - firmlens
+  - pico-hsm
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-11-01

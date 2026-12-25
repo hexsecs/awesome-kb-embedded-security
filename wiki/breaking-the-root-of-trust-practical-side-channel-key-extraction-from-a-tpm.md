@@ -8,7 +8,7 @@ url: "https://youtu.be/hk-Yyuh4cM8"
 status: unknown
 last_checked: 2026-11-14
 created: 2026-11-14
-updated: 2026-12-21
+updated: 2026-12-25
 depth: stub
 source_list: awesome-embedded-security
 source_commit: a71bc48
@@ -18,8 +18,8 @@ related:
   - security-analysis-of-bluetooth-channel-sounding-protocol-and-implementations
   - breaking-hdcp-2-x-part-1-keys-in-the-firmware
   - breakmeifyoucan-exploiting-keyspace-reduction-and-relay-attacks-in-3des-and-aes-protected-nfc-technologies
+  - rfsnitch
   - opentitan
-  - confusing-cnns-on-npus-with-llms-using-fi-or-how-much-ai-can-we-fit
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-11-14

@@ -8,7 +8,7 @@ url: "https://www.freertos.org/Security/01-Security-overview"
 status: unknown
 last_checked: 2026-11-01
 created: 2026-11-01
-updated: 2026-12-16
+updated: 2026-12-25
 depth: stub
 source_list: awesome-embedded-security
 source_commit: ca576ac
@@ -17,8 +17,8 @@ related:
   - tls-for-mqtt
   - psa-certified
   - zephyr-project-security
+  - 0xffffe
   - pedal-to-the-bare-metal-rehosting-and-fuzzing-the-tesla-wall-connector-to-start-a-worm
-  - tpm2-pkcs11
   - wolfmqtt
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
