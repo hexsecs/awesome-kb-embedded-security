@@ -8,7 +8,7 @@ url: "https://youtu.be/HpLNbTx07ZM"
 status: unknown
 last_checked: 2026-12-06
 created: 2026-12-06
-updated: 2026-12-13
+updated: 2026-12-26
 depth: stub
 source_list: awesome-embedded-security
 source_commit: 5cc1dc6
@@ -19,7 +19,6 @@ related:
   - faulty-cat
   - laser-fault-injection-on-the-tropic01-open-source-secure-element
   - chipshouter
-  - picoglitcher
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-12-06

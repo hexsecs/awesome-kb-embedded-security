@@ -8,15 +8,15 @@ url: "https://github.com/IntelLabs/kAFL"
 status: unknown
 last_checked: 2026-12-13
 created: 2026-12-13
-updated: 2026-12-24
+updated: 2026-12-26
 depth: stub
 source_list: awesome-embedded-security
 source_commit: 026bffa
 list_summary: "Hardware-assisted feedback fuzzer from Intel Labs for x86 firmware, kernels, and drivers running as QEMU/KVM guests, using Intel Processor Trace coverage and Nyx snapshotting."
 related:
   - honggfuzz
-  - multifuzz
   - tsffs
+  - multifuzz
   - afl-2
   - afl
   - icicle

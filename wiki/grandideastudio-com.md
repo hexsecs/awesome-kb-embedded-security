@@ -8,15 +8,15 @@ url: "https://grandideastudio.com/training/"
 status: unknown
 last_checked: 2026-11-01
 created: 2026-11-01
-updated: 2026-12-24
+updated: 2026-12-26
 depth: stub
 source_list: awesome-embedded-security
 source_commit: ca576ac
 list_summary: "Paid hardware hacking training with Joe Grand (aka Kingpin)."
 related:
   - securinghardware-com
-  - embedded-hacking
   - reverse-engineering-a-ledger-nano-x-hardware-implant
+  - embedded-hacking
   - root-node
   - hardware-hacking-starter-pack
 sources:

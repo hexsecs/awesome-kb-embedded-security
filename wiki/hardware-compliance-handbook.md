@@ -8,13 +8,14 @@ url: "https://github.com/Platanor/hardware-compliance-handbook"
 status: unknown
 last_checked: 2026-11-30
 created: 2026-11-30
-updated: 2026-12-21
+updated: 2026-12-26
 depth: stub
 source_list: awesome-embedded-security
 source_commit: 64401c7
 list_summary: "Fact-checked guides to the EU regulations governing hardware and IoT cybersecurity — the Cyber Resilience Act, Radio Equipment Directive, NIS2, and Cybersecurity Act — alongside the full primary texts."
 related:
   - eu-cyber-resilience-act
+  - eu-cyber-resilience-act-guidance
   - nist-ir-8259a
   - nist-ir-8259-rev-1
   - firmware-analysis-and-comparison-tool-fact

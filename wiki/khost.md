@@ -8,7 +8,7 @@ url: "https://github.com/seclab-fudan/Khost"
 status: unknown
 last_checked: 2026-12-19
 created: 2026-12-19
-updated: 2026-12-23
+updated: 2026-12-26
 depth: stub
 source_list: awesome-embedded-security
 source_commit: 72ac782
@@ -18,7 +18,7 @@ related:
   - greenhouse
   - emu
   - firmenstein
-  - pedal-to-the-bare-metal-rehosting-and-fuzzing-the-tesla-wall-connector-to-start-a-worm
+  - boardrunner
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-12-19

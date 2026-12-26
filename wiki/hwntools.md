@@ -8,7 +8,7 @@ url: "https://github.com/reflex-hs/hwntools"
 status: unknown
 last_checked: 2026-12-14
 created: 2026-12-14
-updated: 2026-12-14
+updated: 2026-12-26
 depth: stub
 source_list: awesome-embedded-security
 source_commit: 4491fb9
@@ -19,7 +19,7 @@ related:
   - glasgow-interface-explorer
   - hardwareallthethings
   - dvid
-  - flashrom
+  - chipsec
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-12-14

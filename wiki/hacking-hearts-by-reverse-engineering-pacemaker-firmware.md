@@ -8,7 +8,7 @@ url: "https://media.defcon.org/DEF%20CON%2034/DEF%20CON%2034%20villages%20and%20
 status: unknown
 last_checked: 2026-11-12
 created: 2026-11-12
-updated: 2026-12-25
+updated: 2026-12-26
 depth: stub
 source_list: awesome-embedded-security
 source_commit: 41a4183
@@ -19,7 +19,7 @@ related:
   - two-nics-zero-trust-pulling-apart-a-pac
   - embedded-hacking
   - hardware-in-the-loop-reverse-engineering-a-vr-headset-link
-  - hardware-hacking-starter-pack
+  - bring-your-own-root-of-trust
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-11-12

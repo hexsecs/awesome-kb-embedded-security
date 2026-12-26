@@ -8,7 +8,7 @@ url: "https://www.youtube.com/watch?v=VBF5ID-3Ve4"
 status: unknown
 last_checked: 2026-12-21
 created: 2026-12-21
-updated: 2026-12-25
+updated: 2026-12-26
 depth: stub
 source_list: awesome-embedded-security
 source_commit: 4509635
@@ -19,7 +19,7 @@ related:
   - your-mediatek-wifi-chip-s-secrets-bypassing-firmware-encryption
   - onepct
   - ota-firmware-updates-for-embedded-devices
-  - screaming-channels
+  - hello-again-exploiting-replay-protected-monotonic-counters-to-brute-force-windows-hello-pins
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-12-21

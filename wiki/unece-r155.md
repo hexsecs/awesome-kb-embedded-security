@@ -8,7 +8,7 @@ url: "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A42021X0387"
 status: unknown
 last_checked: 2026-11-01
 created: 2026-11-01
-updated: 2026-12-21
+updated: 2026-12-26
 depth: stub
 source_list: awesome-embedded-security
 source_commit: ca576ac
@@ -16,9 +16,9 @@ list_summary: "UN vehicle regulation requiring a certified cybersecurity managem
 related:
   - unece-r156
   - eu-cyber-resilience-act
+  - eu-cyber-resilience-act-guidance
   - common-criteria
   - hardware-compliance-handbook
-  - nist-ir-8259-rev-1
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-11-01

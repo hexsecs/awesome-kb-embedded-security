@@ -8,7 +8,7 @@ url: "https://youtu.be/CCvtrR-xPbk"
 status: unknown
 last_checked: 2026-12-19
 created: 2026-12-19
-updated: 2026-12-23
+updated: 2026-12-26
 depth: stub
 source_list: awesome-embedded-security
 source_commit: 72ac782
@@ -19,7 +19,7 @@ related:
   - hacking-hearts-by-reverse-engineering-pacemaker-firmware
   - there-s-a-bug-in-my-boot-finding-vulnerabilities-in-u-boot
   - trust-nothing-rtos-security-without-run-time-software-tcb
-  - opentitan
+  - hello-again-exploiting-replay-protected-monotonic-counters-to-brute-force-windows-hello-pins
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-12-19

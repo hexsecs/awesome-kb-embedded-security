@@ -8,16 +8,16 @@ url: "https://github.com/sefcom/operation-mango-public"
 status: unknown
 last_checked: 2026-11-01
 created: 2026-11-01
-updated: 2026-12-22
+updated: 2026-12-26
 depth: stub
 source_list: awesome-embedded-security
 source_commit: ca576ac
 list_summary: "Taint-style static analysis that finds vulnerabilities in binary firmware services by reasoning backward from dangerous sinks, using a technique it calls assumed execution. USENIX Security 2024."
 related:
+  - firmcred-detecting-authentication-bypass-vulnerabilities-in-firmware-from-credential-initialization-perspective
   - firmxray
   - emtaint
   - treasure-map
-  - rollover
   - bond-constraint-directed-fuzzing-for-automated-validation-of-taint-analysis-results-in-linux-based-iot-firmware
   - karonte
 sources:

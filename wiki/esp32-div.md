@@ -8,7 +8,7 @@ url: "https://github.com/cifertech/ESP32-DIV"
 status: unknown
 last_checked: 2026-12-16
 created: 2026-12-16
-updated: 2026-12-25
+updated: 2026-12-26
 depth: stub
 source_list: awesome-embedded-security
 source_commit: e6ab606
@@ -16,8 +16,8 @@ list_summary: "Open-source ESP32-S3 handheld wireless toolkit covering Wi-Fi, BL
 related:
   - promptzero
   - rfcat
-  - cotopaxi
   - yard-stick-one
+  - cotopaxi
   - bluetoolkit
   - proxmark3
 sources:

@@ -8,7 +8,7 @@ url: "https://github.com/polhenarejos/pico-hsm"
 status: unknown
 last_checked: 2026-12-12
 created: 2026-12-12
-updated: 2026-12-18
+updated: 2026-12-26
 depth: stub
 source_list: awesome-embedded-security
 source_commit: d5b34ab
@@ -16,8 +16,8 @@ list_summary: "Open-source firmware turning a Raspberry Pi Pico or ESP32-S3 into
 related:
   - meta-raspberrypi-secure
   - tpm2-algtest
-  - embedded-hacking
   - tpm2-pkcs11
+  - embedded-hacking
   - meta-imx-secure
   - rpi-sb-provisioner
 sources:

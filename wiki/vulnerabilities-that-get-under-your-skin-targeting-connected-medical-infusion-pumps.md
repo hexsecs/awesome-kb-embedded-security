@@ -8,7 +8,7 @@ url: "https://hardwear.io/talks/vulnerabilities-that-get-under-your-skin-targeti
 status: unknown
 last_checked: 2026-12-20
 created: 2026-12-20
-updated: 2026-12-20
+updated: 2026-12-26
 depth: stub
 source_list: awesome-embedded-security
 source_commit: 3179ce4
@@ -19,7 +19,7 @@ related:
   - laser-fault-injection-on-the-tropic01-open-source-secure-element
   - make-it-blink-over-the-air-exploitation-of-the-philips-hue-bridge
   - hacking-5g-from-radio-security-to-the-apis
-  - iotgoat
+  - firmcred-detecting-authentication-bypass-vulnerabilities-in-firmware-from-credential-initialization-perspective
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-12-20

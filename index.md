@@ -23,8 +23,8 @@ Generated from page frontmatter by tools/ingest.py; do not edit by hand.
 - [Zigbee / Z-Wave Security](wiki/index-zigbee-z-wave-security.md) — 3 entries
 - [Baseband Security](wiki/index-baseband-security.md) — 8 entries
 - [Firmware Malware Analysis](wiki/index-firmware-malware-analysis.md) — 5 entries
-- [Emulation Tools](wiki/index-emulation-tools.md) — 13 entries
-- [MCU Firmware Fuzzing](wiki/index-mcu-firmware-fuzzing.md) — 7 entries
+- [Emulation Tools](wiki/index-emulation-tools.md) — 14 entries
+- [MCU Firmware Fuzzing](wiki/index-mcu-firmware-fuzzing.md) — 8 entries
 - [Hardware Reverse Engineering Multitools](wiki/index-hardware-reverse-engineering-multitools.md) — 7 entries
 - [Hardware Debug Interfaces](wiki/index-hardware-debug-interfaces.md) — 6 entries
 - [USB Protocol Analysis](wiki/index-usb-protocol-analysis.md) — 5 entries
@@ -38,6 +38,6 @@ Generated from page frontmatter by tools/ingest.py; do not edit by hand.
 - [Software Defined Radio Software](wiki/index-software-defined-radio-software.md) — 11 entries
 - [Wi-Fi Tools](wiki/index-wi-fi-tools.md) — 7 entries
 - [Further Learning and Training](wiki/index-further-learning-and-training.md) — 12 entries
-- [Conference Talks](wiki/index-conference-talks.md) — 27 entries
+- [Conference Talks](wiki/index-conference-talks.md) — 29 entries
 - [Security Assessment and Design Guidance](wiki/index-security-assessment-and-design-guidance.md) — 5 entries
-- [Standards and Regulation](wiki/index-standards-and-regulation.md) — 13 entries
+- [Standards and Regulation](wiki/index-standards-and-regulation.md) — 14 entries
