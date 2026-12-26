@@ -18,6 +18,7 @@ related:
   - picoemp
   - faulty-cat
   - laser-fault-injection-on-the-tropic01-open-source-secure-element
+  - fatcat-fault-injection-attacks-targeting-chip-level-alignment
   - chipshouter
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"

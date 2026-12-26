@@ -16,9 +16,9 @@ list_summary: "Fact-checked guides to the EU regulations governing hardware and 
 related:
   - eu-cyber-resilience-act
   - eu-cyber-resilience-act-guidance
+  - en-40000-1-1-and-en-40000-1-2
   - nist-ir-8259a
   - nist-ir-8259-rev-1
-  - firmware-analysis-and-comparison-tool-fact
   - unece-r155
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"

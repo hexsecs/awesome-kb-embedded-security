@@ -8,7 +8,7 @@ url: "https://fkie-cad.github.io/FACT_core/"
 status: unknown
 last_checked: 2026-11-01
 created: 2026-11-01
-updated: 2026-12-25
+updated: 2026-12-26
 depth: stub
 source_list: awesome-embedded-security
 source_commit: ca576ac
@@ -19,7 +19,6 @@ related:
   - bond-constraint-directed-fuzzing-for-automated-validation-of-taint-analysis-results-in-linux-based-iot-firmware
   - pangolin-fuzzing-multilingual-iot-firmware-with-llm-driven-code-analysis
   - firmae
-  - hardware-compliance-handbook
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-11-01

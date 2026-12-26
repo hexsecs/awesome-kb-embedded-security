@@ -15,9 +15,9 @@ source_commit: 3179ce4
 list_summary: "Hardwear.io Netherlands 2026 talk on compromising core components of a top-selling connected infusion pump system through previously unknown vulnerabilities, combining firmware reverse engineering, protocol analysis, and extensive emulation of unavailable components, validated in a controlled clinical environment; the manufacturer is anonymized."
 related:
   - behemoth-hunting-uefi-firmware-vulnerabilities-fast
-  - braktooth
   - laser-fault-injection-on-the-tropic01-open-source-secure-element
   - make-it-blink-over-the-air-exploitation-of-the-philips-hue-bridge
+  - braktooth
   - hacking-5g-from-radio-security-to-the-apis
   - firmcred-detecting-authentication-bypass-vulnerabilities-in-firmware-from-credential-initialization-perspective
 sources:

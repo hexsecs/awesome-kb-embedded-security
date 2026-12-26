@@ -15,11 +15,11 @@ source_commit: 47de4da
 list_summary: "European Commission guidance C/2026/6013 on applying Regulation (EU) 2024/2847, with 67 worked examples covering scope, free and open-source software, substantial modification, support periods, and Article 14 vulnerability reporting."
 related:
   - eu-cyber-resilience-act
+  - en-40000-1-1-and-en-40000-1-2
   - hardware-compliance-handbook
   - amd-ftpm-security-guidance
   - unece-r156
   - gsma-iot-security-guidelines
-  - unece-r155
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-12-26

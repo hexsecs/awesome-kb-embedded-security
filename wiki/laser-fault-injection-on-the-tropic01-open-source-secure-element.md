@@ -8,18 +8,18 @@ url: "https://hardwear.io/talks/laser-fault-injection-on-the-tropic01-open-sourc
 status: unknown
 last_checked: 2026-12-13
 created: 2026-12-13
-updated: 2026-12-20
+updated: 2026-12-26
 depth: stub
 source_list: awesome-embedded-security
 source_commit: 026bffa
 list_summary: "Hardwear.io Netherlands 2026 talk by Charles Christen of Ledger Donjon: precision laser fault injection against Tropic Square's open-source TROPIC01 secure element, loading and running arbitrary firmware even in its fully hardened configuration."
 related:
   - tropic01
+  - fatcat-fault-injection-attacks-targeting-chip-level-alignment
   - confusing-cnns-on-npus-with-llms-using-fi-or-how-much-ai-can-we-fit
   - rainbow
   - supercharging-the-picoemp-with-surplus-high-voltage-supplies
   - behemoth-hunting-uefi-firmware-vulnerabilities-fast
-  - make-it-blink-over-the-air-exploitation-of-the-philips-hue-bridge
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-12-13

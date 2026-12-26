@@ -8,7 +8,7 @@ url: "https://github.com/newaetech/ChipSHOUTER"
 status: unknown
 last_checked: 2026-11-01
 created: 2026-11-01
-updated: 2026-12-25
+updated: 2026-12-26
 depth: stub
 source_list: awesome-embedded-security
 source_commit: ca576ac
@@ -16,9 +16,9 @@ list_summary: "Benchtop electromagnetic fault injection platform from NewAE with
 related:
   - picoemp
   - faulty-cat
-  - supercharging-the-picoemp-with-surplus-high-voltage-supplies
   - picoglitcher
-  - chipwhisperer
+  - fatcat-fault-injection-attacks-targeting-chip-level-alignment
+  - supercharging-the-picoemp-with-surplus-high-voltage-supplies
   - jcalgtest
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"

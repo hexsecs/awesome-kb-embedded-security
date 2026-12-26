@@ -8,7 +8,7 @@ url: "https://github.com/P1sec/DiagNG"
 status: unknown
 last_checked: 2026-11-19
 created: 2026-11-19
-updated: 2026-11-19
+updated: 2026-12-26
 depth: stub
 source_list: awesome-embedded-security
 source_commit: 8cd11f0
@@ -19,7 +19,6 @@ related:
   - vfuzz
   - u-fuzz
   - usb-rea
-  - dsview
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-11-19

@@ -5,7 +5,7 @@ Generated from page frontmatter by tools/ingest.py; do not edit by hand.
 
 ## Categories
 
-- [Binary Parsing and Analysis Tools](wiki/index-binary-parsing-and-analysis-tools.md) — 23 entries
+- [Binary Parsing and Analysis Tools](wiki/index-binary-parsing-and-analysis-tools.md) — 24 entries
 - [Disassemblers/Decompilers](wiki/index-disassemblers-decompilers.md) — 22 entries
 - [Debugging Tools](wiki/index-debugging-tools.md) — 9 entries
 - [USB Emulation and Fuzzing](wiki/index-usb-emulation-and-fuzzing.md) — 4 entries
@@ -31,13 +31,13 @@ Generated from page frontmatter by tools/ingest.py; do not edit by hand.
 - [Chip-Off and Memory Forensics](wiki/index-chip-off-and-memory-forensics.md) — 5 entries
 - [Side-Channel Analysis](wiki/index-side-channel-analysis.md) — 14 entries
 - [Fault Injection](wiki/index-fault-injection.md) — 6 entries
-- [Logic Analyzers](wiki/index-logic-analyzers.md) — 4 entries
+- [Logic Analyzers](wiki/index-logic-analyzers.md) — 5 entries
 - [NFC and RFID](wiki/index-nfc-and-rfid.md) — 11 entries
 - [RF Tools (Non-SDR)](wiki/index-rf-tools-non-sdr.md) — 14 entries
 - [Software Defined Radios](wiki/index-software-defined-radios.md) — 8 entries
 - [Software Defined Radio Software](wiki/index-software-defined-radio-software.md) — 11 entries
 - [Wi-Fi Tools](wiki/index-wi-fi-tools.md) — 7 entries
 - [Further Learning and Training](wiki/index-further-learning-and-training.md) — 12 entries
-- [Conference Talks](wiki/index-conference-talks.md) — 29 entries
+- [Conference Talks](wiki/index-conference-talks.md) — 30 entries
 - [Security Assessment and Design Guidance](wiki/index-security-assessment-and-design-guidance.md) — 5 entries
-- [Standards and Regulation](wiki/index-standards-and-regulation.md) — 14 entries
+- [Standards and Regulation](wiki/index-standards-and-regulation.md) — 15 entries

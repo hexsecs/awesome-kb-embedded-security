@@ -8,7 +8,7 @@ url: "https://www.tockos.org/"
 status: unknown
 last_checked: 2026-11-01
 created: 2026-11-01
-updated: 2026-12-20
+updated: 2026-12-26
 depth: stub
 source_list: awesome-embedded-security
 source_commit: ca576ac
@@ -17,8 +17,8 @@ related:
   - bao
   - airspy
   - mtower
+  - fatcat-fault-injection-attacks-targeting-chip-level-alignment
   - vulnerabilities-that-get-under-your-skin-targeting-connected-medical-infusion-pumps
-  - teaclave-trustzone-sdk
   - wasefire
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"

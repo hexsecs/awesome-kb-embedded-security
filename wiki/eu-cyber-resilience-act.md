@@ -15,11 +15,11 @@ source_commit: ca576ac
 list_summary: "Regulation 2024/2847, setting security requirements and vulnerability reporting obligations for products with digital elements sold in the EU."
 related:
   - eu-cyber-resilience-act-guidance
+  - en-40000-1-1-and-en-40000-1-2
   - hardware-compliance-handbook
   - rt-thread-security
   - cyber-controller
   - common-criteria
-  - isa-iec-62443
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-11-01

@@ -19,7 +19,7 @@ related:
   - two-nics-zero-trust-pulling-apart-a-pac
   - embedded-hacking
   - hardware-in-the-loop-reverse-engineering-a-vr-headset-link
-  - bring-your-own-root-of-trust
+  - hardware-hacking-starter-pack
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-11-12

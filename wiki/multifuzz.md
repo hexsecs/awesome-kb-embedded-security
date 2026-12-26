@@ -18,8 +18,8 @@ related:
   - afl-2
   - kafl
   - honggfuzz
-  - z-fuzzer
   - fuzzware
+  - swtpm
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-12-13

@@ -8,7 +8,7 @@ url: "https://www.isa.org/standards-and-publications/isa-standards/isa-iec-62443
 status: unknown
 last_checked: 2026-11-01
 created: 2026-11-01
-updated: 2026-12-21
+updated: 2026-12-26
 depth: stub
 source_list: awesome-embedded-security
 source_commit: ca576ac
@@ -16,9 +16,9 @@ list_summary: "Industrial automation and control systems security series; part 4
 related:
   - common-criteria
   - raw-gadget
+  - en-40000-1-1-and-en-40000-1-2
   - eu-cyber-resilience-act
   - fips-140-3
-  - microcorruption
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-11-01

@@ -8,7 +8,7 @@ url: "https://github.com/grandideastudio/jtagulator"
 status: unknown
 last_checked: 2026-11-01
 created: 2026-11-01
-updated: 2026-12-14
+updated: 2026-12-26
 depth: stub
 source_list: awesome-embedded-security
 source_commit: ca576ac
@@ -16,9 +16,9 @@ list_summary: "Automates discovery of JTAG, SWD, and UART debug interfaces on un
 related:
   - bluetag
   - jtagenum
+  - openwave
   - sigrok
   - probe-rs
-  - saleae
   - hydrabus
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"

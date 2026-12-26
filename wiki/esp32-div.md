@@ -16,8 +16,8 @@ list_summary: "Open-source ESP32-S3 handheld wireless toolkit covering Wi-Fi, BL
 related:
   - promptzero
   - rfcat
-  - yard-stick-one
   - cotopaxi
+  - yard-stick-one
   - bluetoolkit
   - proxmark3
 sources:

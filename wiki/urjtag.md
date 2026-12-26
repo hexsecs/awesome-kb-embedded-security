@@ -8,17 +8,17 @@ url: "https://urjtag.sourceforge.io/"
 status: unknown
 last_checked: 2026-11-01
 created: 2026-11-01
-updated: 2026-12-24
+updated: 2026-12-26
 depth: stub
 source_list: awesome-embedded-security
 source_commit: ca576ac
 list_summary: "Open-source JTAG toolkit for boundary scan, flash programming, and low-level target interaction."
 related:
+  - openwave
   - dirtyjtag
   - proxmark3
   - apollo
   - open-ocd
-  - firmware-analysis-toolkit
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-11-01

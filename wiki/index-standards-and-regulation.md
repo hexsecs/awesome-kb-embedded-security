@@ -1,6 +1,7 @@
 # Standards and Regulation
 
 - [Common Criteria](common-criteria.md) — ISO/IEC 15408 security evaluation framework, with the public database of certified products and the protection profiles they were evaluated against.
+- [EN 40000-1-1 and EN 40000-1-2](en-40000-1-1-and-en-40000-1-2.md) — First European standards supporting the Cyber Resilience Act under standardisation request M/606: Part 1-1 is the EN 40000 vocabulary and Part 1-2 covers…
 - [ETSI EN 303 645](etsi-en-303-645.md) — Consumer IoT security baseline of 33 provisions, used as the basis for national schemes in the UK, Singapore, Finland, and Australia.
 - [EU Cyber Resilience Act](eu-cyber-resilience-act.md) — Regulation 2024/2847, setting security requirements and vulnerability reporting obligations for products with digital elements sold in the EU.
 - [EU Cyber Resilience Act Guidance](eu-cyber-resilience-act-guidance.md) — European Commission guidance C/2026/6013 on applying Regulation (EU) 2024/2847, with 67 worked examples covering scope, free and open-source software…
