@@ -8,18 +8,18 @@ url: "https://pwnagotchi.ai/"
 status: unknown
 last_checked: 2026-11-01
 created: 2026-11-01
-updated: 2026-12-12
+updated: 2026-12-27
 depth: stub
 source_list: awesome-embedded-security
 source_commit: ca576ac
 list_summary: "A2C-based “AI” powered by bettercap and running on a Raspberry Pi Zero W that learns from its surrounding WiFi environment in order to maximize the crackable WPA key material it captures."
 related:
+  - gotee
   - cyber-controller
   - piraterf
   - esp32-marauder
   - esp32wifiphisher
   - bettercap-ble
-  - cutter
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-11-01

@@ -8,7 +8,7 @@ url: "https://youtu.be/-bNgspi0jgI"
 status: unknown
 last_checked: 2026-12-11
 created: 2026-12-11
-updated: 2026-12-25
+updated: 2026-12-27
 depth: stub
 source_list: awesome-embedded-security
 source_commit: fb0f6a9
@@ -16,9 +16,9 @@ list_summary: "BSides Seattle 2026 talk by Persephone Karnstein and Mitchell Mar
 related:
   - glucose-in-the-air-breaking-cgms-over-bluetooth
   - the-flash-chip-doesn-t-lie-firmware-supply-chain-attacks-and-a-ctf-you-can-take-home
+  - breaking-secure-usb-thumb-drives-with-side-channel-attacks
   - when-flash-reveals-its-secrets-advanced-glitching-leveraging-hidden-cpu-emmc-behavior
   - binwalk
-  - rauc
   - sigstore-cosign
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"

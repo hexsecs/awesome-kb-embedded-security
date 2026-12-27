@@ -8,7 +8,7 @@ url: "https://youtu.be/AHzcj1Zbsjo"
 status: unknown
 last_checked: 2026-12-05
 created: 2026-12-05
-updated: 2026-12-13
+updated: 2026-12-27
 depth: stub
 source_list: awesome-embedded-security
 source_commit: 0d69497
@@ -16,10 +16,9 @@ list_summary: "Hardwear.io USA 2026 talk by Jasper van Woudenberg and Rajesh Vel
 related:
   - laser-fault-injection-on-the-tropic01-open-source-secure-element
   - supercharging-the-picoemp-with-surplus-high-voltage-supplies
+  - breaking-secure-usb-thumb-drives-with-side-channel-attacks
   - breaking-the-root-of-trust-practical-side-channel-key-extraction-from-a-tpm
   - breakmeifyoucan-exploiting-keyspace-reduction-and-relay-attacks-in-3des-and-aes-protected-nfc-technologies
-  - hacking-5g-from-radio-security-to-the-apis
-  - mobilized-immobilizer-bypassing-motorcycle-security
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-12-05

@@ -8,7 +8,7 @@ url: "https://blog.doyensec.com/2026/12/14/breaking-cgms-over-bluetooth.html"
 status: unknown
 last_checked: 2026-12-25
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-27
 depth: stub
 source_list: awesome-embedded-security
 source_commit: 1bca490
@@ -16,9 +16,9 @@ list_summary: "Doyensec research following a Black Hat Europe 2026 talk: four co
 related:
   - pedal-to-the-bare-metal-rehosting-and-fuzzing-the-tesla-wall-connector-to-start-a-worm
   - when-flash-reveals-its-secrets-advanced-glitching-leveraging-hidden-cpu-emmc-behavior
+  - breaking-secure-usb-thumb-drives-with-side-channel-attacks
   - breaking-the-root-of-trust-practical-side-channel-key-extraction-from-a-tpm
   - onepct
-  - make-it-blink-over-the-air-exploitation-of-the-philips-hue-bridge
   - bluetoolkit
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"

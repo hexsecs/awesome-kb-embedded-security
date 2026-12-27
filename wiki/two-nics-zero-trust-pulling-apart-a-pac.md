@@ -8,7 +8,7 @@ url: "https://youtu.be/A-V8jzZEZ_8"
 status: unknown
 last_checked: 2026-12-07
 created: 2026-12-07
-updated: 2026-12-19
+updated: 2026-12-27
 depth: stub
 source_list: awesome-embedded-security
 source_commit: 3d8f60b
@@ -18,7 +18,6 @@ related:
   - bring-your-own-root-of-trust
   - there-s-a-bug-in-my-boot-finding-vulnerabilities-in-u-boot
   - hardware-in-the-loop-reverse-engineering-a-vr-headset-link
-  - breaking-the-root-of-trust-practical-side-channel-key-extraction-from-a-tpm
   - firmware-archaeology-toolset
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"

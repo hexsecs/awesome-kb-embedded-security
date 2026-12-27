@@ -8,7 +8,7 @@ url: "https://www.sourceware.org/gdb/"
 status: unknown
 last_checked: 2026-11-01
 created: 2026-11-01
-updated: 2026-11-16
+updated: 2026-12-27
 depth: stub
 source_list: awesome-embedded-security
 source_commit: ca576ac
@@ -18,7 +18,7 @@ related:
   - gdbfuzz
   - gef
   - probe-rs
-  - btlejuice
+  - we-just-went-with-what-seemed-the-best-supported-lessons-on-cryptographic-practices-in-securing-microcontrollers-from-embedded-ctfs
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-11-01

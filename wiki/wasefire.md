@@ -8,17 +8,17 @@ url: "https://github.com/google/wasefire"
 status: unknown
 last_checked: 2026-12-19
 created: 2026-12-19
-updated: 2026-12-26
+updated: 2026-12-27
 depth: stub
 source_list: awesome-embedded-security
 source_commit: 72ac782
 list_summary: "Google's secure firmware framework for microcontrollers, running sandboxed WebAssembly applets over a Rust platform layer; the base under OpenSK. Experimental research project."
 related:
   - opensk
+  - gotee
   - mcuboot
   - meta-imx-secure
   - meta-raspberrypi-secure
-  - tock-os
   - bindiff
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"

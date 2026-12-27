@@ -8,17 +8,17 @@ url: "https://youtu.be/O41eGitRlek"
 status: unknown
 last_checked: 2026-12-07
 created: 2026-12-07
-updated: 2026-12-25
+updated: 2026-12-27
 depth: stub
 source_list: awesome-embedded-security
 source_commit: 3d8f60b
 list_summary: "Ekoparty 2026 talk by Matias Sebastian Soler: reversing a proprietary 2.4 GHz TDMA protocol with ECDH pairing between a VR headset and its controller, using six nRF52 boards, firmware extraction via glitching, and LLM-assisted analysis validated against real hardware."
 related:
+  - the-tooth-fairy-dissecting-qualcomm-s-bluetooth-controller
   - hacking-hearts-by-reverse-engineering-pacemaker-firmware
   - reverse-engineering-a-ledger-nano-x-hardware-implant
   - two-nics-zero-trust-pulling-apart-a-pac
   - mobilized-immobilizer-bypassing-motorcycle-security
-  - can-commander
   - sweyntooth
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"

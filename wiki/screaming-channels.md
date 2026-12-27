@@ -8,7 +8,7 @@ url: "https://github.com/eurecom-s3/screaming_channels"
 status: unknown
 last_checked: 2026-11-01
 created: 2026-11-01
-updated: 2026-12-24
+updated: 2026-12-27
 depth: stub
 source_list: awesome-embedded-security
 source_commit: ca576ac
@@ -17,9 +17,8 @@ related:
   - pyecsca
   - gnu-radio
   - when-flash-reveals-its-secrets-advanced-glitching-leveraging-hidden-cpu-emmc-behavior
-  - prolead
-  - rainbow
   - esp32-s3-hdmi-tempest
+  - prolead
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-11-01

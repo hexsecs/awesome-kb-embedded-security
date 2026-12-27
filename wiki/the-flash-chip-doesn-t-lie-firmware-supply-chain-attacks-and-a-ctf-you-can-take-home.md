@@ -8,7 +8,7 @@ url: "https://youtu.be/NTzKB5Gvrh0"
 status: unknown
 last_checked: 2026-12-07
 created: 2026-12-07
-updated: 2026-12-26
+updated: 2026-12-27
 depth: stub
 source_list: awesome-embedded-security
 source_commit: 3d8f60b
@@ -17,9 +17,9 @@ related:
   - your-mediatek-wifi-chip-s-secrets-bypassing-firmware-encryption
   - nando
   - in-toto
+  - breaking-secure-usb-thumb-drives-with-side-channel-attacks
   - fatcat-fault-injection-attacks-targeting-chip-level-alignment
   - snander
-  - pwning-electric-motorcycles
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-12-07

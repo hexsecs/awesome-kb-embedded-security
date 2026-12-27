@@ -8,7 +8,7 @@ url: "https://youtu.be/OXwfEFma7Zw"
 status: unknown
 last_checked: 2026-12-06
 created: 2026-12-06
-updated: 2026-12-20
+updated: 2026-12-27
 depth: stub
 source_list: awesome-embedded-security
 source_commit: 5cc1dc6
@@ -19,7 +19,6 @@ related:
   - vulnerabilities-that-get-under-your-skin-targeting-connected-medical-infusion-pumps
   - flipper-zero
   - breaking-the-root-of-trust-practical-side-channel-key-extraction-from-a-tpm
-  - breakmeifyoucan-exploiting-keyspace-reduction-and-relay-attacks-in-3des-and-aes-protected-nfc-technologies
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-12-06

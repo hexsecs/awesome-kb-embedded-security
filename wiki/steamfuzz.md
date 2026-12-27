@@ -8,7 +8,7 @@ url: "https://dl.acm.org/doi/10.1145/3830454.3846527"
 status: unknown
 last_checked: 2026-12-26
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-27
 depth: stub
 source_list: awesome-embedded-security
 source_commit: 47de4da
@@ -18,7 +18,7 @@ related:
   - fuzzware
   - u-fuzz
   - revizor
-  - halucinator
+  - khost
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-12-26

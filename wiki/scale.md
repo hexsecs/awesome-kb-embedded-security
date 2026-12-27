@@ -8,7 +8,7 @@ url: "https://github.com/danpage/scale"
 status: unknown
 last_checked: 2026-11-01
 created: 2026-11-01
-updated: 2026-12-25
+updated: 2026-12-27
 depth: stub
 source_list: awesome-embedded-security
 source_commit: ca576ac
@@ -19,7 +19,7 @@ related:
   - rfsnitch
   - jlsca
   - breaking-the-root-of-trust-practical-side-channel-key-extraction-from-a-tpm
-  - sgx-step
+  - daredevil
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-11-01

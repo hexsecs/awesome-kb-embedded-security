@@ -8,7 +8,7 @@ url: "https://github.com/MKesenheimer/fault-injection-library"
 status: unknown
 last_checked: 2026-11-01
 created: 2026-11-01
-updated: 2026-12-26
+updated: 2026-12-27
 depth: stub
 source_list: awesome-embedded-security
 source_commit: ca576ac
@@ -17,9 +17,9 @@ related:
   - faulty-cat
   - chipshouter
   - logicanalyzer
+  - breaking-secure-usb-thumb-drives-with-side-channel-attacks
   - hello-again-exploiting-replay-protected-monotonic-counters-to-brute-force-windows-hello-pins
   - rfcat
-  - ga100vfi
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-11-01

@@ -8,7 +8,7 @@ url: "https://youtu.be/0Qjo3jxokd4"
 status: unknown
 last_checked: 2026-12-06
 created: 2026-12-06
-updated: 2026-12-06
+updated: 2026-12-27
 depth: stub
 source_list: awesome-embedded-security
 source_commit: 5cc1dc6
@@ -16,10 +16,10 @@ list_summary: "Hardwear.io USA 2026 talk by Sultan Qasim Khan: security analysis
 related:
   - breaking-the-root-of-trust-practical-side-channel-key-extraction-from-a-tpm
   - ice9-bluetooth-sniffer
+  - the-tooth-fairy-dissecting-qualcomm-s-bluetooth-controller
+  - breaking-secure-usb-thumb-drives-with-side-channel-attacks
   - breakmeifyoucan-exploiting-keyspace-reduction-and-relay-attacks-in-3des-and-aes-protected-nfc-technologies
   - reverse-engineering-a-ledger-nano-x-hardware-implant
-  - confusing-cnns-on-npus-with-llms-using-fi-or-how-much-ai-can-we-fit
-  - sgx-step
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-12-06

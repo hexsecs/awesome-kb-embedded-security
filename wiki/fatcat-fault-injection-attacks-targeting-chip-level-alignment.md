@@ -8,7 +8,7 @@ url: "https://arxiv.org/abs/2611.31129"
 status: unknown
 last_checked: 2026-12-26
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-27
 depth: stub
 source_list: awesome-embedded-security
 source_commit: 7139131
@@ -18,8 +18,8 @@ related:
   - chipwhisperer
   - hardwareallthethings
   - rainbow
+  - breaking-secure-usb-thumb-drives-with-side-channel-attacks
   - supercharging-the-picoemp-with-surplus-high-voltage-supplies
-  - the-flash-chip-doesn-t-lie-firmware-supply-chain-attacks-and-a-ctf-you-can-take-home
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-12-26

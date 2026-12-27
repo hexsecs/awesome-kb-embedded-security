@@ -8,7 +8,7 @@ url: "https://www.usenix.org/conference/usenixsecurity26/presentation/peng-jiaqi
 status: unknown
 last_checked: 2026-12-19
 created: 2026-12-19
-updated: 2026-12-26
+updated: 2026-12-27
 depth: stub
 source_list: awesome-embedded-security
 source_commit: 737a3af
@@ -16,8 +16,8 @@ list_summary: "USENIX Security 2026 paper by Jiaqian Peng et al.: constraint-dir
 related:
   - pangolin-fuzzing-multilingual-iot-firmware-with-llm-driven-code-analysis
   - jcalgtest
-  - firmcred-detecting-authentication-bypass-vulnerabilities-in-firmware-from-credential-initialization-perspective
   - pedal-to-the-bare-metal-rehosting-and-fuzzing-the-tesla-wall-connector-to-start-a-worm
+  - firmcred-detecting-authentication-bypass-vulnerabilities-in-firmware-from-credential-initialization-perspective
   - trust-nothing-rtos-security-without-run-time-software-tcb
   - operation-mango
 sources:

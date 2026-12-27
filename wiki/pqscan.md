@@ -8,7 +8,7 @@ url: "https://github.com/opsilux/pqscan"
 status: unknown
 last_checked: 2026-12-04
 created: 2026-12-04
-updated: 2026-12-22
+updated: 2026-12-27
 depth: stub
 source_list: awesome-embedded-security
 source_commit: d046bdd
@@ -18,8 +18,8 @@ related:
   - cve-binary-tool
   - patcherex2
   - rollover
-  - triton
   - gef
+  - triton
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-12-04

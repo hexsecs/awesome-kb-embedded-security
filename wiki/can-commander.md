@@ -8,7 +8,7 @@ url: "https://github.com/MatthewKuKanich/CAN_Commander"
 status: unknown
 last_checked: 2026-11-23
 created: 2026-11-23
-updated: 2026-12-12
+updated: 2026-12-27
 depth: stub
 source_list: awesome-embedded-security
 source_commit: 490457c
@@ -19,7 +19,7 @@ related:
   - cyber-controller
   - promptzero
   - reverse-engineering-a-ledger-nano-x-hardware-implant
-  - hardware-in-the-loop-reverse-engineering-a-vr-headset-link
+  - portapack-mayhem
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-11-23

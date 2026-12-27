@@ -8,7 +8,7 @@ url: "https://github.com/polhenarejos/pico-hsm"
 status: unknown
 last_checked: 2026-12-12
 created: 2026-12-12
-updated: 2026-12-26
+updated: 2026-12-27
 depth: stub
 source_list: awesome-embedded-security
 source_commit: d5b34ab
@@ -19,7 +19,6 @@ related:
   - tpm2-pkcs11
   - embedded-hacking
   - meta-imx-secure
-  - rpi-sb-provisioner
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-12-12
