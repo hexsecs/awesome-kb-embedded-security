@@ -8,7 +8,7 @@ url: "https://github.com/cmu-sei/cert-uefi-parser"
 status: unknown
 last_checked: 2026-11-05
 created: 2026-11-05
-updated: 2026-12-12
+updated: 2026-12-28
 depth: stub
 source_list: awesome-embedded-security
 source_commit: f4f2547
@@ -16,9 +16,9 @@ list_summary: "Python tool for inspecting UEFI firmware ROM images and installer
 related:
   - uefitool
   - behemoth-hunting-uefi-firmware-vulnerabilities-fast
+  - behemoth
   - fwhunt
   - firmadyne
-  - binwalk
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-11-05

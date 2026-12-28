@@ -8,7 +8,7 @@ url: "https://ghidra-sre.org/"
 status: unknown
 last_checked: 2026-11-01
 created: 2026-11-01
-updated: 2026-12-24
+updated: 2026-12-28
 depth: stub
 source_list: awesome-embedded-security
 source_commit: ca576ac
@@ -18,7 +18,7 @@ related:
   - ghidriff
   - hereticus
   - rea
-  - behemoth-hunting-uefi-firmware-vulnerabilities-fast
+  - behemoth
   - samsung-trustzone-research-toolkit
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
