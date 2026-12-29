@@ -8,7 +8,7 @@ url: "https://github.com/david-cermak/0xFFFFE"
 status: unknown
 last_checked: 2026-12-25
 created: 2026-12-25
-updated: 2026-12-27
+updated: 2026-12-29
 depth: stub
 source_list: awesome-embedded-security
 source_commit: 1bca490
@@ -19,7 +19,7 @@ related:
   - emu
   - firmsolo
   - embedded-hacking
-  - ota-firmware-updates-for-embedded-devices
+  - freertos-security
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-12-25

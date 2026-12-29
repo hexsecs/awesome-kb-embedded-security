@@ -8,7 +8,7 @@ url: "https://github.com/mytechnotalent/Embedded-Hacking"
 status: unknown
 last_checked: 2026-11-01
 created: 2026-11-01
-updated: 2026-12-25
+updated: 2026-12-29
 depth: stub
 source_list: awesome-embedded-security
 source_commit: ca576ac
@@ -16,8 +16,8 @@ list_summary: "Free step-by-step course and PDF book building from bare-metal C 
 related:
   - hardware-hacking-starter-pack
   - hacking-hearts-by-reverse-engineering-pacemaker-firmware
-  - reverse-engineering-a-ledger-nano-x-hardware-implant
   - 0xffffe
+  - reverse-engineering-a-ledger-nano-x-hardware-implant
   - grandideastudio-com
   - pico-hsm
 sources:

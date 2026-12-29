@@ -1,6 +1,7 @@
 # Side-Channel Analysis
 
 - [ChipWhisperer](chipwhisperer.md) — An open-source toolchain for side-channel power analysis and fault injection attacks with complete hardware and software stack.
+- [Chipwhisperer-Enhanced-Plugins](chipwhisperer-enhanced-plugins.md) — University of Tokyo plugin set extending ChipWhisperer with SAKURA-X, ESP32 and CW305/CW310 targets, VISA and PicoScope capture devices, and…
 - [Daredevil](daredevil.md) — Multi-core correlation power analysis tool supporting higher-order attacks, part of the SideChannelMarvels toolset.
 - [esp32-s3-hdmi-tempest](esp32-s3-hdmi-tempest.md) — Reconstructs an HDMI monitor's picture from its cable's radio leakage using only an ESP32-S3 dev board, putting the Wi-Fi radio into an undocumented raw I/Q…
 - [Jlsca](jlsca.md) — Side-channel analysis toolkit in Julia, geared toward correlation and linear regression attacks over large trace sets.

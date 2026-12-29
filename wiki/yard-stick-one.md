@@ -8,7 +8,7 @@ url: "https://greatscottgadgets.com/yardstickone/"
 status: unknown
 last_checked: 2026-11-01
 created: 2026-11-01
-updated: 2026-12-16
+updated: 2026-12-29
 depth: stub
 source_list: awesome-embedded-security
 source_commit: ca576ac
@@ -16,8 +16,8 @@ list_summary: "Transmit or receive digital wireless signals at frequencies below
 related:
   - rfcat
   - hackrf-one
-  - flipper-zero
   - esp32-div
+  - flipper-zero
   - airspy
   - sdrangel
 sources:

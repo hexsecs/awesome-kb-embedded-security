@@ -8,7 +8,7 @@ url: "https://github.com/tropicsquare/tropic01"
 status: unknown
 last_checked: 2026-12-18
 created: 2026-12-18
-updated: 2026-12-27
+updated: 2026-12-29
 depth: stub
 source_list: awesome-embedded-security
 source_commit: e5f76c6
@@ -19,7 +19,6 @@ related:
   - tillitis-tkey
   - pqscan
   - trussed
-  - opensc
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-12-18

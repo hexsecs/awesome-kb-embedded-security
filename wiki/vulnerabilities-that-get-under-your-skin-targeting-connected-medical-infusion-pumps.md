@@ -8,7 +8,7 @@ url: "https://hardwear.io/talks/vulnerabilities-that-get-under-your-skin-targeti
 status: unknown
 last_checked: 2026-12-20
 created: 2026-12-20
-updated: 2026-12-27
+updated: 2026-12-29
 depth: stub
 source_list: awesome-embedded-security
 source_commit: 3179ce4
@@ -16,10 +16,10 @@ list_summary: "Hardwear.io Netherlands 2026 talk on compromising core components
 related:
   - behemoth-hunting-uefi-firmware-vulnerabilities-fast
   - braktooth
-  - firmcred-detecting-authentication-bypass-vulnerabilities-in-firmware-from-credential-initialization-perspective
   - breaking-secure-usb-thumb-drives-with-side-channel-attacks
   - hacking-5g-from-radio-security-to-the-apis
-  - iotgoat
+  - laser-fault-injection-on-the-tropic01-open-source-secure-element
+  - firmcred-detecting-authentication-bypass-vulnerabilities-in-firmware-from-credential-initialization-perspective
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-12-20

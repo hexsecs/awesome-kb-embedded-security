@@ -8,7 +8,7 @@ url: "https://digital-strategy.ec.europa.eu/en/policies/cyber-resilience-act"
 status: unknown
 last_checked: 2026-11-01
 created: 2026-11-01
-updated: 2026-12-26
+updated: 2026-12-29
 depth: stub
 source_list: awesome-embedded-security
 source_commit: ca576ac
@@ -17,8 +17,8 @@ related:
   - eu-cyber-resilience-act-guidance
   - en-40000-1-1-and-en-40000-1-2
   - hardware-compliance-handbook
+  - enisa-secure-by-design-and-default-playbook
   - rt-thread-security
-  - cyber-controller
   - common-criteria
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"

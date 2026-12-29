@@ -8,7 +8,7 @@ url: "https://github.com/boardrunner2049/BoardRunner"
 status: unknown
 last_checked: 2026-12-26
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-29
 depth: stub
 source_list: awesome-embedded-security
 source_commit: 47de4da
@@ -19,6 +19,7 @@ related:
   - fuzzware
   - afl-2
   - emu
+  - ga100vfi
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-12-26

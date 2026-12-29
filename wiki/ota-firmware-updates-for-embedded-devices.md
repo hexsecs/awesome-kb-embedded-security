@@ -8,17 +8,17 @@ url: "https://indeema.com/blog/ota-firmware-updates"
 status: unknown
 last_checked: 2026-12-12
 created: 2026-12-12
-updated: 2026-12-27
+updated: 2026-12-29
 depth: stub
 source_list: awesome-embedded-security
 source_commit: d5b34ab
 list_summary: "Practical design guide to OTA updates on constrained devices: update delivery, secure boot and signature checks, and rollback testing."
 related:
+  - enisa-secure-by-design-and-default-playbook
   - firmware-security-testing
   - punchboot
   - mender
   - wolfboot
-  - 0xffffe
   - mcuboot
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"

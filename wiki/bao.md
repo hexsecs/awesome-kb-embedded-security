@@ -8,17 +8,17 @@ url: "https://github.com/bao-project/bao-hypervisor"
 status: unknown
 last_checked: 2026-12-17
 created: 2026-12-17
-updated: 2026-12-17
+updated: 2026-12-29
 depth: stub
 source_list: awesome-embedded-security
 source_commit: 0949345
 list_summary: "Lightweight static partitioning hypervisor for mixed-criticality embedded systems, statically assigning memory, I/O, and CPUs to guests for strong isolation with a minimal trusted computing base; supports Arm, RISC-V, RH850, and TriCore."
 related:
+  - vyond
   - tock-os
   - op-tee
   - trusted-firmware-m
   - amd-sev
-  - teaclave-trustzone-sdk
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-12-17

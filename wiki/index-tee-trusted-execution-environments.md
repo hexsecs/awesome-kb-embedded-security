@@ -12,3 +12,4 @@
 - [Teaclave TrustZone SDK](teaclave-trustzone-sdk.md) — Rust SDK for developing ARM TrustZone trustlets on OP-TEE, with memory-safe APIs for secure-world services.
 - [Trusted Firmware-M](trusted-firmware-m.md) — Open-source secure firmware for Arm Cortex-M TrustZone systems, providing isolation, secure services, and PSA security APIs.
 - [Trusty TEE](trusty-tee.md) — Trusted Execution Environment used in Android for secure services and keystore.
+- [Vyond](vyond.md) — Samsung secure OS for RISC-V with a Rust security monitor providing enclave isolation, plus a WorldGuard physical-memory isolation implementation on the…
