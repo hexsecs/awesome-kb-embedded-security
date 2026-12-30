@@ -8,7 +8,7 @@ url: "https://youtu.be/5AIbVJ2FdVI"
 status: unknown
 last_checked: 2026-12-06
 created: 2026-12-06
-updated: 2026-12-27
+updated: 2026-12-30
 depth: stub
 source_list: awesome-embedded-security
 source_commit: 5cc1dc6
@@ -16,10 +16,10 @@ list_summary: "Hardwear.io USA 2026 talk by Scott Sheahan: reverse engineering a
 related:
   - reverse-engineering-a-ledger-nano-x-hardware-implant
   - your-mediatek-wifi-chip-s-secrets-bypassing-firmware-encryption
+  - bypassing-pqc-signature-verification-with-fault-injection
   - the-tooth-fairy-dissecting-qualcomm-s-bluetooth-controller
   - breaking-the-root-of-trust-practical-side-channel-key-extraction-from-a-tpm
-  - breakmeifyoucan-exploiting-keyspace-reduction-and-relay-attacks-in-3des-and-aes-protected-nfc-technologies
-  - hardware-in-the-loop-reverse-engineering-a-vr-headset-link
+  - scout
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-12-06

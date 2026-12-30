@@ -8,17 +8,17 @@ url: "https://youtu.be/HpLNbTx07ZM"
 status: unknown
 last_checked: 2026-12-06
 created: 2026-12-06
-updated: 2026-12-26
+updated: 2026-12-30
 depth: stub
 source_list: awesome-embedded-security
 source_commit: 5cc1dc6
 list_summary: "Hardwear.io USA 2026 talk by Hash Salehi: boosting the open-source PicoEMP electromagnetic fault injection tool with surplus high-voltage supplies for stronger EMFI pulses."
 related:
+  - bypassing-pqc-signature-verification-with-fault-injection
   - confusing-cnns-on-npus-with-llms-using-fi-or-how-much-ai-can-we-fit
   - picoemp
   - faulty-cat
   - laser-fault-injection-on-the-tropic01-open-source-secure-element
-  - fatcat-fault-injection-attacks-targeting-chip-level-alignment
   - chipshouter
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"

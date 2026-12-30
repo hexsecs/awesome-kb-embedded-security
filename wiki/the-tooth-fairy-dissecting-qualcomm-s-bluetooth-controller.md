@@ -8,7 +8,7 @@ url: "https://hardwear.io/talks/the-tooth-fairy-dissecting-qualcomms-bluetooth-c
 status: unknown
 last_checked: 2026-12-27
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2026-12-30
 depth: stub
 source_list: awesome-embedded-security
 source_commit: 8f66fc3
@@ -19,7 +19,6 @@ related:
   - security-analysis-of-bluetooth-channel-sounding-protocol-and-implementations
   - mobilized-immobilizer-bypassing-motorcycle-security
   - behemoth-hunting-uefi-firmware-vulnerabilities-fast
-  - make-it-blink-over-the-air-exploitation-of-the-philips-hue-bridge
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-12-27

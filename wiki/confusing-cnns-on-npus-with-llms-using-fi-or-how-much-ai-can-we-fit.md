@@ -8,12 +8,13 @@ url: "https://youtu.be/AHzcj1Zbsjo"
 status: unknown
 last_checked: 2026-12-05
 created: 2026-12-05
-updated: 2026-12-27
+updated: 2026-12-30
 depth: stub
 source_list: awesome-embedded-security
 source_commit: 0d69497
 list_summary: "Hardwear.io USA 2026 talk by Jasper van Woudenberg and Rajesh Velegalati: fault injection against neural processing units running convolutional neural networks, plus LLM agents that automate and optimize fault-injection campaigns."
 related:
+  - bypassing-pqc-signature-verification-with-fault-injection
   - laser-fault-injection-on-the-tropic01-open-source-secure-element
   - supercharging-the-picoemp-with-surplus-high-voltage-supplies
   - breaking-secure-usb-thumb-drives-with-side-channel-attacks

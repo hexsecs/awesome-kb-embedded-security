@@ -8,15 +8,15 @@ url: "https://github.com/e-m-b-a/embark"
 status: unknown
 last_checked: 2026-11-01
 created: 2026-11-01
-updated: 2026-12-28
+updated: 2026-12-30
 depth: stub
 source_list: awesome-embedded-security
 source_commit: ca576ac
 list_summary: "Enterprise web interface for EMBA providing multi-user scan management, aggregated vulnerability dashboards, and CI/CD integration for continuous firmware security monitoring."
 related:
   - emba
-  - satc
   - ifda
+  - satc
   - angr-management
   - tpm2-tss
 sources:

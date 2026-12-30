@@ -8,18 +8,18 @@ url: "https://github.com/wolfSSL/wolfBoot"
 status: unknown
 last_checked: 2026-11-01
 created: 2026-11-01
-updated: 2026-12-26
+updated: 2026-12-30
 depth: stub
 source_list: awesome-embedded-security
 source_commit: ca576ac
 list_summary: "Portable secure bootloader for 32-bit MCUs using wolfCrypt for image signature verification (Ed25519, ECC, RSA, post-quantum LMS/XMSS), with delta updates, encrypted images, and explicit voltage-glitch countermeasures."
 related:
+  - bypassing-pqc-signature-verification-with-fault-injection
   - mcuboot
   - punchboot
   - swupdate
   - ota-firmware-updates-for-embedded-devices
-  - pqmesh
-  - wolfssh
+  - optee-pqc
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-11-01

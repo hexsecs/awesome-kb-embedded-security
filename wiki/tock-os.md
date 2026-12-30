@@ -8,7 +8,7 @@ url: "https://www.tockos.org/"
 status: unknown
 last_checked: 2026-11-01
 created: 2026-11-01
-updated: 2026-12-29
+updated: 2026-12-30
 depth: stub
 source_list: awesome-embedded-security
 source_commit: ca576ac
@@ -16,8 +16,8 @@ list_summary: "Rust-based embedded OS for microcontrollers designed for security
 related:
   - vyond
   - airspy
-  - mtower
   - bao
+  - mtower
   - vulnerabilities-that-get-under-your-skin-targeting-connected-medical-infusion-pumps
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"

@@ -8,7 +8,7 @@ url: "https://github.com/KULeuven-COSIC/WhisperPair"
 status: unknown
 last_checked: 2026-12-01
 created: 2026-12-01
-updated: 2026-12-01
+updated: 2026-12-30
 depth: stub
 source_list: awesome-embedded-security
 source_commit: 601d282
@@ -18,7 +18,7 @@ related:
   - avb-android-verified-boot
   - tpm-2-0-reference-implementation
   - tpm2-tss
-  - wolfssl
+  - bypassing-pqc-signature-verification-with-fault-injection
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-12-01

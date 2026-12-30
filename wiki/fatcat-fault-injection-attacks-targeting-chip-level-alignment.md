@@ -8,18 +8,18 @@ url: "https://arxiv.org/abs/2611.31129"
 status: unknown
 last_checked: 2026-12-26
 created: 2026-12-26
-updated: 2026-12-27
+updated: 2026-12-30
 depth: stub
 source_list: awesome-embedded-security
 source_commit: 7139131
 list_summary: "arXiv preprint by Peter Horvath et al.: non-invasive electromagnetic fault injection synchronized by an RF side-channel trigger corrupts LPDDR5 memory transactions on NVIDIA Jetson Orin Nano and AGX Thor, removing LLM/VLM refusal behaviour and driving hazardous motion in a robot-arm policy. Paper only; no public artifact."
 related:
+  - bypassing-pqc-signature-verification-with-fault-injection
   - laser-fault-injection-on-the-tropic01-open-source-secure-element
   - chipwhisperer
   - hardwareallthethings
   - rainbow
-  - breaking-secure-usb-thumb-drives-with-side-channel-attacks
-  - supercharging-the-picoemp-with-surplus-high-voltage-supplies
+  - the-flash-chip-doesn-t-lie-firmware-supply-chain-attacks-and-a-ctf-you-can-take-home
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-12-26

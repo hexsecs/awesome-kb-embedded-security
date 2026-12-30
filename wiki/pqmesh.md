@@ -8,12 +8,13 @@ url: "https://github.com/nazeeh111/PQMesh"
 status: unknown
 last_checked: 2026-12-22
 created: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-30
 depth: stub
 source_list: awesome-embedded-security
 source_commit: 2a6f48c
 list_summary: "Experimental mutually authenticated post-quantum DTLS 1.3 endpoints and reproducible sleepy-link experiments for Thread, in JavaScript and Python."
 related:
+  - optee-pqc
   - wolfboot
   - rt-thread-security
   - coap-security

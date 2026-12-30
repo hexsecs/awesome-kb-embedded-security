@@ -8,7 +8,7 @@ url: "https://hardwear.io/talks/breaking-secure-usb-thumb-drives-with-side-chann
 status: unknown
 last_checked: 2026-12-27
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2026-12-30
 depth: stub
 source_list: awesome-embedded-security
 source_commit: 8f66fc3
@@ -19,7 +19,7 @@ related:
   - when-flash-reveals-its-secrets-advanced-glitching-leveraging-hidden-cpu-emmc-behavior
   - sgx-step
   - security-analysis-of-bluetooth-channel-sounding-protocol-and-implementations
-  - hello-again-exploiting-replay-protected-monotonic-counters-to-brute-force-windows-hello-pins
+  - bypassing-pqc-signature-verification-with-fault-injection
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-12-27

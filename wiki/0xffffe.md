@@ -8,7 +8,7 @@ url: "https://github.com/david-cermak/0xFFFFE"
 status: unknown
 last_checked: 2026-12-25
 created: 2026-12-25
-updated: 2026-12-29
+updated: 2026-12-30
 depth: stub
 source_list: awesome-embedded-security
 source_commit: 1bca490
@@ -17,9 +17,9 @@ related:
   - frida
   - pedal-to-the-bare-metal-rehosting-and-fuzzing-the-tesla-wall-connector-to-start-a-worm
   - emu
+  - bypassing-pqc-signature-verification-with-fault-injection
   - firmsolo
   - embedded-hacking
-  - freertos-security
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-12-25

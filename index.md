@@ -15,7 +15,7 @@ Generated from page frontmatter by tools/ingest.py; do not edit by hand.
 - [Security Auditing Frameworks](wiki/index-security-auditing-frameworks.md) — 16 entries
 - [Firmware Taint Analysis](wiki/index-firmware-taint-analysis.md) — 4 entries
 - [RTOS Security](wiki/index-rtos-security.md) — 6 entries
-- [TEE/Trusted Execution Environments](wiki/index-tee-trusted-execution-environments.md) — 13 entries
+- [TEE/Trusted Execution Environments](wiki/index-tee-trusted-execution-environments.md) — 14 entries
 - [Root of Trust and TPM](wiki/index-root-of-trust-and-tpm.md) — 18 entries
 - [OTA Update Security](wiki/index-ota-update-security.md) — 7 entries
 - [IoT Protocol Security](wiki/index-iot-protocol-security.md) — 13 entries
@@ -38,6 +38,6 @@ Generated from page frontmatter by tools/ingest.py; do not edit by hand.
 - [Software Defined Radio Software](wiki/index-software-defined-radio-software.md) — 11 entries
 - [Wi-Fi Tools](wiki/index-wi-fi-tools.md) — 7 entries
 - [Further Learning and Training](wiki/index-further-learning-and-training.md) — 12 entries
-- [Conference Talks](wiki/index-conference-talks.md) — 34 entries
+- [Conference Talks](wiki/index-conference-talks.md) — 36 entries
 - [Security Assessment and Design Guidance](wiki/index-security-assessment-and-design-guidance.md) — 6 entries
 - [Standards and Regulation](wiki/index-standards-and-regulation.md) — 16 entries

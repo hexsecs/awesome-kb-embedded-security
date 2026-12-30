@@ -8,7 +8,7 @@ url: "https://optee.readthedocs.io/"
 status: unknown
 last_checked: 2026-11-01
 created: 2026-11-01
-updated: 2026-12-27
+updated: 2026-12-30
 depth: stub
 source_list: awesome-embedded-security
 source_commit: ca576ac
@@ -19,7 +19,7 @@ related:
   - trusted-firmware-a
   - teaclave-trustzone-sdk
   - trusty-tee
-  - ace-riscv
+  - optee-pqc
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-11-01

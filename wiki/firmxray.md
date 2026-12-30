@@ -8,7 +8,7 @@ url: "https://github.com/OSUSecLab/FirmXRay"
 status: unknown
 last_checked: 2026-11-01
 created: 2026-11-01
-updated: 2026-12-26
+updated: 2026-12-30
 depth: stub
 source_list: awesome-embedded-security
 source_commit: ca576ac
@@ -17,8 +17,8 @@ related:
   - sweyntooth
   - firmcred-detecting-authentication-bypass-vulnerabilities-in-firmware-from-credential-initialization-perspective
   - nrf-sniffer-for-bluetooth-le
-  - firmlens
   - operation-mango
+  - firmlens
   - braktooth
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"

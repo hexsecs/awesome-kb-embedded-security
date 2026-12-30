@@ -8,7 +8,7 @@ url: "https://github.com/kate-land/ga100vfi"
 status: unknown
 last_checked: 2026-11-16
 created: 2026-11-16
-updated: 2026-12-29
+updated: 2026-12-30
 depth: stub
 source_list: awesome-embedded-security
 source_commit: faba5c7
@@ -16,9 +16,9 @@ list_summary: "Voltage-glitch resources for NVIDIA's GA100 GPU: PWMVID control-b
 related:
   - afl-2
   - dirtyjtag
-  - faulty-cat
-  - picoglitcher
   - boardrunner
+  - ghostesp
+  - faulty-cat
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-11-16
