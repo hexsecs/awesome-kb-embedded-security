@@ -8,7 +8,7 @@ url: "https://github.com/osmocom/osmocom-bb"
 status: unknown
 last_checked: 2026-11-01
 created: 2026-11-01
-updated: 2026-11-16
+updated: 2026-12-31
 depth: stub
 source_list: awesome-embedded-security
 source_commit: ca576ac
@@ -17,8 +17,8 @@ related:
   - openwifi
   - halucinator
   - firmwire
+  - semantics-over-syntax-uncovering-pre-authentication-5g-baseband-vulnerabilities
   - cellguard
-  - open5gs
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-11-01

@@ -8,7 +8,7 @@ url: "https://github.com/apache/teaclave-trustzone-sdk"
 status: unknown
 last_checked: 2026-11-17
 created: 2026-11-17
-updated: 2026-12-27
+updated: 2026-12-31
 depth: stub
 source_list: awesome-embedded-security
 source_commit: a1948ae
@@ -16,10 +16,10 @@ list_summary: "Rust SDK for developing ARM TrustZone trustlets on OP-TEE, with m
 related:
   - op-tee
   - trusted-firmware-m
-  - gotee
   - intel-sgx-sdk
+  - gotee
+  - m-step
   - trusty-tee
-  - samsung-trustzone-research-toolkit
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-11-17

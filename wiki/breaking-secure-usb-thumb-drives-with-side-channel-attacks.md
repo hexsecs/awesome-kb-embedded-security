@@ -8,7 +8,7 @@ url: "https://hardwear.io/talks/breaking-secure-usb-thumb-drives-with-side-chann
 status: unknown
 last_checked: 2026-12-27
 created: 2026-12-27
-updated: 2026-12-30
+updated: 2026-12-31
 depth: stub
 source_list: awesome-embedded-security
 source_commit: 8f66fc3
@@ -16,10 +16,10 @@ list_summary: "Hardwear.io Netherlands 2026 talk: voltage glitching during bootl
 related:
   - breaking-the-root-of-trust-practical-side-channel-key-extraction-from-a-tpm
   - laser-fault-injection-on-the-tropic01-open-source-secure-element
+  - m-step
   - when-flash-reveals-its-secrets-advanced-glitching-leveraging-hidden-cpu-emmc-behavior
   - sgx-step
   - security-analysis-of-bluetooth-channel-sounding-protocol-and-implementations
-  - bypassing-pqc-signature-verification-with-fault-injection
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-12-27

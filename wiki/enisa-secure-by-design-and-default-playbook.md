@@ -8,7 +8,7 @@ url: "https://www.enisa.europa.eu/publications/enisa-secure-by-design-and-defaul
 status: unknown
 last_checked: 2026-12-29
 created: 2026-12-29
-updated: 2026-12-29
+updated: 2026-12-31
 depth: stub
 source_list: awesome-embedded-security
 source_commit: 4ac622d
@@ -19,6 +19,7 @@ related:
   - enisa-technical-advisory-for-software-bill-of-materials
   - 0xffffe
   - opensc
+  - rfsam
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-12-29

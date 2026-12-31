@@ -8,7 +8,7 @@ url: "https://github.com/liblogicalaccess/liblogicalaccess"
 status: unknown
 last_checked: 2026-12-18
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-31
 depth: stub
 source_list: awesome-embedded-security
 source_commit: e5f76c6
@@ -18,7 +18,7 @@ related:
   - virtual-smart-card-architecture
   - mifareclassictool
   - esp32-div
-  - promptzero
+  - evil-m5project
   - assembly-repl
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"

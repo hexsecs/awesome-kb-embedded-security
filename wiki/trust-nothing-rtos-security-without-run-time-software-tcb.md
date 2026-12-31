@@ -8,7 +8,7 @@ url: "https://www.usenix.org/conference/usenixsecurity26/presentation/ackermann"
 status: unknown
 last_checked: 2026-12-23
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-31
 depth: stub
 source_list: awesome-embedded-security
 source_commit: b585f58
@@ -18,7 +18,7 @@ related:
   - bring-your-own-root-of-trust
   - bond-constraint-directed-fuzzing-for-automated-validation-of-taint-analysis-results-in-linux-based-iot-firmware
   - pangolin-fuzzing-multilingual-iot-firmware-with-llm-driven-code-analysis
-  - tillitis-tkey
+  - semantics-over-syntax-uncovering-pre-authentication-5g-baseband-vulnerabilities
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-12-23

@@ -8,17 +8,17 @@ url: "https://github.com/Alexxdal/ESP32WifiPhisher"
 status: unknown
 last_checked: 2026-12-12
 created: 2026-12-12
-updated: 2026-12-12
+updated: 2026-12-31
 depth: stub
 source_list: awesome-embedded-security
 source_commit: d5b34ab
 list_summary: "Headless WiFi, BLE and network pentest suite for ESP32 with a browser-flashable web UI — recon, Evil Twin/Karma, full deauth arsenal, handshake/PMKID capture, BLE spam, host discovery and port scanning."
 related:
   - esp32-marauder
+  - evil-m5project
   - bleeding
   - bluetoolkit
   - ghostesp
-  - esp32-bit-pirate
   - pwnagotchi
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"

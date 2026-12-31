@@ -8,17 +8,17 @@ url: "https://github.com/cifertech/ESP32-DIV"
 status: unknown
 last_checked: 2026-12-16
 created: 2026-12-16
-updated: 2026-12-29
+updated: 2026-12-31
 depth: stub
 source_list: awesome-embedded-security
 source_commit: e6ab606
 list_summary: "Open-source ESP32-S3 handheld wireless toolkit covering Wi-Fi, BLE, 2.4 GHz, Sub-GHz, IR, and RFID/NFC analysis and testing from a touchscreen UI."
 related:
   - promptzero
+  - evil-m5project
   - rfcat
   - yard-stick-one
   - cotopaxi
-  - bluetoolkit
   - proxmark3
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
