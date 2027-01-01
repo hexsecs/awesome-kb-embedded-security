@@ -8,7 +8,7 @@ url: "https://www.tockos.org/"
 status: unknown
 last_checked: 2026-11-01
 created: 2026-11-01
-updated: 2026-12-31
+updated: 2027-01-01
 depth: stub
 source_list: awesome-embedded-security
 source_commit: ca576ac
@@ -17,8 +17,8 @@ related:
   - vyond
   - airspy
   - bao
-  - mtower
   - fatcat-fault-injection-attacks-targeting-chip-level-alignment
+  - mtower
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-11-01

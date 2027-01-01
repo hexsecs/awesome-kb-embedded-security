@@ -10,6 +10,7 @@
 - [TLS for MQTT](tls-for-mqtt.md) — Overview of TLS implementation for MQTT brokers and clients.
 - [U-Fuzz](u-fuzz.md) — Universal stateful fuzzer that infers a protocol's state machine from a handful of benign packet captures, then generates crashing test cases; demonstrated…
 - [Wireshark MQTT](wireshark-mqtt.md) — Protocol analyzer support for MQTT traffic inspection and security analysis.
+- [wolfFDO](wolffdo.md) — Device-side FIDO Device Onboard (FDO) 2.0 and 1.1 agent in C for microcontrollers, with no dynamic allocation, software or TPM 2.0 key backends, and…
 - [wolfMQTT](wolfmqtt.md) — MQTT client library with TLS support optimized for embedded systems.
 - [wolfSSH](wolfssh.md) — Small, fast, portable SSH library with SCP and SFTP support, built for embedded and RTOS targets.
 - [wolfSSL](wolfssl.md) — Small, fast, portable TLS implementation for embedded and RTOS targets, with support for TLS 1.3 and DTLS 1.3.

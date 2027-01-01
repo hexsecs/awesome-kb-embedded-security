@@ -8,7 +8,7 @@ url: "https://www.gsma.com/solutions-and-impact/technologies/internet-of-things/
 status: unknown
 last_checked: 2026-11-01
 created: 2026-11-01
-updated: 2026-12-29
+updated: 2027-01-01
 depth: stub
 source_list: awesome-embedded-security
 source_commit: ca576ac
@@ -17,8 +17,8 @@ related:
   - nist-sp-800-193
   - enisa-technical-advisory-for-software-bill-of-materials
   - eu-cyber-resilience-act-guidance
+  - fido-device-onboard-fdo
   - nist-ir-8259-rev-1
-  - nist-ir-8259a
   - rayhunter
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"

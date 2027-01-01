@@ -18,7 +18,7 @@ Generated from page frontmatter by tools/ingest.py; do not edit by hand.
 - [TEE/Trusted Execution Environments](wiki/index-tee-trusted-execution-environments.md) — 14 entries
 - [Root of Trust and TPM](wiki/index-root-of-trust-and-tpm.md) — 18 entries
 - [OTA Update Security](wiki/index-ota-update-security.md) — 7 entries
-- [IoT Protocol Security](wiki/index-iot-protocol-security.md) — 13 entries
+- [IoT Protocol Security](wiki/index-iot-protocol-security.md) — 14 entries
 - [Bluetooth and BLE Security](wiki/index-bluetooth-and-ble-security.md) — 14 entries
 - [Zigbee / Z-Wave Security](wiki/index-zigbee-z-wave-security.md) — 3 entries
 - [Baseband Security](wiki/index-baseband-security.md) — 8 entries
@@ -40,4 +40,4 @@ Generated from page frontmatter by tools/ingest.py; do not edit by hand.
 - [Further Learning and Training](wiki/index-further-learning-and-training.md) — 12 entries
 - [Conference Talks](wiki/index-conference-talks.md) — 37 entries
 - [Security Assessment and Design Guidance](wiki/index-security-assessment-and-design-guidance.md) — 7 entries
-- [Standards and Regulation](wiki/index-standards-and-regulation.md) — 16 entries
+- [Standards and Regulation](wiki/index-standards-and-regulation.md) — 17 entries

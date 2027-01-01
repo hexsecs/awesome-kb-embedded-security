@@ -8,7 +8,7 @@ url: "https://github.com/panda-re/panda"
 status: unknown
 last_checked: 2026-11-01
 created: 2026-11-01
-updated: 2026-12-09
+updated: 2027-01-01
 depth: stub
 source_list: awesome-embedded-security
 source_commit: ca576ac
@@ -18,7 +18,7 @@ related:
   - angr-management
   - capstone
   - sdr
-  - avatar2
+  - fwhunt
   - assembly-repl
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"

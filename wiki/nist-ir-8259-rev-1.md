@@ -8,7 +8,7 @@ url: "https://csrc.nist.gov/pubs/ir/8259/r1/final"
 status: unknown
 last_checked: 2026-12-21
 created: 2026-12-21
-updated: 2026-12-21
+updated: 2027-01-01
 depth: stub
 source_list: awesome-embedded-security
 source_commit: 4509635
@@ -16,10 +16,10 @@ list_summary: "Foundational Cybersecurity Activities for IoT Product Manufacture
 related:
   - nist-ir-8259a
   - owasp-iot-security-verification-standard
+  - fido-device-onboard-fdo
   - nist-sp-800-193
   - peach
   - hardware-compliance-handbook
-  - gsma-iot-security-guidelines
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-12-21

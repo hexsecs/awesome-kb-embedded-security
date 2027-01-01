@@ -8,7 +8,7 @@ url: "https://microcorruption.com/"
 status: unknown
 last_checked: 2026-11-01
 created: 2026-11-01
-updated: 2026-12-26
+updated: 2027-01-01
 depth: stub
 source_list: awesome-embedded-security
 source_commit: ca576ac
@@ -16,8 +16,8 @@ list_summary: "Browser-based embedded security CTF presenting a series of challe
 related:
   - dvrf
   - miasm
-  - airspy
   - tpm2-tools
+  - airspy
   - embedded-hacking
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"

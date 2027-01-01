@@ -8,7 +8,7 @@ url: "https://airspy.com/"
 status: unknown
 last_checked: 2026-11-01
 created: 2026-11-01
-updated: 2026-12-17
+updated: 2027-01-01
 depth: stub
 source_list: awesome-embedded-security
 source_commit: ca576ac
@@ -18,6 +18,7 @@ related:
   - yard-stick-one
   - tock-os
   - sdrplay-rsp
+  - esp32-div
   - microcorruption
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"

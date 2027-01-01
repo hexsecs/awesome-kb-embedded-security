@@ -8,7 +8,7 @@ url: "https://csrc.nist.gov/pubs/ir/8259/a/final"
 status: unknown
 last_checked: 2026-11-01
 created: 2026-11-01
-updated: 2026-12-21
+updated: 2027-01-01
 depth: stub
 source_list: awesome-embedded-security
 source_commit: ca576ac
@@ -19,7 +19,6 @@ related:
   - nist-sp-800-193
   - etsi-en-303-645
   - bond-constraint-directed-fuzzing-for-automated-validation-of-taint-analysis-results-in-linux-based-iot-firmware
-  - gsma-iot-security-guidelines
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-11-01

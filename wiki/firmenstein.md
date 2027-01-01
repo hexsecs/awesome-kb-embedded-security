@@ -8,7 +8,7 @@ url: "https://github.com/Firmenstein/Firmenstein"
 status: unknown
 last_checked: 2026-11-11
 created: 2026-11-11
-updated: 2026-12-23
+updated: 2027-01-01
 depth: stub
 source_list: awesome-embedded-security
 source_commit: f5d3358
@@ -19,7 +19,7 @@ related:
   - khost
   - firmadyne
   - swupdate
-  - qiling
+  - wolffdo
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-11-11
