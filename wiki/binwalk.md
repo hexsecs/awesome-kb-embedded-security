@@ -8,7 +8,7 @@ url: "https://github.com/ReFirmLabs/binwalk"
 status: unknown
 last_checked: 2026-11-01
 created: 2026-11-01
-updated: 2026-12-28
+updated: 2027-01-02
 depth: stub
 source_list: awesome-embedded-security
 source_commit: ca576ac
@@ -19,7 +19,7 @@ related:
   - reverse-engineering-a-ledger-nano-x-hardware-implant
   - firmadyne
   - embedded-hacking
-  - firmwaredroid
+  - uefitool
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-11-01

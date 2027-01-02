@@ -8,7 +8,7 @@ url: "https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html
 status: unknown
 last_checked: 2026-12-21
 created: 2026-12-21
-updated: 2026-12-27
+updated: 2027-01-02
 depth: stub
 source_list: awesome-embedded-security
 source_commit: 4509635
@@ -19,7 +19,7 @@ related:
   - moria
   - breaking-secure-usb-thumb-drives-with-side-channel-attacks
   - glucose-in-the-air-breaking-cgms-over-bluetooth
-  - basetrace
+  - wairz
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-12-21

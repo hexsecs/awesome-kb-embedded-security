@@ -8,24 +8,17 @@ url: "https://github.com/firmadyne/firmadyne"
 status: unknown
 last_checked: 2026-11-01
 created: 2026-11-01
-updated: 2026-12-05
+updated: 2027-01-02
 depth: stub
 source_list: awesome-embedded-security
 source_commit: ca576ac
 list_summary: "Automated system for emulating and analyzing Linux-based embedded firmware; extracts and boots firmware images in QEMU to enable dynamic vulnerability discovery."
 related:
   - greenhouse
+  - penguin
   - avatar2
   - firmae
   - firmware-analysis-toolkit
-  - ifda
-  - firmenstein
-related:
-  - greenhouse
-  - avatar2
-  - firmae
-  - firmware-analysis-toolkit
-  - ifda
   - firmenstein
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"

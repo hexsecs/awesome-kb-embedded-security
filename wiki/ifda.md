@@ -8,7 +8,7 @@ url: "https://github.com/cn0xroot/IFDA"
 status: unknown
 last_checked: 2026-12-05
 created: 2026-12-05
-updated: 2026-12-05
+updated: 2027-01-02
 depth: stub
 source_list: awesome-embedded-security
 source_commit: 8876a96
@@ -19,7 +19,7 @@ related:
   - onepct
   - firmae
   - reverse-engineering-a-ledger-nano-x-hardware-implant
-  - firmadyne
+  - binary-ninja
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-12-05

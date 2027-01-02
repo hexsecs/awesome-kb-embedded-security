@@ -8,7 +8,7 @@ url: "https://github.com/FirmwareDroid/FirmwareDroid"
 status: unknown
 last_checked: 2026-12-25
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2027-01-02
 depth: stub
 source_list: awesome-embedded-security
 source_commit: 1bca490
@@ -16,9 +16,9 @@ list_summary: "Research framework automating extraction and security scanning of
 related:
   - epk2extract
   - unblob
+  - wairz
   - hydradancer
   - portapack-mayhem
-  - binwalk
   - emba
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"

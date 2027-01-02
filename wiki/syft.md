@@ -8,7 +8,7 @@ url: "https://github.com/anchore/syft"
 status: unknown
 last_checked: 2026-11-01
 created: 2026-11-01
-updated: 2026-12-29
+updated: 2027-01-02
 depth: stub
 source_list: awesome-embedded-security
 source_commit: ca576ac
@@ -18,7 +18,7 @@ related:
   - the-flash-chip-doesn-t-lie-firmware-supply-chain-attacks-and-a-ctf-you-can-take-home
   - moria
   - rollover
-  - scout
+  - firmware-archaeology-toolset
 sources:
   - url: "https://github.com/hexsecs/awesome-embedded-security"
     retrieved: 2026-11-01

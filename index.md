@@ -5,7 +5,7 @@ Generated from page frontmatter by tools/ingest.py; do not edit by hand.
 
 ## Categories
 
-- [Binary Parsing and Analysis Tools](wiki/index-binary-parsing-and-analysis-tools.md) — 25 entries
+- [Binary Parsing and Analysis Tools](wiki/index-binary-parsing-and-analysis-tools.md) — 26 entries
 - [Disassemblers/Decompilers](wiki/index-disassemblers-decompilers.md) — 22 entries
 - [Debugging Tools](wiki/index-debugging-tools.md) — 9 entries
 - [USB Emulation and Fuzzing](wiki/index-usb-emulation-and-fuzzing.md) — 4 entries
@@ -23,7 +23,7 @@ Generated from page frontmatter by tools/ingest.py; do not edit by hand.
 - [Zigbee / Z-Wave Security](wiki/index-zigbee-z-wave-security.md) — 3 entries
 - [Baseband Security](wiki/index-baseband-security.md) — 8 entries
 - [Firmware Malware Analysis](wiki/index-firmware-malware-analysis.md) — 5 entries
-- [Emulation Tools](wiki/index-emulation-tools.md) — 14 entries
+- [Emulation Tools](wiki/index-emulation-tools.md) — 15 entries
 - [MCU Firmware Fuzzing](wiki/index-mcu-firmware-fuzzing.md) — 8 entries
 - [Hardware Reverse Engineering Multitools](wiki/index-hardware-reverse-engineering-multitools.md) — 7 entries
 - [Hardware Debug Interfaces](wiki/index-hardware-debug-interfaces.md) — 6 entries

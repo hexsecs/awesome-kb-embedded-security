@@ -8,15 +8,15 @@ url: "https://optee.readthedocs.io/"
 status: unknown
 last_checked: 2026-11-01
 created: 2026-11-01
-updated: 2026-12-30
+updated: 2027-01-02
 depth: stub
 source_list: awesome-embedded-security
 source_commit: ca576ac
 list_summary: "Open Source Trusted Execution Environment providing isolation for secure world execution on ARM TrustZone processors."
 related:
   - trusted-firmware-m
-  - gotee
   - trusted-firmware-a
+  - gotee
   - teaclave-trustzone-sdk
   - trusty-tee
   - optee-pqc
